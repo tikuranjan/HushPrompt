@@ -56,7 +56,7 @@ for (const rel of htmlFiles) {
 // and respect Chrome's 132-character limit on the extension description.
 import { readdirSync } from 'node:fs';
 const localesDir = join(root, '_locales');
-const placeholders = (text) => (text.match(/\$\d+/g) || []).join(',');
+const placeholders = (text) => (text.match(/\$\d+/g) || []).sort().join(',');
 const en = JSON.parse(readFileSync(join(localesDir, 'en', 'messages.json'), 'utf8'));
 const locales = readdirSync(localesDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
 if (manifest.default_locale !== 'en') fail('default_locale must be en');
