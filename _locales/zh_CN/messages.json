@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "文件中重复出现的首字母大写名称"
+  },
+  "brandTag": {
+    "message": "本地 AI 隐私"
+  },
+  "checkingTab": {
+    "message": "正在检查标签页…"
+  },
+  "planFree": {
+    "message": "免费"
+  },
+  "planFreeHint": {
+    "message": "自定义词条和规则有限。升级后可使用工作区、规则包和日志清理功能。"
+  },
+  "optLifetime": {
+    "message": "终身版（USD 5，一次性付款）"
+  },
+  "buyBtn": {
+    "message": "订阅 / 购买"
+  },
+  "viewPlans": {
+    "message": "查看方案 ↗"
+  },
+  "activateBtn": {
+    "message": "激活"
+  },
+  "deactivateBtn": {
+    "message": "停用此浏览器"
+  },
+  "profilesTitle": {
+    "message": "工作区配置"
+  },
+  "profilesHint": {
+    "message": "在客户、项目或个人聊天之间切换独立的词条和规则集。"
+  },
+  "addProfileBtn": {
+    "message": "+ 添加"
+  },
+  "packsTitle": {
+    "message": "规则包与日志清理"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "一键规则包，并即时在本地清理粘贴的日志、JSON 或 SQL 转储。"
+  },
+  "packCloud": {
+    "message": "云与 DevOps 包"
+  },
+  "packFintech": {
+    "message": "金融科技与账单包"
+  },
+  "packAgency": {
+    "message": "代理机构与客户包"
+  },
+  "applyPackBtn": {
+    "message": "应用包"
+  },
+  "scrubTitle": {
+    "message": "粘贴前清理日志／转储"
+  },
+  "scrubCopyBtn": {
+    "message": "清理并复制"
+  },
+  "themeToggleLabel": {
+    "message": "切换深色或浅色主题"
+  },
+  "languageLabel": {
+    "message": "语言"
+  },
+  "planToBuyLabel": {
+    "message": "要购买的方案"
+  },
+  "licenseKeyLabel": {
+    "message": "订阅许可证密钥"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "粘贴您的许可证密钥"
+  },
+  "profileSelectLabel": {
+    "message": "当前工作区配置"
+  },
+  "newProfilePlaceholder": {
+    "message": "新配置名称"
+  },
+  "rulePackLabel": {
+    "message": "规则包"
+  },
+  "logInputPlaceholder": {
+    "message": "粘贴日志、堆栈跟踪或 env/SQL 行..."
+  },
+  "scrubOutputLabel": {
+    "message": "清理后的输出"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "清理后的输出将显示在这里..."
+  },
+  "scanFileLabel": {
+    "message": "要扫描的文本文件"
+  },
+  "scanOutputLabel": {
+    "message": "脱敏后的文件文本"
+  },
+  "themeToLight": {
+    "message": "切换到浅色模式"
+  },
+  "themeToDark": {
+    "message": "切换到深色模式"
+  },
+  "planSummaryFree": {
+    "message": "免费版：最多 $1 个自定义词条和 $2 条规则。升级后可使用工作区、规则包和日志清理。"
+  },
+  "planSummaryPaid": {
+    "message": "$1（$2）：最多 $3 个词条、$4 条规则和 $5 个工作区配置。"
+  },
+  "defaultWorkspace": {
+    "message": "默认工作区"
+  },
+  "buyPlanLabel": {
+    "message": "购买 $1"
+  },
+  "openingCheckout": {
+    "message": "正在打开 $1 的结算页面..."
+  },
+  "checkingKey": {
+    "message": "正在检查密钥…"
+  },
+  "activatedPlan": {
+    "message": "已激活 $1！"
+  },
+  "activationFailed": {
+    "message": "激活失败，请重试。"
+  },
+  "noLicenseActive": {
+    "message": "此浏览器中没有已激活的许可证。"
+  },
+  "deactivatedOk": {
+    "message": "已停用此浏览器，已恢复免费方案。"
+  },
+  "deactivateFailed": {
+    "message": "无法停用，请重试。"
+  },
+  "profileLimit": {
+    "message": "升级后可创建超过 $1 个配置。"
+  },
+  "enterProfileName": {
+    "message": "请输入配置名称。"
+  },
+  "profileCreated": {
+    "message": "已创建“$1”"
+  },
+  "profileSwitched": {
+    "message": "已切换到“$1”"
+  },
+  "packNeedsPro": {
+    "message": "规则包是 Pro 功能。请升级后应用。"
+  },
+  "packApplied": {
+    "message": "已应用 $1"
+  },
+  "scrubNeedsPro": {
+    "message": "日志清理器是 Pro 订阅功能。"
+  },
+  "pasteLogFirst": {
+    "message": "请先粘贴日志文本。"
+  },
+  "scrubbedCount": {
+    "message": "已清理 $1 项"
+  },
+  "noRepeatedNames": {
+    "message": "未找到重复的名称。"
+  },
+  "alreadyInTerms": {
+    "message": "已在您的词条中。"
+  },
+  "termLimit": {
+    "message": "已达到词条上限（此方案为 $1 个）。"
+  },
+  "termAdded": {
+    "message": "已添加“$1”"
+  },
+  "batchNeedsPro": {
+    "message": "同时扫描多个文件是 Pro 功能。"
+  },
+  "batchMax": {
+    "message": "一次最多扫描 $1 个文件。"
+  },
+  "scanComplete": {
+    "message": "扫描完成"
+  },
+  "noSensitiveFound": {
+    "message": "在 $1 中未发现敏感项。"
+  },
+  "scanSummary": {
+    "message": "在 $2 个文件中遮蔽了 $1 项。$3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "文件超过 1 MB。请拆分后分别扫描。"
+  },
+  "scanErrEmpty": {
+    "message": "文件为空。"
+  },
+  "scanErrBinary": {
+    "message": "这看起来不是文本文件。只能扫描文本格式。"
+  },
+  "scanErrTooLong": {
+    "message": "文件超过 200,000 个字符。请拆分后分别扫描。"
+  },
+  "ruleErrName": {
+    "message": "名称必须为 1–40 个字符。"
+  },
+  "ruleErrPattern": {
+    "message": "模式必须为 1–$1 个字符。"
+  },
+  "ruleErrNested": {
+    "message": "模式包含可能非常慢的嵌套重复，请简化。"
+  },
+  "ruleErrInvalid": {
+    "message": "无效的模式：$1"
+  },
+  "ruleErrEmpty": {
+    "message": "模式不能匹配空文本。"
+  },
+  "ruleErrNameChars": {
+    "message": "名称必须包含字母或数字。"
+  },
+  "stDetect": {
+    "message": "检测金丝雀 API 密钥和邮箱"
+  },
+  "stMaskBoth": {
+    "message": "遮蔽两个测试值"
+  },
+  "stPromptFound": {
+    "message": "已找到提示输入框"
+  },
+  "stSelector": {
+    "message": "选择器：$1"
+  },
+  "stSendFound": {
+    "message": "已找到发送按钮"
+  },
+  "stBoxEmpty": {
+    "message": "提示输入框为空"
+  },
+  "stClearFirst": {
+    "message": "请清空提示输入框，然后重新运行自检。"
+  },
+  "stCanaryReached": {
+    "message": "测试文本已进入提示输入框"
+  },
+  "stGateFlags": {
+    "message": "拦截器在提示输入框中标记了测试值"
+  },
+  "stWritten": {
+    "message": "已将遮蔽后的文本写回提示输入框"
+  },
+  "stRawRemains": {
+    "message": "遮蔽后原始密钥仍然存在。"
+  },
+  "stWriteOk": {
+    "message": "提示输入框写入成功"
+  },
+  "stCleared": {
+    "message": "测试后已清空提示输入框"
+  },
+  "stClearManual": {
+    "message": "请手动清空提示输入框。"
+  },
+  "stCrashed": {
+    "message": "自检崩溃"
+  },
+  "licErrBadFormat": {
+    "message": "请输入购买邮件中的许可证密钥。"
+  },
+  "licErrNotConfigured": {
+    "message": "此版本未配置许可证功能。"
+  },
+  "licErrNetwork": {
+    "message": "无法连接许可证服务器，请检查网络后重试。"
+  },
+  "licErrInvalid": {
+    "message": "该密钥未激活。可能已被撤销、已过期或输入有误。"
+  },
+  "licErrServer": {
+    "message": "许可证服务器错误（$1），请稍后重试。"
+  },
+  "licErrRejected": {
+    "message": "许可证服务器拒绝了请求（$1）。"
+  },
+  "licErrWrongProduct": {
+    "message": "此密钥不适用于 HushPrompt 方案。"
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — 本地 AI 隐私防火墙：此标签页未启用遮蔽。请刷新页面。"
+  },
+  "welcomeTitle": {
+    "message": "欢迎使用 HushPrompt — 本地 AI 隐私防火墙"
+  },
+  "welcomeHeading": {
+    "message": "欢迎 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "您的提示会在到达 AI 聊天前，先在您的电脑上检查。"
+  },
+  "step1Title": {
+    "message": "1. 敏感信息在发送前被遮蔽"
+  },
+  "step1Body": {
+    "message": "可检测 API 密钥、令牌、连接字符串、邮箱、IP 地址和电话号码"
+  },
+  "step2Title": {
+    "message": "2. 回复会在您的屏幕上还原"
+  },
+  "step3Title": {
+    "message": "3. 添加您的客户和项目名称"
+  },
+  "step4Title": {
+    "message": "4. 检查是否正常工作"
+  },
+  "step1Desc": {
+    "message": "API 密钥、令牌、连接字符串、邮箱、IP 地址和电话号码会在本地检测。发送提示前，您会看到审阅面板，并可选择要遮蔽的内容。"
+  },
+  "step2Desc": {
+    "message": "像 $1 这样的占位符会在助手的回复中换回真实值，因此您的工作流程看起来一切正常。"
+  },
+  "step3Desc": {
+    "message": "名称不会被自动检测。请打开扩展程序弹窗，将其添加到“$1”下，或导入列表。"
+  },
+  "step4Desc": {
+    "message": "打开受支持的聊天页面，然后在弹窗中使用“$1”。它只使用测试值，从不发送任何内容。"
+  },
+  "welcomeNote": {
+    "message": "提示绝不会发送到任何服务器。付费方案会向 Polar.sh 进行一次许可证检查。您可随时通过弹窗开关或快捷键 $1（Mac 上为 Command+Shift+Y）暂停遮蔽。"
   }
 }

@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Dosyada tekrar eden, büyük harfle başlayan adlar"
+  },
+  "brandTag": {
+    "message": "Yerel YZ Gizliliği"
+  },
+  "checkingTab": {
+    "message": "Sekme kontrol ediliyor…"
+  },
+  "planFree": {
+    "message": "Ücretsiz"
+  },
+  "planFreeHint": {
+    "message": "Özel terim ve kural sayısı sınırlı. Çalışma alanları, kural paketleri ve günlük temizleme için yükseltin."
+  },
+  "optLifetime": {
+    "message": "Ömür boyu (USD 5, tek seferlik)"
+  },
+  "buyBtn": {
+    "message": "Abone ol / Satın al"
+  },
+  "viewPlans": {
+    "message": "Planları gör ↗"
+  },
+  "activateBtn": {
+    "message": "Etkinleştir"
+  },
+  "deactivateBtn": {
+    "message": "Bu tarayıcıyı devre dışı bırak"
+  },
+  "profilesTitle": {
+    "message": "Çalışma Alanı Profilleri"
+  },
+  "profilesHint": {
+    "message": "Müşteriler, projeler veya kişisel sohbetler için ayrı terim ve kural kümeleri arasında geçiş yapın."
+  },
+  "addProfileBtn": {
+    "message": "+ Ekle"
+  },
+  "packsTitle": {
+    "message": "Kural Paketleri ve Günlük Temizleyici"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "Tek tıkla kural paketleri ve yapıştırılan günlük, JSON veya SQL dökümleri için anında yerel temizleme."
+  },
+  "packCloud": {
+    "message": "Bulut ve DevOps Paketi"
+  },
+  "packFintech": {
+    "message": "FinTech & Faturalandırma Paketi"
+  },
+  "packAgency": {
+    "message": "Ajans & Müşteri Paketi"
+  },
+  "applyPackBtn": {
+    "message": "Paketi uygula"
+  },
+  "scrubTitle": {
+    "message": "Yapıştırmadan önce günlüğü/dökümü temizle"
+  },
+  "scrubCopyBtn": {
+    "message": "Temizle ve kopyala"
+  },
+  "themeToggleLabel": {
+    "message": "Koyu veya açık temayı değiştir"
+  },
+  "languageLabel": {
+    "message": "Dil"
+  },
+  "planToBuyLabel": {
+    "message": "Satın alınacak paket"
+  },
+  "licenseKeyLabel": {
+    "message": "Abonelik lisans anahtarı"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Lisans anahtarınızı yapıştırın"
+  },
+  "profileSelectLabel": {
+    "message": "Etkin çalışma alanı profili"
+  },
+  "newProfilePlaceholder": {
+    "message": "Yeni profil adı"
+  },
+  "rulePackLabel": {
+    "message": "Kural paketi"
+  },
+  "logInputPlaceholder": {
+    "message": "Günlük, yığın izi veya env/SQL satırlarını yapıştırın..."
+  },
+  "scrubOutputLabel": {
+    "message": "Temizlenmiş çıktı"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "Temizlenmiş çıktı burada görünür..."
+  },
+  "scanFileLabel": {
+    "message": "Taranacak metin dosyası"
+  },
+  "scanOutputLabel": {
+    "message": "Maskelenmiş dosya metni"
+  },
+  "themeToLight": {
+    "message": "Açık moda geç"
+  },
+  "themeToDark": {
+    "message": "Koyu moda geç"
+  },
+  "planSummaryFree": {
+    "message": "Ücretsiz: en fazla $1 özel terim ve $2 kural. Çalışma alanları, kural paketleri ve günlük temizleme için yükseltin."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): en fazla $3 terim, $4 kural ve $5 çalışma alanı profili."
+  },
+  "defaultWorkspace": {
+    "message": "Varsayılan Çalışma Alanı"
+  },
+  "buyPlanLabel": {
+    "message": "$1 satın al"
+  },
+  "openingCheckout": {
+    "message": "$1 için ödeme açılıyor..."
+  },
+  "checkingKey": {
+    "message": "Anahtar kontrol ediliyor…"
+  },
+  "activatedPlan": {
+    "message": "$1 etkinleştirildi!"
+  },
+  "activationFailed": {
+    "message": "Etkinleştirme başarısız. Tekrar deneyin."
+  },
+  "noLicenseActive": {
+    "message": "Bu tarayıcıda etkin bir lisans yok."
+  },
+  "deactivatedOk": {
+    "message": "Bu tarayıcı devre dışı bırakıldı. Ücretsiz paket geri yüklendi."
+  },
+  "deactivateFailed": {
+    "message": "Devre dışı bırakılamadı. Tekrar deneyin."
+  },
+  "profileLimit": {
+    "message": "$1'den fazla profil için yükseltin."
+  },
+  "enterProfileName": {
+    "message": "Bir profil adı girin."
+  },
+  "profileCreated": {
+    "message": "\"$1\" oluşturuldu"
+  },
+  "profileSwitched": {
+    "message": "\"$1\" olarak değiştirildi"
+  },
+  "packNeedsPro": {
+    "message": "Kural paketleri bir Pro özelliğidir. Uygulamak için yükseltin."
+  },
+  "packApplied": {
+    "message": "$1 uygulandı"
+  },
+  "scrubNeedsPro": {
+    "message": "Günlük Temizleyici bir Pro abonelik özelliğidir."
+  },
+  "pasteLogFirst": {
+    "message": "Önce günlük metnini yapıştırın."
+  },
+  "scrubbedCount": {
+    "message": "$1 öğe temizlendi"
+  },
+  "noRepeatedNames": {
+    "message": "Tekrar eden ad bulunamadı."
+  },
+  "alreadyInTerms": {
+    "message": "Zaten terimleriniz arasında."
+  },
+  "termLimit": {
+    "message": "Terim sınırına ulaşıldı (bu pakette $1)."
+  },
+  "termAdded": {
+    "message": "\"$1\" eklendi"
+  },
+  "batchNeedsPro": {
+    "message": "Birden fazla dosyayı aynı anda tarama bir Pro özelliğidir."
+  },
+  "batchMax": {
+    "message": "Bir seferde en fazla $1 dosya tarayın."
+  },
+  "scanComplete": {
+    "message": "Tarama tamamlandı"
+  },
+  "noSensitiveFound": {
+    "message": "$1 içinde hassas öğe bulunamadı."
+  },
+  "scanSummary": {
+    "message": "$2 dosyada $1 öğe maskelendi. $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "Dosya 1 MB'tan büyük. Bölüp parçaları tarayın."
+  },
+  "scanErrEmpty": {
+    "message": "Dosya boş."
+  },
+  "scanErrBinary": {
+    "message": "Bu bir metin dosyası gibi görünmüyor. Yalnızca metin biçimlerini tarayın."
+  },
+  "scanErrTooLong": {
+    "message": "Dosyada 200.000'den fazla karakter var. Bölüp parçaları tarayın."
+  },
+  "ruleErrName": {
+    "message": "Ad 1–40 karakter olmalıdır."
+  },
+  "ruleErrPattern": {
+    "message": "Desen 1–$1 karakter olmalıdır."
+  },
+  "ruleErrNested": {
+    "message": "Desende çok yavaş olabilecek iç içe bir tekrar var. Basitleştirin."
+  },
+  "ruleErrInvalid": {
+    "message": "Geçersiz desen: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "Desen boş metinle eşleşmemelidir."
+  },
+  "ruleErrNameChars": {
+    "message": "Ad harf veya rakam içermelidir."
+  },
+  "stDetect": {
+    "message": "Test API anahtarını ve e-postasını algılar (canary)"
+  },
+  "stMaskBoth": {
+    "message": "Her iki test değerini de maskeler"
+  },
+  "stPromptFound": {
+    "message": "İstem kutusu bulundu"
+  },
+  "stSelector": {
+    "message": "seçici: $1"
+  },
+  "stSendFound": {
+    "message": "Gönder düğmesi bulundu"
+  },
+  "stBoxEmpty": {
+    "message": "İstem kutusu boş"
+  },
+  "stClearFirst": {
+    "message": "İstem kutusunu temizleyin ve öz testi yeniden çalıştırın."
+  },
+  "stCanaryReached": {
+    "message": "Test metni istem kutusuna ulaştı"
+  },
+  "stGateFlags": {
+    "message": "Kapı, istem kutusundaki test değerini işaretledi"
+  },
+  "stWritten": {
+    "message": "Maskelenmiş metin istem kutusuna geri yazıldı"
+  },
+  "stRawRemains": {
+    "message": "Maskeleme sonrasında ham anahtar hâlâ mevcut."
+  },
+  "stWriteOk": {
+    "message": "İstem kutusuna yazma başarılı"
+  },
+  "stCleared": {
+    "message": "Test sonrası istem kutusu temizlendi"
+  },
+  "stClearManual": {
+    "message": "İstem kutusunu elle temizleyin."
+  },
+  "stCrashed": {
+    "message": "Öz test çöktü"
+  },
+  "licErrBadFormat": {
+    "message": "Satın alma e-postanızdaki lisans anahtarını girin."
+  },
+  "licErrNotConfigured": {
+    "message": "Bu sürümde lisanslama yapılandırılmamış."
+  },
+  "licErrNetwork": {
+    "message": "Lisans sunucusuna ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "licErrInvalid": {
+    "message": "Bu anahtar etkin değil. İptal edilmiş, süresi dolmuş veya yanlış yazılmış olabilir."
+  },
+  "licErrServer": {
+    "message": "Lisans sunucusu hatası ($1). Daha sonra tekrar deneyin."
+  },
+  "licErrRejected": {
+    "message": "Lisans sunucusu isteği reddetti ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "Bu anahtar bir HushPrompt paketine ait değil."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Yerel YZ Gizlilik Duvarı: Bu sekmede maskeleme ETKİN DEĞİL. Sayfayı yenileyin."
+  },
+  "welcomeTitle": {
+    "message": "HushPrompt'a hoş geldiniz — Yerel YZ Gizlilik Duvarı"
+  },
+  "welcomeHeading": {
+    "message": "Hoş geldiniz 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "İstemleriniz bir YZ sohbetine ulaşmadan önce bilgisayarınızda kontrol edilir."
+  },
+  "step1Title": {
+    "message": "1. Gizli bilgiler gönderilmeden önce maskelenir"
+  },
+  "step1Body": {
+    "message": "API anahtarları, belirteçler, bağlantı dizeleri, e-postalar, IP adresleri ve telefon numaraları algılanır"
+  },
+  "step2Title": {
+    "message": "2. Yanıtlar ekranınızda geri yüklenir"
+  },
+  "step3Title": {
+    "message": "3. Müşteri ve proje adlarınızı ekleyin"
+  },
+  "step4Title": {
+    "message": "4. Çalıştığını kontrol edin"
+  },
+  "step1Desc": {
+    "message": "API anahtarları, belirteçler, bağlantı dizeleri, e-postalar, IP adresleri ve telefon numaraları yerel olarak algılanır. İstem gönderilmeden önce bir inceleme paneli görür ve neyi maskeleyeceğinizi seçersiniz."
+  },
+  "step2Desc": {
+    "message": "$1 gibi yer tutucular, asistanın yanıtında gerçek değerlerle yeniden değiştirilir; böylece iş akışınız normal görünür."
+  },
+  "step3Desc": {
+    "message": "Adlar otomatik olarak algılanmaz. Eklentinin açılır penceresini açın ve bunları $1 altına ekleyin ya da bir liste içe aktarın."
+  },
+  "step4Desc": {
+    "message": "Desteklenen bir sohbeti açın, ardından açılır penceredeki $1 düğmesini kullanın. Yalnızca test değerleri kullanır ve hiçbir şey göndermez."
+  },
+  "welcomeNote": {
+    "message": "İstemler asla bir sunucuya gönderilmez. Ücretli paketler Polar.sh ile bir lisans kontrolü yapar. Maskelemeyi istediğiniz zaman açılır penceredeki anahtar veya $1 kısayoluyla duraklatabilirsiniz (Mac'te Command+Shift+Y)."
   }
 }

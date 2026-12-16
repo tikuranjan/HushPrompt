@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "ファイル内で繰り返し出現する大文字で始まる名前"
+  },
+  "brandTag": {
+    "message": "ローカル AI プライバシー"
+  },
+  "checkingTab": {
+    "message": "タブを確認中…"
+  },
+  "planFree": {
+    "message": "無料"
+  },
+  "planFreeHint": {
+    "message": "カスタム用語とルールは制限付きです。ワークスペース、ルールパック、ログのスクラブ機能はアップグレードで利用できます。"
+  },
+  "optLifetime": {
+    "message": "買い切り（USD 5・一回払い）"
+  },
+  "buyBtn": {
+    "message": "購入する"
+  },
+  "viewPlans": {
+    "message": "プランを見る ↗"
+  },
+  "activateBtn": {
+    "message": "有効化"
+  },
+  "deactivateBtn": {
+    "message": "このブラウザの有効化を解除"
+  },
+  "profilesTitle": {
+    "message": "ワークスペースプロファイル"
+  },
+  "profilesHint": {
+    "message": "顧客、プロジェクト、個人チャットごとに、用語とルールのセットを切り替えられます。"
+  },
+  "addProfileBtn": {
+    "message": "+ 追加"
+  },
+  "packsTitle": {
+    "message": "ルールパックとログのスクラブ"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "ワンクリックのルールパックと、貼り付けたログ・JSON・SQLダンプのローカルでの即時スクラブ。"
+  },
+  "packCloud": {
+    "message": "クラウド & DevOps パック"
+  },
+  "packFintech": {
+    "message": "FinTech & 請求パック"
+  },
+  "packAgency": {
+    "message": "代理店 & クライアントパック"
+  },
+  "applyPackBtn": {
+    "message": "パックを適用"
+  },
+  "scrubTitle": {
+    "message": "貼り付け前にログ／ダンプをスクラブ"
+  },
+  "scrubCopyBtn": {
+    "message": "スクラブしてコピー"
+  },
+  "themeToggleLabel": {
+    "message": "ダークモードとライトモードを切り替え"
+  },
+  "languageLabel": {
+    "message": "言語"
+  },
+  "planToBuyLabel": {
+    "message": "購入するプラン"
+  },
+  "licenseKeyLabel": {
+    "message": "サブスクリプションのライセンスキー"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "ライセンスキーを貼り付け"
+  },
+  "profileSelectLabel": {
+    "message": "使用中のワークスペースプロファイル"
+  },
+  "newProfilePlaceholder": {
+    "message": "新しいプロファイル名"
+  },
+  "rulePackLabel": {
+    "message": "ルールパック"
+  },
+  "logInputPlaceholder": {
+    "message": "ログ、スタックトレース、env/SQL の行を貼り付け…"
+  },
+  "scrubOutputLabel": {
+    "message": "スクラブ後の出力"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "スクラブ後の出力がここに表示されます…"
+  },
+  "scanFileLabel": {
+    "message": "スキャンするテキストファイル"
+  },
+  "scanOutputLabel": {
+    "message": "マスク済みのファイル内容"
+  },
+  "themeToLight": {
+    "message": "ライトモードに切り替え"
+  },
+  "themeToDark": {
+    "message": "ダークモードに切り替え"
+  },
+  "planSummaryFree": {
+    "message": "無料: カスタム用語は$1件、ルールは$2件まで。ワークスペース、ルールパック、ログのスクラブはアップグレードで利用できます。"
+  },
+  "planSummaryPaid": {
+    "message": "$1（$2）: 用語は$3件、ルールは$4件、ワークスペースプロファイルは$5件まで。"
+  },
+  "defaultWorkspace": {
+    "message": "デフォルトのワークスペース"
+  },
+  "buyPlanLabel": {
+    "message": "$1を購入"
+  },
+  "openingCheckout": {
+    "message": "$1の購入画面を開いています…"
+  },
+  "checkingKey": {
+    "message": "キーを確認中…"
+  },
+  "activatedPlan": {
+    "message": "$1を有効化しました！"
+  },
+  "activationFailed": {
+    "message": "有効化に失敗しました。もう一度お試しください。"
+  },
+  "noLicenseActive": {
+    "message": "このブラウザで有効なライセンスはありません。"
+  },
+  "deactivatedOk": {
+    "message": "このブラウザの有効化を解除しました。無料プランに戻りました。"
+  },
+  "deactivateFailed": {
+    "message": "無効化できませんでした。もう一度お試しください。"
+  },
+  "profileLimit": {
+    "message": "$1件を超えるプロファイルはアップグレードで利用できます。"
+  },
+  "enterProfileName": {
+    "message": "プロファイル名を入力してください。"
+  },
+  "profileCreated": {
+    "message": "「$1」を作成しました"
+  },
+  "profileSwitched": {
+    "message": "「$1」に切り替えました"
+  },
+  "packNeedsPro": {
+    "message": "ルールパックは Pro の機能です。適用するにはアップグレードしてください。"
+  },
+  "packApplied": {
+    "message": "$1を適用しました"
+  },
+  "scrubNeedsPro": {
+    "message": "ログスクラバーは Pro サブスクリプションの機能です。"
+  },
+  "pasteLogFirst": {
+    "message": "先にログのテキストを貼り付けてください。"
+  },
+  "scrubbedCount": {
+    "message": "$1 件をスクラブしました"
+  },
+  "noRepeatedNames": {
+    "message": "繰り返し出現する名前は見つかりませんでした。"
+  },
+  "alreadyInTerms": {
+    "message": "すでに用語に登録されています。"
+  },
+  "termLimit": {
+    "message": "用語の上限に達しました（このプランでは$1件）。"
+  },
+  "termAdded": {
+    "message": "「$1」を追加しました"
+  },
+  "batchNeedsPro": {
+    "message": "複数のファイルを一度にスキャンするのは Pro の機能です。"
+  },
+  "batchMax": {
+    "message": "一度にスキャンできるのは最大 $1 ファイルです。"
+  },
+  "scanComplete": {
+    "message": "スキャン完了"
+  },
+  "noSensitiveFound": {
+    "message": "$1 に機密項目は見つかりませんでした。"
+  },
+  "scanSummary": {
+    "message": "$2 個のファイルで $1 件をマスクしました。$3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "ファイルが 1 MB を超えています。分割して各部分をスキャンしてください。"
+  },
+  "scanErrEmpty": {
+    "message": "ファイルが空です。"
+  },
+  "scanErrBinary": {
+    "message": "テキストファイルではないようです。テキスト形式のファイルのみスキャンできます。"
+  },
+  "scanErrTooLong": {
+    "message": "ファイルの文字数が 200,000 を超えています。分割して各部分をスキャンしてください。"
+  },
+  "ruleErrName": {
+    "message": "名前は 1〜40 文字で入力してください。"
+  },
+  "ruleErrPattern": {
+    "message": "パターンは 1〜$1 文字で入力してください。"
+  },
+  "ruleErrNested": {
+    "message": "パターンに入れ子の繰り返しがあり、非常に遅くなる可能性があります。簡略化してください。"
+  },
+  "ruleErrInvalid": {
+    "message": "無効なパターン: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "パターンが空のテキストに一致してはいけません。"
+  },
+  "ruleErrNameChars": {
+    "message": "名前には文字または数字を含める必要があります。"
+  },
+  "stDetect": {
+    "message": "カナリア用の API キーとメールアドレスを検出"
+  },
+  "stMaskBoth": {
+    "message": "両方のテスト値をマスク"
+  },
+  "stPromptFound": {
+    "message": "プロンプト入力欄が見つかりました"
+  },
+  "stSelector": {
+    "message": "セレクター: $1"
+  },
+  "stSendFound": {
+    "message": "送信ボタンが見つかりました"
+  },
+  "stBoxEmpty": {
+    "message": "プロンプト入力欄が空です"
+  },
+  "stClearFirst": {
+    "message": "プロンプト入力欄を空にしてから、もう一度セルフテストを実行してください。"
+  },
+  "stCanaryReached": {
+    "message": "テスト用テキストがプロンプト入力欄に届きました"
+  },
+  "stGateFlags": {
+    "message": "ゲートがプロンプト入力欄のテスト値を検出"
+  },
+  "stWritten": {
+    "message": "マスク済みのテキストをプロンプト入力欄に書き戻しました"
+  },
+  "stRawRemains": {
+    "message": "マスク後も元のキーが残っています。"
+  },
+  "stWriteOk": {
+    "message": "プロンプト入力欄への書き込みに成功しました"
+  },
+  "stCleared": {
+    "message": "テスト後にプロンプト入力欄を空にしました"
+  },
+  "stClearManual": {
+    "message": "プロンプト入力欄を手動で空にしてください。"
+  },
+  "stCrashed": {
+    "message": "セルフテストが異常終了しました"
+  },
+  "licErrBadFormat": {
+    "message": "購入メールに記載されたライセンスキーを入力してください。"
+  },
+  "licErrNotConfigured": {
+    "message": "このビルドではライセンス機能が設定されていません。"
+  },
+  "licErrNetwork": {
+    "message": "ライセンスサーバーに接続できません。接続を確認して、もう一度お試しください。"
+  },
+  "licErrInvalid": {
+    "message": "このキーは有効ではありません。取り消された、期限切れ、または入力ミスの可能性があります。"
+  },
+  "licErrServer": {
+    "message": "ライセンスサーバーのエラーです（$1）。後でもう一度お試しください。"
+  },
+  "licErrRejected": {
+    "message": "ライセンスサーバーがリクエストを拒否しました（$1）。"
+  },
+  "licErrWrongProduct": {
+    "message": "このキーは HushPrompt のプランではありません。"
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — ローカル AI プライバシーファイアウォール：このタブではマスクが有効になっていません。ページを再読み込みしてください。"
+  },
+  "welcomeTitle": {
+    "message": "HushPrompt へようこそ — ローカル AI プライバシーファイアウォール"
+  },
+  "welcomeHeading": {
+    "message": "ようこそ 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "プロンプトは AI チャットに届く前に、お使いのコンピューター上でチェックされます。"
+  },
+  "step1Title": {
+    "message": "1. 機密情報は送信前にマスクされます"
+  },
+  "step1Body": {
+    "message": "API キー、トークン、接続文字列、メールアドレス、IP アドレス、電話番号を検出します"
+  },
+  "step2Title": {
+    "message": "2. 返信は画面上で元に戻されます"
+  },
+  "step3Title": {
+    "message": "3. クライアント名とプロジェクト名を追加"
+  },
+  "step4Title": {
+    "message": "4. 動作を確認する"
+  },
+  "step1Desc": {
+    "message": "APIキー、トークン、接続文字列、メールアドレス、IPアドレス、電話番号はローカルで検出されます。プロンプトを送信する前に確認パネルが表示され、マスクする項目を選べます。"
+  },
+  "step2Desc": {
+    "message": "$1 のようなプレースホルダーは、アシスタントの返信で実際の値に戻されるため、いつも通りの操作感で使えます。"
+  },
+  "step3Desc": {
+    "message": "名前は自動では検出されません。拡張機能のポップアップを開き、$1 に追加するか、リストをインポートしてください。"
+  },
+  "step4Desc": {
+    "message": "対応しているチャットを開き、ポップアップの $1 を使ってください。テスト用の値のみを使用し、何も送信しません。"
+  },
+  "welcomeNote": {
+    "message": "プロンプトがサーバーに送信されることはありません。有料プランでは Polar.sh でライセンスを 1 回確認します。ポップアップのスイッチまたはショートカット $1（Mac では Command+Shift+Y）でいつでもマスクを一時停止できます。"
   }
 }

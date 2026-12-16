@@ -1,12 +1,11 @@
 // popup/popup.js
 import { validateRule, detectSecrets } from '../src/detectors.js';
 import { t, setActiveLanguage, getEffectiveLanguage, isRtlLanguage, SUPPORTED_LANGUAGES } from '../src/i18n.js';
-import { getPlanConfig, getCheckoutUrl, isProPlan, PLANS } from '../src/license.js';
+import { getPlanConfig, getCheckoutUrl, isProPlan } from '../src/license.js';
 import { createLicenseApi, LicenseError } from '../src/entitlement.js';
 import { RULE_PACKS, normalizeProfiles, buildRedactedBundle } from '../src/pro-packs.js';
 import { SessionVault } from '../src/vault.js';
 import { validateScanInput, suggestNames, scanText, SCAN_ACCEPT } from '../src/file-scan.js';
-import { buildActivityReport } from '../src/activity-report.js';
 
 const TYPE_KEYS = {
   EMAIL: 'typeEmail', API_TOKEN: 'typeApiToken', AWS_KEY: 'typeAwsKey', PRIVATE_KEY: 'typePrivateKey',
@@ -151,8 +150,8 @@ function applyTheme(mode) {
     // When currently dark, show sun (☀️) to switch to light; when light, show moon (🌙) to switch to dark.
     const isDark = effective === 'dark';
     themeToggleBtn.textContent = isDark ? '☀️' : '🌙';
-    themeToggleBtn.title = isDark ? 'Switch to light mode' : 'Switch to dark mode';
-    themeToggleBtn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    themeToggleBtn.title = isDark ? t('themeToLight') : t('themeToDark');
+    themeToggleBtn.setAttribute('aria-label', isDark ? t('themeToLight') : t('themeToDark'));
     themeToggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
   }
 }
@@ -337,7 +336,7 @@ chrome.storage.onChanged.addListener((changes, area) => {
 addRuleBtn.addEventListener('click', () => {
   const candidate = { name: ruleName.value.trim(), pattern: rulePattern.value };
   const check = validateRule(candidate);
-  if (!check.ok) return flash(ruleFeedback, t('ruleInvalid'));
+  if (!check.ok) return flash(ruleFeedback, ruleErrorText(check));
 
   chrome.storage.local.get({ customRules: [] }, (res) => {
     const rules = res.customRules || [];
@@ -360,7 +359,7 @@ ruleTest.addEventListener('input', () => {
   const name = ruleName.value.trim() || 'Test';
   const check = validateRule({ name, pattern: rulePattern.value });
   if (!check.ok) {
-    ruleTestResult.textContent = t('ruleInvalid');
+    ruleTestResult.textContent = ruleErrorText(check);
     return;
   }
   const matches = detectSecrets(ruleTest.value, [], [check]).filter((m) => m.type === check.type);
@@ -439,8 +438,8 @@ function renderPlanUi() {
   if (planBadge) planBadge.textContent = `${cfg.label} · ${cfg.priceLabel}`;
   if (planSummary) {
     planSummary.textContent = cfg.id === 'free'
-      ? `Free tier: up to ${cfg.maxCustomTerms} terms & ${cfg.maxCustomRules} rules. Select Pro or Team to test full workspaces, rule packs, and log scrubbing.`
-      : `${cfg.label} (${cfg.priceLabel}): up to ${cfg.maxCustomTerms} terms, ${cfg.maxCustomRules} rules, and ${cfg.maxProfiles} workspace profiles enabled.`;
+      ? t('planSummaryFree', [String(cfg.maxCustomTerms), String(cfg.maxCustomRules)])
+      : t('planSummaryPaid', [cfg.label, cfg.priceLabel, String(cfg.maxCustomTerms), String(cfg.maxCustomRules), String(cfg.maxProfiles)]);
   }
   if (profileCountBadge) {
     profileCountBadge.textContent = `${workspaceState.profiles.length} / ${cfg.maxProfiles}`;
@@ -453,7 +452,7 @@ function renderProfilesDropdown() {
   workspaceState.profiles.forEach((p) => {
     const opt = document.createElement('option');
     opt.value = p.id;
-    opt.textContent = p.name;
+    opt.textContent = p.id === 'default' ? t('defaultWorkspace') : p.name;
     profileSelect.appendChild(opt);
   });
   profileSelect.value = workspaceState.activeProfileId;
@@ -493,11 +492,31 @@ chrome.storage.local.get({ plan: 'free', profiles: null, activeProfileId: 'defau
 const buyPlanBtn = document.getElementById('buy-plan-btn');
 const deactivateLicenseBtn = document.getElementById('deactivate-license');
 const licenseApi = createLicenseApi();
+
+const LICENSE_ERROR_KEYS = {
+  bad_format: 'licErrBadFormat',
+  not_configured: 'licErrNotConfigured',
+  network: 'licErrNetwork',
+  invalid: 'licErrInvalid',
+  server: 'licErrServer',
+  rejected: 'licErrRejected',
+  wrong_product: 'licErrWrongProduct',
+};
+
+function licenseErrorText(err, fallbackKey) {
+  const key = err instanceof LicenseError ? LICENSE_ERROR_KEYS[err.code] : null;
+  if (!key) return t(fallbackKey);
+  return t(key, err.status !== undefined ? [String(err.status)] : []);
+}
+
+// Validation errors come back as message keys, with an optional detail value.
+function ruleErrorText(check) {
+  return t(check.error, check.detail !== undefined ? [check.detail] : []);
+}
 const pricingLink = document.getElementById('pricing-link');
 
 // The dropdown only chooses which plan to buy. It never changes the plan this browser has.
 function buyTarget() {
-  const v = planSelect ? planSelect.value : '';
   return 'lifetime';
 }
 
@@ -505,7 +524,7 @@ function updateBuyButtonLabel() {
   const target = buyTarget();
   if (pricingLink) pricingLink.href = getCheckoutUrl(target);
   if (!buyPlanBtn) return;
-  buyPlanBtn.textContent = `Buy ${getPlanConfig(target).priceLabel}`;
+  buyPlanBtn.textContent = t('buyPlanLabel', [getPlanConfig(target).priceLabel]);
 }
 
 if (planSelect) planSelect.addEventListener('change', updateBuyButtonLabel);
@@ -520,7 +539,7 @@ if (buyPlanBtn) {
     } else {
       window.open(url, '_blank', 'noopener,noreferrer');
     }
-    if (subFeedback) flash(subFeedback, `Opening checkout for ${getPlanConfig(targetPlan).label}...`, 3500);
+    if (subFeedback) flash(subFeedback, t('openingCheckout', [getPlanConfig(targetPlan).label]), 3500);
   });
 }
 
@@ -546,15 +565,15 @@ async function refreshLicense() {
 
 if (activateLicenseBtn) {
   activateLicenseBtn.addEventListener('click', async () => {
-    flash(subFeedback, 'Checking key…', 5000);
+    flash(subFeedback, t('checkingKey'), 5000);
     try {
       const entitlement = await licenseApi.activate(licenseKeyInput ? licenseKeyInput.value : '');
       await chrome.storage.local.set({ entitlement, plan: entitlement.plan });
       if (licenseKeyInput) licenseKeyInput.value = '';
       applyPlan(entitlement.plan);
-      flash(subFeedback, `Activated ${getPlanConfig(entitlement.plan).label}!`);
+      flash(subFeedback, t('activatedPlan', [getPlanConfig(entitlement.plan).label]));
     } catch (err) {
-      const message = err instanceof LicenseError ? err.message : 'Activation failed. Try again.';
+      const message = licenseErrorText(err, 'activationFailed');
       flash(subFeedback, message, 4000);
     }
   });
@@ -564,16 +583,16 @@ if (deactivateLicenseBtn) {
   deactivateLicenseBtn.addEventListener('click', async () => {
     const { entitlement } = await chrome.storage.local.get({ entitlement: null });
     if (!entitlement) {
-      flash(subFeedback, 'No license is active in this browser.');
+      flash(subFeedback, t('noLicenseActive'));
       return;
     }
     try {
       await licenseApi.deactivate(entitlement);
       await chrome.storage.local.set({ entitlement: null, plan: 'free' });
       applyPlan('free');
-      flash(subFeedback, 'Deactivated this browser. Free plan restored.', 4000);
+      flash(subFeedback, t('deactivatedOk'), 4000);
     } catch (err) {
-      const message = err instanceof LicenseError ? err.message : 'Could not deactivate. Try again.';
+      const message = licenseErrorText(err, 'deactivateFailed');
       flash(subFeedback, message, 4000);
     }
   });
@@ -583,12 +602,12 @@ if (addProfileBtn) {
   addProfileBtn.addEventListener('click', () => {
     const cfg = getPlanConfig(currentPlan);
     if (workspaceState.profiles.length >= cfg.maxProfiles) {
-      if (profileFeedback) flash(profileFeedback, `Upgrade to Pro for more than ${cfg.maxProfiles} profile.`, 3500);
+      if (profileFeedback) flash(profileFeedback, t('profileLimit', [String(cfg.maxProfiles)]), 3500);
       return;
     }
     const name = (newProfileName ? newProfileName.value : '').trim();
     if (!name) {
-      if (profileFeedback) flash(profileFeedback, 'Enter a profile name.');
+      if (profileFeedback) flash(profileFeedback, t('enterProfileName'));
       return;
     }
     const id = `prof_${Date.now().toString(36)}`;
@@ -604,7 +623,7 @@ if (addProfileBtn) {
       customTermsInput.value = '';
       renderRules([]);
       renderProfilesDropdown();
-      if (profileFeedback) flash(profileFeedback, `Created "${name}"`);
+      if (profileFeedback) flash(profileFeedback, t('profileCreated', [name]));
     });
   });
 }
@@ -625,7 +644,7 @@ if (profileSelect) {
       customTermsInput.value = nextTerms.join(', ');
       renderRules(nextRules);
       renderPlanUi();
-      if (profileFeedback) flash(profileFeedback, `Switched to "${found.name}"`);
+      if (profileFeedback) flash(profileFeedback, t('profileSwitched', [found.name]));
     });
   });
 }
@@ -633,7 +652,7 @@ if (profileSelect) {
 if (applyRulePackBtn) {
   applyRulePackBtn.addEventListener('click', () => {
     if (!isProPlan(currentPlan)) {
-      if (scrubFeedback) flash(scrubFeedback, 'Select Pro Monthly, Pro Annual, or Team to apply Rule Packs.', 3500);
+      if (scrubFeedback) flash(scrubFeedback, t('packNeedsPro'), 3500);
       return;
     }
     const packId = rulePackSelect ? rulePackSelect.value : 'cloud-devops';
@@ -651,7 +670,7 @@ if (applyRulePackBtn) {
         customTermsInput.value = mergedTerms.join(', ');
         renderRules(mergedRules);
         syncCurrentProfileData(mergedTerms, mergedRules);
-        if (scrubFeedback) flash(scrubFeedback, `Applied ${pack.name}`);
+        if (scrubFeedback) flash(scrubFeedback, t('packApplied', [pack.name]));
       });
     });
   });
@@ -660,12 +679,12 @@ if (applyRulePackBtn) {
 if (scrubLogBtn) {
   scrubLogBtn.addEventListener('click', async () => {
     if (!isProPlan(currentPlan)) {
-      if (scrubFeedback) flash(scrubFeedback, 'Log Scrubber is a Pro subscription feature.', 3500);
+      if (scrubFeedback) flash(scrubFeedback, t('scrubNeedsPro'), 3500);
       return;
     }
     const raw = logScrubInput ? logScrubInput.value : '';
     if (!raw.trim()) {
-      if (scrubFeedback) flash(scrubFeedback, 'Paste log text first.');
+      if (scrubFeedback) flash(scrubFeedback, t('pasteLogFirst'));
       return;
     }
     chrome.storage.local.get({ customTerms: [], customRules: [] }, async (res) => {
@@ -680,7 +699,7 @@ if (scrubLogBtn) {
           await navigator.clipboard.writeText(finalOut);
         }
       } catch (_) {}
-      if (scrubFeedback) flash(scrubFeedback, `Scrubbed ${bundle.count} item(s)`);
+      if (scrubFeedback) flash(scrubFeedback, t('scrubbedCount', [String(bundle.count)]));
     });
   });
 }
@@ -699,7 +718,7 @@ function renderSuggestions(list) {
   if (list.length === 0) {
     const li = document.createElement('li');
     li.className = 'hint';
-    li.textContent = 'No repeated names found.';
+    li.textContent = t('noRepeatedNames');
     scanSuggestions.appendChild(li);
     return;
   }
@@ -722,11 +741,11 @@ function addSuggestedTerm(term, btn) {
     const existing = res.customTerms || [];
     const limit = getPlanConfig(currentPlan).maxCustomTerms;
     if (existing.some((e) => e.toLowerCase() === term.toLowerCase())) {
-      flash(scanFeedback, 'Already in your terms.');
+      flash(scanFeedback, t('alreadyInTerms'));
       return;
     }
     if (existing.length >= limit) {
-      flash(scanFeedback, `Term limit reached (${limit} on this plan).`, 3500);
+      flash(scanFeedback, t('termLimit', [String(limit)]), 3500);
       return;
     }
     const merged = [...existing, term];
@@ -735,7 +754,7 @@ function addSuggestedTerm(term, btn) {
       syncCurrentProfileData(merged, res.customRules || []);
       btn.disabled = true;
       btn.textContent = 'Added';
-      flash(scanFeedback, `Added "${term}"`);
+      flash(scanFeedback, t('termAdded', [term]));
     });
   });
 }
@@ -749,24 +768,24 @@ if (scanFileInput) {
     if (files.length === 0) return;
 
     if (files.length > 1 && !isProPlan(currentPlan)) {
-      flash(scanFeedback, 'Scanning several files at once is a Pro feature.', 3500);
+      flash(scanFeedback, t('batchNeedsPro'), 3500);
       return;
     }
     if (files.length > MAX_BATCH_FILES) {
-      flash(scanFeedback, `Scan up to ${MAX_BATCH_FILES} files at a time.`, 3500);
+      flash(scanFeedback, t('batchMax', [String(MAX_BATCH_FILES)]), 3500);
       return;
     }
 
     const docs = [];
     for (const file of files) {
       if (file.size > 1024 * 1024) {
-        flash(scanFeedback, `${file.name}: file is larger than 1 MB. Split it and scan the parts.`, 3500);
+        flash(scanFeedback, t('scanFileError', [file.name, t('scanErrTooLarge')]), 3500);
         return;
       }
       const text = await file.text();
       const check = validateScanInput(text, file.size);
       if (!check.ok) {
-        flash(scanFeedback, `${file.name}: ${check.error}`, 3500);
+        flash(scanFeedback, t('scanFileError', [file.name, t(check.error)]), 3500);
         return;
       }
       docs.push({ name: file.name, text });
@@ -792,11 +811,11 @@ if (scanFileInput) {
       const parts = Object.entries(byType).map(([type, n]) => `${typeLabel(type)}: ${n}`);
       const names = docs.map((d) => d.name).join(', ');
       scanSummary.textContent = total === 0
-        ? `No sensitive items found in ${names}.`
-        : `Masked ${total} item(s) in ${docs.length} file(s). ${parts.join(', ')}.`;
+        ? t('noSensitiveFound', [names])
+        : t('scanSummary', [String(total), String(docs.length), parts.join(', ') + '.']);
 
       renderSuggestions(suggestNames(docs.map((d) => d.text).join('\n'), res.customTerms || []));
-      flash(scanFeedback, 'Scan complete');
+      flash(scanFeedback, t('scanComplete'));
     });
   });
 }

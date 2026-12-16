@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "檔案中重複出現的首字母大寫名稱"
+  },
+  "brandTag": {
+    "message": "本機 AI 隱私"
+  },
+  "checkingTab": {
+    "message": "正在檢查分頁…"
+  },
+  "planFree": {
+    "message": "免費"
+  },
+  "planFreeHint": {
+    "message": "自訂詞條與規則有限。升級後可使用工作區、規則包和日誌清理功能。"
+  },
+  "optLifetime": {
+    "message": "終身版（USD 5，一次付款）"
+  },
+  "buyBtn": {
+    "message": "訂閱 / 購買"
+  },
+  "viewPlans": {
+    "message": "查看方案 ↗"
+  },
+  "activateBtn": {
+    "message": "啟用"
+  },
+  "deactivateBtn": {
+    "message": "停用此瀏覽器"
+  },
+  "profilesTitle": {
+    "message": "工作區設定檔"
+  },
+  "profilesHint": {
+    "message": "在客戶、專案或個人聊天之間切換獨立的詞條與規則集。"
+  },
+  "addProfileBtn": {
+    "message": "+ 新增"
+  },
+  "packsTitle": {
+    "message": "規則包與日誌清理"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "一鍵規則包，並即時在本機清理貼上的日誌、JSON 或 SQL 傾印。"
+  },
+  "packCloud": {
+    "message": "雲端與 DevOps 包"
+  },
+  "packFintech": {
+    "message": "金融科技與帳單包"
+  },
+  "packAgency": {
+    "message": "代理機構與客戶包"
+  },
+  "applyPackBtn": {
+    "message": "套用包"
+  },
+  "scrubTitle": {
+    "message": "貼上前清理日誌／傾印"
+  },
+  "scrubCopyBtn": {
+    "message": "清理並複製"
+  },
+  "themeToggleLabel": {
+    "message": "切換深色或淺色主題"
+  },
+  "languageLabel": {
+    "message": "語言"
+  },
+  "planToBuyLabel": {
+    "message": "要購買的方案"
+  },
+  "licenseKeyLabel": {
+    "message": "訂閱授權金鑰"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "貼上您的授權金鑰"
+  },
+  "profileSelectLabel": {
+    "message": "目前工作區設定檔"
+  },
+  "newProfilePlaceholder": {
+    "message": "新設定檔名稱"
+  },
+  "rulePackLabel": {
+    "message": "規則包"
+  },
+  "logInputPlaceholder": {
+    "message": "貼上日誌、堆疊追蹤或 env/SQL 行..."
+  },
+  "scrubOutputLabel": {
+    "message": "清理後的輸出"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "清理後的輸出將顯示在這裡..."
+  },
+  "scanFileLabel": {
+    "message": "要掃描的文字檔案"
+  },
+  "scanOutputLabel": {
+    "message": "遮蔽後的檔案文字"
+  },
+  "themeToLight": {
+    "message": "切換到淺色模式"
+  },
+  "themeToDark": {
+    "message": "切換到深色模式"
+  },
+  "planSummaryFree": {
+    "message": "免費版：最多 $1 個自訂詞條和 $2 條規則。升級後可使用工作區、規則包和日誌清理。"
+  },
+  "planSummaryPaid": {
+    "message": "$1（$2）：最多 $3 個詞條、$4 條規則和 $5 個工作區設定檔。"
+  },
+  "defaultWorkspace": {
+    "message": "預設工作區"
+  },
+  "buyPlanLabel": {
+    "message": "購買 $1"
+  },
+  "openingCheckout": {
+    "message": "正在開啟 $1 的結帳頁面..."
+  },
+  "checkingKey": {
+    "message": "正在檢查金鑰…"
+  },
+  "activatedPlan": {
+    "message": "已啟用 $1！"
+  },
+  "activationFailed": {
+    "message": "啟用失敗，請再試一次。"
+  },
+  "noLicenseActive": {
+    "message": "此瀏覽器中沒有已啟用的授權。"
+  },
+  "deactivatedOk": {
+    "message": "已停用此瀏覽器，已恢復免費方案。"
+  },
+  "deactivateFailed": {
+    "message": "無法停用，請再試一次。"
+  },
+  "profileLimit": {
+    "message": "升級後可建立超過 $1 個設定檔。"
+  },
+  "enterProfileName": {
+    "message": "請輸入設定檔名稱。"
+  },
+  "profileCreated": {
+    "message": "已建立「$1」"
+  },
+  "profileSwitched": {
+    "message": "已切換到「$1」"
+  },
+  "packNeedsPro": {
+    "message": "規則包是 Pro 功能。請升級後套用。"
+  },
+  "packApplied": {
+    "message": "已套用 $1"
+  },
+  "scrubNeedsPro": {
+    "message": "日誌清理器是 Pro 訂閱功能。"
+  },
+  "pasteLogFirst": {
+    "message": "請先貼上日誌文字。"
+  },
+  "scrubbedCount": {
+    "message": "已清理 $1 項"
+  },
+  "noRepeatedNames": {
+    "message": "未找到重複的名稱。"
+  },
+  "alreadyInTerms": {
+    "message": "已在您的詞條中。"
+  },
+  "termLimit": {
+    "message": "已達到詞條上限（此方案為 $1 個）。"
+  },
+  "termAdded": {
+    "message": "已新增「$1」"
+  },
+  "batchNeedsPro": {
+    "message": "同時掃描多個檔案是 Pro 功能。"
+  },
+  "batchMax": {
+    "message": "一次最多掃描 $1 個檔案。"
+  },
+  "scanComplete": {
+    "message": "掃描完成"
+  },
+  "noSensitiveFound": {
+    "message": "在 $1 中未發現敏感項目。"
+  },
+  "scanSummary": {
+    "message": "在 $2 個檔案中遮蔽了 $1 項。$3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "檔案超過 1 MB。請拆分後分別掃描。"
+  },
+  "scanErrEmpty": {
+    "message": "檔案為空。"
+  },
+  "scanErrBinary": {
+    "message": "這看起來不是文字檔案。只能掃描文字格式。"
+  },
+  "scanErrTooLong": {
+    "message": "檔案超過 200,000 個字元。請拆分後分別掃描。"
+  },
+  "ruleErrName": {
+    "message": "名稱必須為 1–40 個字元。"
+  },
+  "ruleErrPattern": {
+    "message": "模式必須為 1–$1 個字元。"
+  },
+  "ruleErrNested": {
+    "message": "模式包含可能非常慢的巢狀重複，請簡化。"
+  },
+  "ruleErrInvalid": {
+    "message": "無效的模式：$1"
+  },
+  "ruleErrEmpty": {
+    "message": "模式不能匹配空白文字。"
+  },
+  "ruleErrNameChars": {
+    "message": "名稱必須包含字母或數字。"
+  },
+  "stDetect": {
+    "message": "偵測金絲雀 API 金鑰與電子郵件"
+  },
+  "stMaskBoth": {
+    "message": "遮蔽兩個測試值"
+  },
+  "stPromptFound": {
+    "message": "已找到提示輸入框"
+  },
+  "stSelector": {
+    "message": "選擇器：$1"
+  },
+  "stSendFound": {
+    "message": "已找到傳送按鈕"
+  },
+  "stBoxEmpty": {
+    "message": "提示輸入框為空"
+  },
+  "stClearFirst": {
+    "message": "請清空提示輸入框，然後重新執行自我檢測。"
+  },
+  "stCanaryReached": {
+    "message": "測試文字已進入提示輸入框"
+  },
+  "stGateFlags": {
+    "message": "攔截器在提示輸入框中標記了測試值"
+  },
+  "stWritten": {
+    "message": "已將遮蔽後的文字寫回提示輸入框"
+  },
+  "stRawRemains": {
+    "message": "遮蔽後原始金鑰仍然存在。"
+  },
+  "stWriteOk": {
+    "message": "提示輸入框寫入成功"
+  },
+  "stCleared": {
+    "message": "測試後已清空提示輸入框"
+  },
+  "stClearManual": {
+    "message": "請手動清空提示輸入框。"
+  },
+  "stCrashed": {
+    "message": "自我檢測發生錯誤"
+  },
+  "licErrBadFormat": {
+    "message": "請輸入購買郵件中的授權金鑰。"
+  },
+  "licErrNotConfigured": {
+    "message": "此版本未設定授權功能。"
+  },
+  "licErrNetwork": {
+    "message": "無法連線授權伺服器，請檢查網路後再試一次。"
+  },
+  "licErrInvalid": {
+    "message": "此金鑰未啟用。可能已被撤銷、已過期或輸入錯誤。"
+  },
+  "licErrServer": {
+    "message": "授權伺服器錯誤（$1），請稍後再試。"
+  },
+  "licErrRejected": {
+    "message": "授權伺服器拒絕了請求（$1）。"
+  },
+  "licErrWrongProduct": {
+    "message": "此金鑰不適用於 HushPrompt 方案。"
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — 本機 AI 隱私防火牆：此分頁未啟用遮蔽。請重新整理頁面。"
+  },
+  "welcomeTitle": {
+    "message": "歡迎使用 HushPrompt — 本機 AI 隱私防火牆"
+  },
+  "welcomeHeading": {
+    "message": "歡迎 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "您的提示會在到達 AI 聊天前，先在您的電腦上檢查。"
+  },
+  "step1Title": {
+    "message": "1. 敏感資訊在傳送前被遮蔽"
+  },
+  "step1Body": {
+    "message": "可偵測 API 金鑰、權杖、連線字串、電子郵件、IP 位址和電話號碼"
+  },
+  "step2Title": {
+    "message": "2. 回覆會在您的螢幕上還原"
+  },
+  "step3Title": {
+    "message": "3. 新增您的客戶與專案名稱"
+  },
+  "step4Title": {
+    "message": "4. 檢查是否正常運作"
+  },
+  "step1Desc": {
+    "message": "API 金鑰、權杖、連線字串、電子郵件、IP 位址和電話號碼會在本機偵測。傳送提示前，您會看到審閱面板，並可選擇要遮蔽的內容。"
+  },
+  "step2Desc": {
+    "message": "像 $1 這樣的佔位符會在助理的回覆中換回真實值，因此您的工作流程看起來一切正常。"
+  },
+  "step3Desc": {
+    "message": "名稱不會被自動偵測。請開啟擴充功能彈出視窗，將其新增到「$1」下，或匯入清單。"
+  },
+  "step4Desc": {
+    "message": "開啟支援的聊天頁面，然後在彈出視窗中使用「$1」。它只使用測試值，絕不傳送任何內容。"
+  },
+  "welcomeNote": {
+    "message": "提示絕不會傳送到任何伺服器。付費方案會向 Polar.sh 進行一次授權檢查。您可隨時透過彈出視窗開關或快捷鍵 $1（Mac 上為 Command+Shift+Y）暫停遮蔽。"
   }
 }

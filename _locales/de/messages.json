@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Großgeschriebene Namen, die in der Datei wiederholt vorkommen"
+  },
+  "brandTag": {
+    "message": "Lokaler KI-Datenschutz"
+  },
+  "checkingTab": {
+    "message": "Tab wird geprüft…"
+  },
+  "planFree": {
+    "message": "Kostenlos"
+  },
+  "planFreeHint": {
+    "message": "Begrenzte eigene Begriffe und Regeln. Upgrade für Arbeitsbereiche, Regelpakete und das Bereinigen von Protokollen."
+  },
+  "optLifetime": {
+    "message": "Lebenslang (USD 5, einmalig)"
+  },
+  "buyBtn": {
+    "message": "Abonnieren / Kaufen"
+  },
+  "viewPlans": {
+    "message": "Pläne ansehen ↗"
+  },
+  "activateBtn": {
+    "message": "Aktivieren"
+  },
+  "deactivateBtn": {
+    "message": "Diesen Browser deaktivieren"
+  },
+  "profilesTitle": {
+    "message": "Arbeitsbereichsprofile"
+  },
+  "profilesHint": {
+    "message": "Wechseln Sie zwischen getrennten Begriffs- und Regelsätzen für Kunden, Projekte oder private Chats."
+  },
+  "addProfileBtn": {
+    "message": "+ Hinzufügen"
+  },
+  "packsTitle": {
+    "message": "Regelpakete & Protokollbereinigung"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "Regelpakete mit einem Klick und sofortige lokale Bereinigung von eingefügten Protokollen, JSON oder SQL-Dumps."
+  },
+  "packCloud": {
+    "message": "Cloud- & DevOps-Paket"
+  },
+  "packFintech": {
+    "message": "FinTech- & Abrechnungspaket"
+  },
+  "packAgency": {
+    "message": "Agentur- & Kundenpaket"
+  },
+  "applyPackBtn": {
+    "message": "Paket anwenden"
+  },
+  "scrubTitle": {
+    "message": "Protokoll oder Dump vor dem Einfügen bereinigen"
+  },
+  "scrubCopyBtn": {
+    "message": "Bereinigen & kopieren"
+  },
+  "themeToggleLabel": {
+    "message": "Dunkles oder helles Design umschalten"
+  },
+  "languageLabel": {
+    "message": "Sprache"
+  },
+  "planToBuyLabel": {
+    "message": "Zu kaufender Plan"
+  },
+  "licenseKeyLabel": {
+    "message": "Lizenzschlüssel des Abos"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Fügen Sie Ihren Lizenzschlüssel ein"
+  },
+  "profileSelectLabel": {
+    "message": "Aktives Arbeitsbereichsprofil"
+  },
+  "newProfilePlaceholder": {
+    "message": "Name des neuen Profils"
+  },
+  "rulePackLabel": {
+    "message": "Regelpaket"
+  },
+  "logInputPlaceholder": {
+    "message": "Protokolle, Stacktraces oder env-/SQL-Zeilen einfügen..."
+  },
+  "scrubOutputLabel": {
+    "message": "Bereinigte Ausgabe"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "Die bereinigte Ausgabe erscheint hier..."
+  },
+  "scanFileLabel": {
+    "message": "Zu prüfende Textdatei"
+  },
+  "scanOutputLabel": {
+    "message": "Maskierter Dateitext"
+  },
+  "themeToLight": {
+    "message": "Zum hellen Modus wechseln"
+  },
+  "themeToDark": {
+    "message": "Zum dunklen Modus wechseln"
+  },
+  "planSummaryFree": {
+    "message": "Kostenlos: bis zu $1 eigene Begriffe und $2 Regeln. Upgrade für Arbeitsbereiche, Regelpakete und Protokollbereinigung."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): bis zu $3 Begriffe, $4 Regeln und $5 Arbeitsbereichsprofile."
+  },
+  "defaultWorkspace": {
+    "message": "Standard-Arbeitsbereich"
+  },
+  "buyPlanLabel": {
+    "message": "$1 kaufen"
+  },
+  "openingCheckout": {
+    "message": "Checkout für $1 wird geöffnet..."
+  },
+  "checkingKey": {
+    "message": "Schlüssel wird geprüft…"
+  },
+  "activatedPlan": {
+    "message": "$1 aktiviert!"
+  },
+  "activationFailed": {
+    "message": "Aktivierung fehlgeschlagen. Bitte erneut versuchen."
+  },
+  "noLicenseActive": {
+    "message": "In diesem Browser ist keine Lizenz aktiv."
+  },
+  "deactivatedOk": {
+    "message": "Dieser Browser wurde deaktiviert. Kostenloser Plan wiederhergestellt."
+  },
+  "deactivateFailed": {
+    "message": "Deaktivierung fehlgeschlagen. Bitte erneut versuchen."
+  },
+  "profileLimit": {
+    "message": "Upgrade für mehr als $1 Profil(e)."
+  },
+  "enterProfileName": {
+    "message": "Bitte einen Profilnamen eingeben."
+  },
+  "profileCreated": {
+    "message": "„$1“ erstellt"
+  },
+  "profileSwitched": {
+    "message": "Gewechselt zu „$1“"
+  },
+  "packNeedsPro": {
+    "message": "Regelpakete sind eine Pro-Funktion. Upgrade, um sie anzuwenden."
+  },
+  "packApplied": {
+    "message": "$1 angewendet"
+  },
+  "scrubNeedsPro": {
+    "message": "Die Protokollbereinigung ist eine Pro-Abofunktion."
+  },
+  "pasteLogFirst": {
+    "message": "Fügen Sie zuerst den Protokolltext ein."
+  },
+  "scrubbedCount": {
+    "message": "$1 Element(e) bereinigt"
+  },
+  "noRepeatedNames": {
+    "message": "Keine wiederholten Namen gefunden."
+  },
+  "alreadyInTerms": {
+    "message": "Bereits in Ihren Begriffen enthalten."
+  },
+  "termLimit": {
+    "message": "Begriffslimit erreicht ($1 in diesem Plan)."
+  },
+  "termAdded": {
+    "message": "„$1“ hinzugefügt"
+  },
+  "batchNeedsPro": {
+    "message": "Mehrere Dateien gleichzeitig zu prüfen ist eine Pro-Funktion."
+  },
+  "batchMax": {
+    "message": "Bis zu $1 Dateien gleichzeitig prüfen."
+  },
+  "scanComplete": {
+    "message": "Prüfung abgeschlossen"
+  },
+  "noSensitiveFound": {
+    "message": "Keine sensiblen Elemente in $1 gefunden."
+  },
+  "scanSummary": {
+    "message": "$1 Element(e) in $2 Datei(en) maskiert. $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "Die Datei ist größer als 1 MB. Teilen Sie sie und prüfen Sie die Teile."
+  },
+  "scanErrEmpty": {
+    "message": "Die Datei ist leer."
+  },
+  "scanErrBinary": {
+    "message": "Dies sieht nicht nach einer Textdatei aus. Prüfen Sie nur Textformate."
+  },
+  "scanErrTooLong": {
+    "message": "Die Datei hat mehr als 200.000 Zeichen. Teilen Sie sie und prüfen Sie die Teile."
+  },
+  "ruleErrName": {
+    "message": "Der Name muss 1–40 Zeichen lang sein."
+  },
+  "ruleErrPattern": {
+    "message": "Das Muster muss 1–$1 Zeichen lang sein."
+  },
+  "ruleErrNested": {
+    "message": "Das Muster enthält eine verschachtelte Wiederholung, die sehr langsam sein kann. Vereinfachen Sie es."
+  },
+  "ruleErrInvalid": {
+    "message": "Ungültiges Muster: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "Das Muster darf keinen leeren Text treffen."
+  },
+  "ruleErrNameChars": {
+    "message": "Der Name muss Buchstaben oder Ziffern enthalten."
+  },
+  "stDetect": {
+    "message": "Erkennt den Test-API-Schlüssel und die Test-E-Mail (Canary)"
+  },
+  "stMaskBoth": {
+    "message": "Maskiert beide Testwerte"
+  },
+  "stPromptFound": {
+    "message": "Eingabefeld gefunden"
+  },
+  "stSelector": {
+    "message": "Selektor: $1"
+  },
+  "stSendFound": {
+    "message": "Senden-Schaltfläche gefunden"
+  },
+  "stBoxEmpty": {
+    "message": "Das Eingabefeld ist leer"
+  },
+  "stClearFirst": {
+    "message": "Leeren Sie das Eingabefeld und starten Sie den Selbsttest erneut."
+  },
+  "stCanaryReached": {
+    "message": "Der Testtext hat das Eingabefeld erreicht"
+  },
+  "stGateFlags": {
+    "message": "Die Sperre erkennt den Testwert im Eingabefeld"
+  },
+  "stWritten": {
+    "message": "Der maskierte Text wurde ins Eingabefeld zurückgeschrieben"
+  },
+  "stRawRemains": {
+    "message": "Der Originalschlüssel ist nach dem Maskieren noch vorhanden."
+  },
+  "stWriteOk": {
+    "message": "Schreiben ins Eingabefeld erfolgreich"
+  },
+  "stCleared": {
+    "message": "Eingabefeld nach dem Test geleert"
+  },
+  "stClearManual": {
+    "message": "Leeren Sie das Eingabefeld manuell."
+  },
+  "stCrashed": {
+    "message": "Selbsttest abgestürzt"
+  },
+  "licErrBadFormat": {
+    "message": "Geben Sie den Lizenzschlüssel aus Ihrer Kaufbestätigung ein."
+  },
+  "licErrNotConfigured": {
+    "message": "Die Lizenzierung ist in dieser Version nicht konfiguriert."
+  },
+  "licErrNetwork": {
+    "message": "Der Lizenzserver ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  },
+  "licErrInvalid": {
+    "message": "Dieser Schlüssel ist nicht aktiv. Er wurde möglicherweise widerrufen, ist abgelaufen oder falsch eingegeben."
+  },
+  "licErrServer": {
+    "message": "Fehler im Lizenzserver ($1). Bitte später erneut versuchen."
+  },
+  "licErrRejected": {
+    "message": "Der Lizenzserver hat die Anfrage abgelehnt ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "Dieser Schlüssel gehört nicht zu einem HushPrompt-Plan."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Lokale KI-Datenschutz-Firewall: Maskierung ist auf diesem Tab NICHT aktiv. Seite neu laden."
+  },
+  "welcomeTitle": {
+    "message": "Willkommen bei HushPrompt — Lokale KI-Datenschutz-Firewall"
+  },
+  "welcomeHeading": {
+    "message": "Willkommen 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "Ihre Prompts werden auf Ihrem Computer geprüft, bevor sie einen KI-Chat erreichen."
+  },
+  "step1Title": {
+    "message": "1. Geheimnisse werden vor dem Senden maskiert"
+  },
+  "step1Body": {
+    "message": "API-Schlüssel, Tokens, Verbindungszeichenfolgen, E-Mail-Adressen, IP-Adressen und Telefonnummern werden erkannt"
+  },
+  "step2Title": {
+    "message": "2. Antworten werden auf Ihrem Bildschirm wiederhergestellt"
+  },
+  "step3Title": {
+    "message": "3. Fügen Sie Ihre Kunden- und Projektnamen hinzu"
+  },
+  "step4Title": {
+    "message": "4. Prüfen Sie, ob es funktioniert"
+  },
+  "step1Desc": {
+    "message": "API-Schlüssel, Tokens, Verbindungszeichenfolgen, E-Mail-Adressen, IP-Adressen und Telefonnummern werden lokal erkannt. Bevor ein Prompt gesendet wird, sehen Sie ein Prüffenster und wählen aus, was maskiert werden soll."
+  },
+  "step2Desc": {
+    "message": "Platzhalter wie $1 werden in der Antwort des Assistenten wieder durch die echten Werte ersetzt, sodass Ihr Arbeitsablauf normal wirkt."
+  },
+  "step3Desc": {
+    "message": "Namen werden nicht automatisch erkannt. Öffnen Sie das Erweiterungsfenster und fügen Sie sie unter $1 hinzu oder importieren Sie eine Liste."
+  },
+  "step4Desc": {
+    "message": "Öffnen Sie einen unterstützten Chat und verwenden Sie dann $1 im Fenster. Es werden nur Testwerte verwendet und nie etwas gesendet."
+  },
+  "welcomeNote": {
+    "message": "Prompts werden niemals an einen Server gesendet. Bezahlte Pläne führen eine einzige Lizenzprüfung bei Polar.sh durch. Sie können die Maskierung jederzeit mit dem Schalter im Fenster oder dem Kurzbefehl $1 pausieren (Command+Shift+Y auf dem Mac)."
   }
 }

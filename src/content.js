@@ -744,42 +744,42 @@ if (adapter) {
     // Detection and masking, using a throwaway vault so the real session stays untouched
     const probe = new SessionVault();
     const detected = detectSecrets(text, []).map((m) => m.type);
-    add('Detects canary API key and email', detected.includes('API_TOKEN') && detected.includes('EMAIL'));
+    add(t('stDetect'), detected.includes('API_TOKEN') && detected.includes('EMAIL'));
 
     const { maskedText, count } = probe.mask(text);
-    add('Masks both canaries', count === 2 && !maskedText.includes(CANARY_KEY) && !maskedText.includes(CANARY_EMAIL));
+    add(t('stMaskBoth'), count === 2 && !maskedText.includes(CANARY_KEY) && !maskedText.includes(CANARY_EMAIL));
 
     const editor = document.querySelector(adapter.editorSelector);
-    add('Prompt box found', Boolean(editor), editor ? '' : `selector: ${adapter.editorSelector}`);
-    add('Send button found', Boolean(document.querySelector(adapter.sendButtonSelector)));
+    add(t('stPromptFound'), Boolean(editor), editor ? '' : t('stSelector', [adapter.editorSelector]));
+    add(t('stSendFound'), Boolean(document.querySelector(adapter.sendButtonSelector)));
 
     if (editor) {
       const existing = adapter.readEditorText(editor) || '';
       if (existing.trim()) {
-        add('Prompt box is empty', false, 'Clear the prompt box, then run the self-test again.');
+        add(t('stBoxEmpty'), false, t('stClearFirst'));
       } else {
         try {
           adapter.writeEditorText(editor, text);
           const written = adapter.readEditorText(editor) || '';
-          add('Canary text reached the prompt box', written.includes(CANARY_KEY) && written.includes(CANARY_EMAIL));
+          add(t('stCanaryReached'), written.includes(CANARY_KEY) && written.includes(CANARY_EMAIL));
 
           const gated = findSecrets(written);
-          add('Gate flags canary in the prompt box', gated.length >= 2);
+          add(t('stGateFlags'), gated.length >= 2);
 
           const masked = probe.mask(written).maskedText;
           adapter.writeEditorText(editor, masked);
           const after = adapter.readEditorText(editor) || '';
           add(
-            'Masked text written back to the prompt box',
+            t('stWritten'),
             !after.includes(CANARY_KEY) && !after.includes(CANARY_EMAIL) && /\[\[MASK_/.test(after),
-            after.includes(CANARY_KEY) ? 'Raw key still present after masking.' : ''
+            after.includes(CANARY_KEY) ? t('stRawRemains') : ''
           );
         } catch (err) {
-          add('Prompt box write succeeded', false, String(err && err.message ? err.message : err));
+          add(t('stWriteOk'), false, String(err && err.message ? err.message : err));
         } finally {
           adapter.writeEditorText(editor, '');
           const cleared = (adapter.readEditorText(editor) || '').trim() === '';
-          add('Prompt box cleared after test', cleared, cleared ? '' : 'Clear the prompt box manually.');
+          add(t('stCleared'), cleared, cleared ? '' : t('stClearManual'));
         }
       }
     }
@@ -792,7 +792,7 @@ if (adapter) {
       try {
         sendResponse(runSelfTest());
       } catch (err) {
-        sendResponse({ site: adapter.name, checks: [{ name: 'Self-test crashed', ok: false, detail: String(err) }], passed: false });
+        sendResponse({ site: adapter.name, checks: [{ name: t('stCrashed'), ok: false, detail: String(err) }], passed: false });
       }
     }
   });

@@ -1,5 +1,6 @@
 // src/license.js
-// Plan definitions for HushPrompt — Local AI Privacy Firewall (Free + $5 one-time Lifetime).
+// Plan definitions for HushPrompt (Free + $5 one-time Lifetime).
+// Plan access is decided by src/entitlement.js against Polar, not by this file.
 
 import { CHECKOUT_LINKS } from './polar-config.js';
 
@@ -48,12 +49,11 @@ export function isProPlan(planId) {
   return planId === 'lifetime';
 }
 
-// Validates formatted lifetime license keys such as LAPF-LIFE-XXXX-XXXX
+// Format check only. It never grants access: keys are accepted only after Polar validates them.
 export function validateLicenseKey(rawKey) {
   const key = String(rawKey || '').trim().toUpperCase();
-  const match = /^LAPF-LIFE-([A-Z0-9]{4})-([A-Z0-9]{4})$/.exec(key);
-  if (!match) {
-    return { valid: false, error: 'Enter a valid Lifetime key (e.g. LAPF-LIFE-A1B2-C3D4).' };
+  if (!/^LAPF-LIFE-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(key)) {
+    return { valid: false, error: 'Enter the license key from your purchase email.' };
   }
   return { valid: true, plan: 'lifetime', key };
 }

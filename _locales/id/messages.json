@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Nama berhuruf kapital yang berulang dalam file"
+  },
+  "brandTag": {
+    "message": "Privasi AI Lokal"
+  },
+  "checkingTab": {
+    "message": "Memeriksa tab…"
+  },
+  "planFree": {
+    "message": "Gratis"
+  },
+  "planFreeHint": {
+    "message": "Istilah dan aturan kustom terbatas. Tingkatkan untuk ruang kerja, paket aturan, dan pembersihan log."
+  },
+  "optLifetime": {
+    "message": "Seumur hidup (USD 5, sekali bayar)"
+  },
+  "buyBtn": {
+    "message": "Berlangganan / Beli"
+  },
+  "viewPlans": {
+    "message": "Lihat paket ↗"
+  },
+  "activateBtn": {
+    "message": "Aktifkan"
+  },
+  "deactivateBtn": {
+    "message": "Nonaktifkan browser ini"
+  },
+  "profilesTitle": {
+    "message": "Profil Ruang Kerja"
+  },
+  "profilesHint": {
+    "message": "Beralih antara kumpulan istilah dan aturan terpisah untuk klien, proyek, atau chat pribadi."
+  },
+  "addProfileBtn": {
+    "message": "+ Tambah"
+  },
+  "packsTitle": {
+    "message": "Paket Aturan & Pembersih Log"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "Paket aturan satu klik dan pembersihan lokal instan untuk log, JSON, atau dump SQL yang ditempel."
+  },
+  "packCloud": {
+    "message": "Paket Cloud & DevOps"
+  },
+  "packFintech": {
+    "message": "Paket FinTech & Penagihan"
+  },
+  "packAgency": {
+    "message": "Paket Agensi & Klien"
+  },
+  "applyPackBtn": {
+    "message": "Terapkan Paket"
+  },
+  "scrubTitle": {
+    "message": "Bersihkan log / dump sebelum menempel"
+  },
+  "scrubCopyBtn": {
+    "message": "Bersihkan & Salin"
+  },
+  "themeToggleLabel": {
+    "message": "Ganti tema gelap atau terang"
+  },
+  "languageLabel": {
+    "message": "Bahasa"
+  },
+  "planToBuyLabel": {
+    "message": "Paket yang akan dibeli"
+  },
+  "licenseKeyLabel": {
+    "message": "Kunci lisensi langganan"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Tempel kunci lisensi Anda"
+  },
+  "profileSelectLabel": {
+    "message": "Profil ruang kerja aktif"
+  },
+  "newProfilePlaceholder": {
+    "message": "Nama profil baru"
+  },
+  "rulePackLabel": {
+    "message": "Paket aturan"
+  },
+  "logInputPlaceholder": {
+    "message": "Tempel log, jejak stack, atau baris env/SQL..."
+  },
+  "scrubOutputLabel": {
+    "message": "Keluaran yang dibersihkan"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "Keluaran yang dibersihkan muncul di sini..."
+  },
+  "scanFileLabel": {
+    "message": "File teks untuk dipindai"
+  },
+  "scanOutputLabel": {
+    "message": "Teks file yang disamarkan"
+  },
+  "themeToLight": {
+    "message": "Beralih ke mode terang"
+  },
+  "themeToDark": {
+    "message": "Beralih ke mode gelap"
+  },
+  "planSummaryFree": {
+    "message": "Gratis: hingga $1 istilah dan $2 aturan kustom. Tingkatkan untuk ruang kerja, paket aturan, dan pembersihan log."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): hingga $3 istilah, $4 aturan, dan $5 profil ruang kerja."
+  },
+  "defaultWorkspace": {
+    "message": "Ruang Kerja Default"
+  },
+  "buyPlanLabel": {
+    "message": "Beli $1"
+  },
+  "openingCheckout": {
+    "message": "Membuka checkout untuk $1..."
+  },
+  "checkingKey": {
+    "message": "Memeriksa kunci…"
+  },
+  "activatedPlan": {
+    "message": "$1 diaktifkan!"
+  },
+  "activationFailed": {
+    "message": "Aktivasi gagal. Coba lagi."
+  },
+  "noLicenseActive": {
+    "message": "Tidak ada lisensi aktif di browser ini."
+  },
+  "deactivatedOk": {
+    "message": "Browser ini dinonaktifkan. Paket gratis dipulihkan."
+  },
+  "deactivateFailed": {
+    "message": "Gagal menonaktifkan. Coba lagi."
+  },
+  "profileLimit": {
+    "message": "Tingkatkan untuk lebih dari $1 profil."
+  },
+  "enterProfileName": {
+    "message": "Masukkan nama profil."
+  },
+  "profileCreated": {
+    "message": "\"$1\" dibuat"
+  },
+  "profileSwitched": {
+    "message": "Beralih ke \"$1\""
+  },
+  "packNeedsPro": {
+    "message": "Paket aturan adalah fitur Pro. Tingkatkan untuk menerapkannya."
+  },
+  "packApplied": {
+    "message": "$1 diterapkan"
+  },
+  "scrubNeedsPro": {
+    "message": "Pembersih Log adalah fitur langganan Pro."
+  },
+  "pasteLogFirst": {
+    "message": "Tempel teks log terlebih dahulu."
+  },
+  "scrubbedCount": {
+    "message": "$1 item dibersihkan"
+  },
+  "noRepeatedNames": {
+    "message": "Tidak ada nama berulang yang ditemukan."
+  },
+  "alreadyInTerms": {
+    "message": "Sudah ada di istilah Anda."
+  },
+  "termLimit": {
+    "message": "Batas istilah tercapai ($1 di paket ini)."
+  },
+  "termAdded": {
+    "message": "\"$1\" ditambahkan"
+  },
+  "batchNeedsPro": {
+    "message": "Memindai beberapa file sekaligus adalah fitur Pro."
+  },
+  "batchMax": {
+    "message": "Pindai hingga $1 file sekaligus."
+  },
+  "scanComplete": {
+    "message": "Pemindaian selesai"
+  },
+  "noSensitiveFound": {
+    "message": "Tidak ada item sensitif di $1."
+  },
+  "scanSummary": {
+    "message": "$1 item disamarkan di $2 file. $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "File lebih dari 1 MB. Pisahkan dan pindai bagian-bagiannya."
+  },
+  "scanErrEmpty": {
+    "message": "File kosong."
+  },
+  "scanErrBinary": {
+    "message": "Ini tampaknya bukan file teks. Pindai hanya format teks."
+  },
+  "scanErrTooLong": {
+    "message": "File memiliki lebih dari 200.000 karakter. Pisahkan dan pindai bagian-bagiannya."
+  },
+  "ruleErrName": {
+    "message": "Nama harus 1–40 karakter."
+  },
+  "ruleErrPattern": {
+    "message": "Pola harus 1–$1 karakter."
+  },
+  "ruleErrNested": {
+    "message": "Pola memiliki pengulangan bersarang yang bisa sangat lambat. Sederhanakan."
+  },
+  "ruleErrInvalid": {
+    "message": "Pola tidak valid: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "Pola tidak boleh cocok dengan teks kosong."
+  },
+  "ruleErrNameChars": {
+    "message": "Nama harus berisi huruf atau angka."
+  },
+  "stDetect": {
+    "message": "Mendeteksi kunci API dan email uji (canary)"
+  },
+  "stMaskBoth": {
+    "message": "Menyamarkan kedua nilai uji"
+  },
+  "stPromptFound": {
+    "message": "Kotak prompt ditemukan"
+  },
+  "stSelector": {
+    "message": "selector: $1"
+  },
+  "stSendFound": {
+    "message": "Tombol kirim ditemukan"
+  },
+  "stBoxEmpty": {
+    "message": "Kotak prompt kosong"
+  },
+  "stClearFirst": {
+    "message": "Kosongkan kotak prompt, lalu jalankan self-test lagi."
+  },
+  "stCanaryReached": {
+    "message": "Teks uji sampai ke kotak prompt"
+  },
+  "stGateFlags": {
+    "message": "Gerbang menandai nilai uji di kotak prompt"
+  },
+  "stWritten": {
+    "message": "Teks tersamar ditulis ulang ke kotak prompt"
+  },
+  "stRawRemains": {
+    "message": "Kunci asli masih ada setelah disamarkan."
+  },
+  "stWriteOk": {
+    "message": "Penulisan ke kotak prompt berhasil"
+  },
+  "stCleared": {
+    "message": "Kotak prompt dikosongkan setelah tes"
+  },
+  "stClearManual": {
+    "message": "Kosongkan kotak prompt secara manual."
+  },
+  "stCrashed": {
+    "message": "Self-test gagal"
+  },
+  "licErrBadFormat": {
+    "message": "Masukkan kunci lisensi dari email pembelian."
+  },
+  "licErrNotConfigured": {
+    "message": "Lisensi belum dikonfigurasi di build ini."
+  },
+  "licErrNetwork": {
+    "message": "Tidak dapat terhubung ke server lisensi. Periksa koneksi lalu coba lagi."
+  },
+  "licErrInvalid": {
+    "message": "Kunci ini tidak aktif. Mungkin dicabut, kedaluwarsa, atau salah ketik."
+  },
+  "licErrServer": {
+    "message": "Kesalahan server lisensi ($1). Coba lagi nanti."
+  },
+  "licErrRejected": {
+    "message": "Server lisensi menolak permintaan ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "Kunci ini bukan untuk paket HushPrompt."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Firewall Privasi AI Lokal: penyamaran TIDAK aktif di tab ini. Muat ulang halaman."
+  },
+  "welcomeTitle": {
+    "message": "Selamat datang di HushPrompt — Firewall Privasi AI Lokal"
+  },
+  "welcomeHeading": {
+    "message": "Selamat datang 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "Prompt Anda diperiksa di komputer Anda sebelum sampai ke chat AI."
+  },
+  "step1Title": {
+    "message": "1. Rahasia disamarkan sebelum dikirim"
+  },
+  "step1Body": {
+    "message": "Kunci API, token, string koneksi, email, alamat IP, dan nomor telepon terdeteksi"
+  },
+  "step2Title": {
+    "message": "2. Balasan dipulihkan di layar Anda"
+  },
+  "step3Title": {
+    "message": "3. Tambahkan nama klien dan proyek Anda"
+  },
+  "step4Title": {
+    "message": "4. Periksa bahwa ini berfungsi"
+  },
+  "step1Desc": {
+    "message": "Kunci API, token, string koneksi, email, alamat IP, dan nomor telepon dideteksi secara lokal. Sebelum prompt dikirim, Anda melihat panel tinjauan dan memilih apa yang akan disamarkan."
+  },
+  "step2Desc": {
+    "message": "Placeholder seperti $1 dikembalikan ke nilai asli di balasan asisten, sehingga alur kerja Anda tetap normal."
+  },
+  "step3Desc": {
+    "message": "Nama tidak terdeteksi otomatis. Buka popup ekstensi dan tambahkan di bawah $1, atau impor daftar."
+  },
+  "step4Desc": {
+    "message": "Buka chat yang didukung, lalu gunakan $1 di popup. Hanya memakai nilai uji dan tidak mengirim apa pun."
+  },
+  "welcomeNote": {
+    "message": "Prompt tidak pernah dikirim ke server mana pun. Paket berbayar melakukan satu pemeriksaan lisensi ke Polar.sh. Anda dapat menjeda penyamaran kapan saja lewat sakelar popup atau pintasan $1 (Command+Shift+Y di Mac)."
   }
 }

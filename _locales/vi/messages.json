@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Tên viết hoa lặp lại trong tệp"
+  },
+  "brandTag": {
+    "message": "Quyền riêng tư AI cục bộ"
+  },
+  "checkingTab": {
+    "message": "Đang kiểm tra thẻ…"
+  },
+  "planFree": {
+    "message": "Miễn phí"
+  },
+  "planFreeHint": {
+    "message": "Thuật ngữ và quy tắc tùy chỉnh bị giới hạn. Nâng cấp để dùng không gian làm việc, gói quy tắc và làm sạch nhật ký."
+  },
+  "optLifetime": {
+    "message": "Trọn đời (USD 5, một lần)"
+  },
+  "buyBtn": {
+    "message": "Đăng ký / Mua"
+  },
+  "viewPlans": {
+    "message": "Xem gói ↗"
+  },
+  "activateBtn": {
+    "message": "Kích hoạt"
+  },
+  "deactivateBtn": {
+    "message": "Hủy kích hoạt trình duyệt này"
+  },
+  "profilesTitle": {
+    "message": "Hồ sơ không gian làm việc"
+  },
+  "profilesHint": {
+    "message": "Chuyển giữa các bộ thuật ngữ và quy tắc riêng cho khách hàng, dự án hoặc trò chuyện cá nhân."
+  },
+  "addProfileBtn": {
+    "message": "+ Thêm"
+  },
+  "packsTitle": {
+    "message": "Gói quy tắc & làm sạch nhật ký"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "Gói quy tắc một chạm và làm sạch cục bộ tức thì cho nhật ký, JSON hoặc bản dump SQL đã dán."
+  },
+  "packCloud": {
+    "message": "Gói Cloud & DevOps"
+  },
+  "packFintech": {
+    "message": "Gói FinTech & thanh toán"
+  },
+  "packAgency": {
+    "message": "Gói đại lý & khách hàng"
+  },
+  "applyPackBtn": {
+    "message": "Áp dụng gói"
+  },
+  "scrubTitle": {
+    "message": "Làm sạch nhật ký / bản dump trước khi dán"
+  },
+  "scrubCopyBtn": {
+    "message": "Làm sạch & sao chép"
+  },
+  "themeToggleLabel": {
+    "message": "Chuyển giao diện tối hoặc sáng"
+  },
+  "languageLabel": {
+    "message": "Ngôn ngữ"
+  },
+  "planToBuyLabel": {
+    "message": "Gói cần mua"
+  },
+  "licenseKeyLabel": {
+    "message": "Khóa giấy phép đăng ký"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Dán khóa giấy phép của bạn"
+  },
+  "profileSelectLabel": {
+    "message": "Hồ sơ không gian làm việc đang dùng"
+  },
+  "newProfilePlaceholder": {
+    "message": "Tên hồ sơ mới"
+  },
+  "rulePackLabel": {
+    "message": "Gói quy tắc"
+  },
+  "logInputPlaceholder": {
+    "message": "Dán nhật ký, stack trace hoặc dòng env/SQL..."
+  },
+  "scrubOutputLabel": {
+    "message": "Đầu ra đã làm sạch"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "Đầu ra đã làm sạch sẽ hiện ở đây..."
+  },
+  "scanFileLabel": {
+    "message": "Tệp văn bản cần quét"
+  },
+  "scanOutputLabel": {
+    "message": "Nội dung tệp đã che"
+  },
+  "themeToLight": {
+    "message": "Chuyển sang chế độ sáng"
+  },
+  "themeToDark": {
+    "message": "Chuyển sang chế độ tối"
+  },
+  "planSummaryFree": {
+    "message": "Miễn phí: tối đa $1 thuật ngữ và $2 quy tắc tùy chỉnh. Nâng cấp để dùng không gian làm việc, gói quy tắc và làm sạch nhật ký."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): tối đa $3 thuật ngữ, $4 quy tắc và $5 hồ sơ không gian làm việc."
+  },
+  "defaultWorkspace": {
+    "message": "Không gian làm việc mặc định"
+  },
+  "buyPlanLabel": {
+    "message": "Mua $1"
+  },
+  "openingCheckout": {
+    "message": "Đang mở trang thanh toán $1..."
+  },
+  "checkingKey": {
+    "message": "Đang kiểm tra khóa…"
+  },
+  "activatedPlan": {
+    "message": "Đã kích hoạt $1!"
+  },
+  "activationFailed": {
+    "message": "Kích hoạt thất bại. Vui lòng thử lại."
+  },
+  "noLicenseActive": {
+    "message": "Không có giấy phép nào đang hoạt động trong trình duyệt này."
+  },
+  "deactivatedOk": {
+    "message": "Đã hủy kích hoạt trình duyệt này. Đã khôi phục gói miễn phí."
+  },
+  "deactivateFailed": {
+    "message": "Không thể hủy kích hoạt. Vui lòng thử lại."
+  },
+  "profileLimit": {
+    "message": "Nâng cấp để dùng hơn $1 hồ sơ."
+  },
+  "enterProfileName": {
+    "message": "Nhập tên hồ sơ."
+  },
+  "profileCreated": {
+    "message": "Đã tạo \"$1\""
+  },
+  "profileSwitched": {
+    "message": "Đã chuyển sang \"$1\""
+  },
+  "packNeedsPro": {
+    "message": "Gói quy tắc là tính năng Pro. Nâng cấp để áp dụng."
+  },
+  "packApplied": {
+    "message": "Đã áp dụng $1"
+  },
+  "scrubNeedsPro": {
+    "message": "Trình làm sạch nhật ký là tính năng đăng ký Pro."
+  },
+  "pasteLogFirst": {
+    "message": "Hãy dán nội dung nhật ký trước."
+  },
+  "scrubbedCount": {
+    "message": "Đã làm sạch $1 mục"
+  },
+  "noRepeatedNames": {
+    "message": "Không tìm thấy tên lặp lại."
+  },
+  "alreadyInTerms": {
+    "message": "Đã có trong thuật ngữ của bạn."
+  },
+  "termLimit": {
+    "message": "Đã đạt giới hạn thuật ngữ ($1 trong gói này)."
+  },
+  "termAdded": {
+    "message": "Đã thêm \"$1\""
+  },
+  "batchNeedsPro": {
+    "message": "Quét nhiều tệp cùng lúc là tính năng Pro."
+  },
+  "batchMax": {
+    "message": "Quét tối đa $1 tệp mỗi lần."
+  },
+  "scanComplete": {
+    "message": "Đã quét xong"
+  },
+  "noSensitiveFound": {
+    "message": "Không tìm thấy mục nhạy cảm trong $1."
+  },
+  "scanSummary": {
+    "message": "Đã che $1 mục trong $2 tệp. $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "Tệp lớn hơn 1 MB. Hãy chia nhỏ và quét từng phần."
+  },
+  "scanErrEmpty": {
+    "message": "Tệp trống."
+  },
+  "scanErrBinary": {
+    "message": "Đây có vẻ không phải tệp văn bản. Chỉ quét các định dạng văn bản."
+  },
+  "scanErrTooLong": {
+    "message": "Tệp có hơn 200.000 ký tự. Hãy chia nhỏ và quét từng phần."
+  },
+  "ruleErrName": {
+    "message": "Tên phải có từ 1 đến 40 ký tự."
+  },
+  "ruleErrPattern": {
+    "message": "Mẫu phải có từ 1 đến $1 ký tự."
+  },
+  "ruleErrNested": {
+    "message": "Mẫu có lặp lồng nhau có thể rất chậm. Hãy đơn giản hóa."
+  },
+  "ruleErrInvalid": {
+    "message": "Mẫu không hợp lệ: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "Mẫu không được khớp với văn bản rỗng."
+  },
+  "ruleErrNameChars": {
+    "message": "Tên phải chứa chữ cái hoặc số."
+  },
+  "stDetect": {
+    "message": "Phát hiện khóa API và email thử nghiệm (canary)"
+  },
+  "stMaskBoth": {
+    "message": "Che cả hai giá trị thử nghiệm"
+  },
+  "stPromptFound": {
+    "message": "Đã tìm thấy ô nhập lời nhắc"
+  },
+  "stSelector": {
+    "message": "bộ chọn: $1"
+  },
+  "stSendFound": {
+    "message": "Đã tìm thấy nút gửi"
+  },
+  "stBoxEmpty": {
+    "message": "Ô nhập lời nhắc đang trống"
+  },
+  "stClearFirst": {
+    "message": "Xóa ô nhập lời nhắc, rồi chạy lại kiểm tra tự động."
+  },
+  "stCanaryReached": {
+    "message": "Văn bản thử nghiệm đã đến ô nhập lời nhắc"
+  },
+  "stGateFlags": {
+    "message": "Cổng chặn đã đánh dấu giá trị thử nghiệm trong ô nhập"
+  },
+  "stWritten": {
+    "message": "Văn bản đã che được ghi lại vào ô nhập lời nhắc"
+  },
+  "stRawRemains": {
+    "message": "Khóa gốc vẫn còn sau khi che."
+  },
+  "stWriteOk": {
+    "message": "Ghi vào ô nhập lời nhắc thành công"
+  },
+  "stCleared": {
+    "message": "Đã xóa ô nhập lời nhắc sau khi thử"
+  },
+  "stClearManual": {
+    "message": "Hãy xóa ô nhập lời nhắc thủ công."
+  },
+  "stCrashed": {
+    "message": "Kiểm tra tự động bị lỗi"
+  },
+  "licErrBadFormat": {
+    "message": "Nhập khóa giấy phép trong email mua hàng."
+  },
+  "licErrNotConfigured": {
+    "message": "Chưa cấu hình giấy phép trong bản dựng này."
+  },
+  "licErrNetwork": {
+    "message": "Không thể kết nối máy chủ giấy phép. Kiểm tra kết nối và thử lại."
+  },
+  "licErrInvalid": {
+    "message": "Khóa này không hoạt động. Có thể đã bị thu hồi, hết hạn hoặc nhập sai."
+  },
+  "licErrServer": {
+    "message": "Lỗi máy chủ giấy phép ($1). Vui lòng thử lại sau."
+  },
+  "licErrRejected": {
+    "message": "Máy chủ giấy phép đã từ chối yêu cầu ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "Khóa này không dành cho gói HushPrompt."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Tường lửa quyền riêng tư AI cục bộ: tính năng che KHÔNG hoạt động trên thẻ này. Hãy tải lại trang."
+  },
+  "welcomeTitle": {
+    "message": "Chào mừng bạn đến với HushPrompt — Tường lửa quyền riêng tư AI cục bộ"
+  },
+  "welcomeHeading": {
+    "message": "Chào mừng 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "Các lời nhắc của bạn được kiểm tra trên máy tính trước khi đến khung chat AI."
+  },
+  "step1Title": {
+    "message": "1. Thông tin bí mật được che trước khi gửi"
+  },
+  "step1Body": {
+    "message": "Phát hiện khóa API, mã thông báo, chuỗi kết nối, email, địa chỉ IP và số điện thoại"
+  },
+  "step2Title": {
+    "message": "2. Phản hồi được khôi phục trên màn hình của bạn"
+  },
+  "step3Title": {
+    "message": "3. Thêm tên khách hàng và dự án của bạn"
+  },
+  "step4Title": {
+    "message": "4. Kiểm tra xem hoạt động chưa"
+  },
+  "step1Desc": {
+    "message": "Khóa API, mã thông báo, chuỗi kết nối, email, địa chỉ IP và số điện thoại được phát hiện cục bộ. Trước khi gửi lời nhắc, bạn sẽ thấy bảng xem xét và chọn những gì cần che."
+  },
+  "step2Desc": {
+    "message": "Các chỗ giữ như $1 sẽ được đổi lại thành giá trị thật trong phản hồi của trợ lý, nên quy trình làm việc của bạn vẫn bình thường."
+  },
+  "step3Desc": {
+    "message": "Tên không được tự động phát hiện. Hãy mở cửa sổ tiện ích và thêm chúng trong $1, hoặc nhập một danh sách."
+  },
+  "step4Desc": {
+    "message": "Mở một cuộc trò chuyện được hỗ trợ, rồi dùng $1 trong cửa sổ tiện ích. Chỉ dùng giá trị thử nghiệm và không gửi gì cả."
+  },
+  "welcomeNote": {
+    "message": "Lời nhắc không bao giờ được gửi đến bất kỳ máy chủ nào. Các gói trả phí thực hiện một lần kiểm tra giấy phép với Polar.sh. Bạn có thể tạm dừng che bất cứ lúc nào bằng công tắc trong cửa sổ tiện ích hoặc phím tắt $1 (trên Mac: Command+Shift+Y)."
   }
 }

@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "أسماء تبدأ بحرف كبير وتتكرر في الملف"
+  },
+  "brandTag": {
+    "message": "خصوصية الذكاء الاصطناعي المحلية"
+  },
+  "checkingTab": {
+    "message": "جارٍ فحص علامة التبويب…"
+  },
+  "planFree": {
+    "message": "مجاني"
+  },
+  "planFreeHint": {
+    "message": "المصطلحات والقواعد المخصصة محدودة. قم بالترقية للحصول على مساحات العمل وحزم القواعد وتنقية السجلات."
+  },
+  "optLifetime": {
+    "message": "مدى الحياة (USD 5 لمرة واحدة)"
+  },
+  "buyBtn": {
+    "message": "اشترك / اشترِ"
+  },
+  "viewPlans": {
+    "message": "عرض الخطط ↗"
+  },
+  "activateBtn": {
+    "message": "تفعيل"
+  },
+  "deactivateBtn": {
+    "message": "إلغاء تفعيل هذا المتصفح"
+  },
+  "profilesTitle": {
+    "message": "ملفات مساحات العمل"
+  },
+  "profilesHint": {
+    "message": "بدّل بين مجموعات مصطلحات وقواعد منفصلة لكل عميل أو مشروع أو محادثة شخصية."
+  },
+  "addProfileBtn": {
+    "message": "+ إضافة"
+  },
+  "packsTitle": {
+    "message": "حزم القواعد وتنقية السجلات"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "حزم قواعد بنقرة واحدة وتنقية محلية فورية للسجلات أو JSON أو تفريغات SQL الملصوقة."
+  },
+  "packCloud": {
+    "message": "حزمة السحابة و DevOps"
+  },
+  "packFintech": {
+    "message": "حزمة التقنية المالية والفوترة"
+  },
+  "packAgency": {
+    "message": "حزمة الوكالات والعملاء"
+  },
+  "applyPackBtn": {
+    "message": "تطبيق الحزمة"
+  },
+  "scrubTitle": {
+    "message": "تنقية السجل أو التفريغ قبل اللصق"
+  },
+  "scrubCopyBtn": {
+    "message": "تنقية ونسخ"
+  },
+  "themeToggleLabel": {
+    "message": "تبديل المظهر الداكن أو الفاتح"
+  },
+  "languageLabel": {
+    "message": "اللغة"
+  },
+  "planToBuyLabel": {
+    "message": "الخطة المراد شراؤها"
+  },
+  "licenseKeyLabel": {
+    "message": "مفتاح ترخيص الاشتراك"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "الصق مفتاح الترخيص"
+  },
+  "profileSelectLabel": {
+    "message": "ملف مساحة العمل النشط"
+  },
+  "newProfilePlaceholder": {
+    "message": "اسم الملف الجديد"
+  },
+  "rulePackLabel": {
+    "message": "حزمة القواعد"
+  },
+  "logInputPlaceholder": {
+    "message": "الصق السجلات أو تتبعات المكدس أو أسطر env/SQL..."
+  },
+  "scrubOutputLabel": {
+    "message": "المخرجات بعد التنقية"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "ستظهر المخرجات بعد التنقية هنا..."
+  },
+  "scanFileLabel": {
+    "message": "ملف نصي للفحص"
+  },
+  "scanOutputLabel": {
+    "message": "نص الملف بعد إخفاء البيانات"
+  },
+  "themeToLight": {
+    "message": "التبديل إلى الوضع الفاتح"
+  },
+  "themeToDark": {
+    "message": "التبديل إلى الوضع الداكن"
+  },
+  "planSummaryFree": {
+    "message": "مجاني: حتى $1 من المصطلحات المخصصة و$2 من القواعد. قم بالترقية للحصول على مساحات العمل وحزم القواعد وتنقية السجلات."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): حتى $3 مصطلحًا و$4 قاعدة و$5 ملفات لمساحات العمل."
+  },
+  "defaultWorkspace": {
+    "message": "مساحة العمل الافتراضية"
+  },
+  "buyPlanLabel": {
+    "message": "شراء $1"
+  },
+  "openingCheckout": {
+    "message": "جارٍ فتح صفحة الدفع لـ $1..."
+  },
+  "checkingKey": {
+    "message": "جارٍ فحص المفتاح…"
+  },
+  "activatedPlan": {
+    "message": "تم تفعيل $1!"
+  },
+  "activationFailed": {
+    "message": "فشل التفعيل. حاول مرة أخرى."
+  },
+  "noLicenseActive": {
+    "message": "لا يوجد ترخيص مفعّل في هذا المتصفح."
+  },
+  "deactivatedOk": {
+    "message": "تم إلغاء تفعيل هذا المتصفح. تمت استعادة الخطة المجانية."
+  },
+  "deactivateFailed": {
+    "message": "تعذّر إلغاء التفعيل. حاول مرة أخرى."
+  },
+  "profileLimit": {
+    "message": "قم بالترقية للحصول على أكثر من $1 ملف."
+  },
+  "enterProfileName": {
+    "message": "أدخل اسمًا للملف."
+  },
+  "profileCreated": {
+    "message": "تم إنشاء \"$1\""
+  },
+  "profileSwitched": {
+    "message": "تم التبديل إلى \"$1\""
+  },
+  "packNeedsPro": {
+    "message": "حزم القواعد ميزة Pro. قم بالترقية لتطبيقها."
+  },
+  "packApplied": {
+    "message": "تم تطبيق $1"
+  },
+  "scrubNeedsPro": {
+    "message": "منظف السجلات ميزة اشتراك Pro."
+  },
+  "pasteLogFirst": {
+    "message": "الصق نص السجل أولاً."
+  },
+  "scrubbedCount": {
+    "message": "تمت تنقية $1 عنصر"
+  },
+  "noRepeatedNames": {
+    "message": "لم يتم العثور على أسماء متكررة."
+  },
+  "alreadyInTerms": {
+    "message": "موجود بالفعل في مصطلحاتك."
+  },
+  "termLimit": {
+    "message": "تم الوصول إلى حد المصطلحات ($1 في هذه الخطة)."
+  },
+  "termAdded": {
+    "message": "تمت إضافة \"$1\""
+  },
+  "batchNeedsPro": {
+    "message": "فحص عدة ملفات دفعة واحدة ميزة Pro."
+  },
+  "batchMax": {
+    "message": "افحص حتى $1 ملفات في المرة الواحدة."
+  },
+  "scanComplete": {
+    "message": "اكتمل الفحص"
+  },
+  "noSensitiveFound": {
+    "message": "لم يتم العثور على عناصر حساسة في $1."
+  },
+  "scanSummary": {
+    "message": "تم إخفاء $1 عنصر في $2 ملف. $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "حجم الملف أكبر من 1 ميغابايت. قسّمه وافحص الأجزاء."
+  },
+  "scanErrEmpty": {
+    "message": "الملف فارغ."
+  },
+  "scanErrBinary": {
+    "message": "لا يبدو أن هذا ملف نصي. افحص صيغ النص فقط."
+  },
+  "scanErrTooLong": {
+    "message": "يحتوي الملف على أكثر من 200,000 حرف. قسّمه وافحص الأجزاء."
+  },
+  "ruleErrName": {
+    "message": "يجب أن يتكون الاسم من 1 إلى 40 حرفًا."
+  },
+  "ruleErrPattern": {
+    "message": "يجب أن يتكون النمط من 1 إلى $1 حرفًا."
+  },
+  "ruleErrNested": {
+    "message": "يحتوي النمط على تكرار متداخل قد يكون بطيئًا جدًا. بسّطه."
+  },
+  "ruleErrInvalid": {
+    "message": "نمط غير صالح: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "يجب ألا يطابق النمط نصًا فارغًا."
+  },
+  "ruleErrNameChars": {
+    "message": "يجب أن يحتوي الاسم على حروف أو أرقام."
+  },
+  "stDetect": {
+    "message": "يكتشف مفتاح API والبريد الإلكتروني التجريبيين (canary)"
+  },
+  "stMaskBoth": {
+    "message": "يخفي القيمتين التجريبيتين"
+  },
+  "stPromptFound": {
+    "message": "تم العثور على مربع الإدخال"
+  },
+  "stSelector": {
+    "message": "المحدد: $1"
+  },
+  "stSendFound": {
+    "message": "تم العثور على زر الإرسال"
+  },
+  "stBoxEmpty": {
+    "message": "مربع الإدخال فارغ"
+  },
+  "stClearFirst": {
+    "message": "أفرغ مربع الإدخال ثم أعد تشغيل الفحص الذاتي."
+  },
+  "stCanaryReached": {
+    "message": "وصل النص التجريبي إلى مربع الإدخال"
+  },
+  "stGateFlags": {
+    "message": "البوابة تُبلغ عن القيمة التجريبية في مربع الإدخال"
+  },
+  "stWritten": {
+    "message": "تمت إعادة كتابة النص المخفي في مربع الإدخال"
+  },
+  "stRawRemains": {
+    "message": "المفتاح الأصلي ما زال موجودًا بعد الإخفاء."
+  },
+  "stWriteOk": {
+    "message": "نجحت الكتابة في مربع الإدخال"
+  },
+  "stCleared": {
+    "message": "تم إفراغ مربع الإدخال بعد الاختبار"
+  },
+  "stClearManual": {
+    "message": "أفرغ مربع الإدخال يدويًا."
+  },
+  "stCrashed": {
+    "message": "تعطّل الفحص الذاتي"
+  },
+  "licErrBadFormat": {
+    "message": "أدخل مفتاح الترخيص من بريد الشراء الإلكتروني."
+  },
+  "licErrNotConfigured": {
+    "message": "الترخيص غير مُعدّ في هذا الإصدار."
+  },
+  "licErrNetwork": {
+    "message": "تعذّر الوصول إلى خادم التراخيص. تحقق من اتصالك وحاول مرة أخرى."
+  },
+  "licErrInvalid": {
+    "message": "هذا المفتاح غير نشط. ربما تم إلغاؤه أو انتهت صلاحيته أو كُتب بشكل خاطئ."
+  },
+  "licErrServer": {
+    "message": "خطأ في خادم التراخيص ($1). حاول لاحقًا."
+  },
+  "licErrRejected": {
+    "message": "رفض خادم التراخيص الطلب ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "هذا المفتاح ليس لخطة من HushPrompt."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — جدار حماية الخصوصية المحلي للذكاء الاصطناعي: الإخفاء غير نشط في هذا التبويب. أعد تحميل الصفحة."
+  },
+  "welcomeTitle": {
+    "message": "مرحبًا بك في HushPrompt — جدار حماية الخصوصية المحلي للذكاء الاصطناعي"
+  },
+  "welcomeHeading": {
+    "message": "مرحبًا 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "يتم فحص مطالباتك على جهازك قبل وصولها إلى محادثة الذكاء الاصطناعي."
+  },
+  "step1Title": {
+    "message": "1. تُخفى الأسرار قبل الإرسال"
+  },
+  "step1Body": {
+    "message": "يتم اكتشاف مفاتيح API والرموز وسلاسل الاتصال والبريد الإلكتروني وعناوين IP وأرقام الهواتف"
+  },
+  "step2Title": {
+    "message": "2. تُستعاد الردود على شاشتك"
+  },
+  "step3Title": {
+    "message": "3. أضف أسماء عملائك ومشاريعك"
+  },
+  "step4Title": {
+    "message": "4. تحقّق من أنه يعمل"
+  },
+  "step1Desc": {
+    "message": "تُكتشف مفاتيح API والرموز وسلاسل الاتصال والبريد الإلكتروني وعناوين IP وأرقام الهواتف محليًا. قبل إرسال المطالبة ستظهر لوحة مراجعة تختار منها ما تريد إخفاءه."
+  },
+  "step2Desc": {
+    "message": "تُستبدل العناصر النائبة مثل $1 بالقيم الحقيقية في رد المساعد، فيبدو سير عملك طبيعيًا."
+  },
+  "step3Desc": {
+    "message": "لا تُكتشف الأسماء تلقائيًا. افتح نافذة الإضافة وأضفها ضمن $1، أو استورد قائمة."
+  },
+  "step4Desc": {
+    "message": "افتح محادثة مدعومة، ثم استخدم $1 في النافذة. يستخدم قيمًا تجريبية فقط ولا يرسل أي شيء."
+  },
+  "welcomeNote": {
+    "message": "لا تُرسل المطالبات إلى أي خادم أبدًا. تُجري الخطط المدفوعة فحص ترخيص واحدًا مع Polar.sh. يمكنك إيقاف الإخفاء مؤقتًا في أي وقت من مفتاح النافذة أو من اختصار $1 (على Mac: Command+Shift+Y)."
   }
 }

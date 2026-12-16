@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Repeated capitalised names found in the file"
+  },
+  "brandTag": {
+    "message": "Local AI Privacy"
+  },
+  "checkingTab": {
+    "message": "Checking tab…"
+  },
+  "planFree": {
+    "message": "Free"
+  },
+  "planFreeHint": {
+    "message": "Limited custom terms and rules. Upgrade for workspaces, rule packs, and log scrubbing."
+  },
+  "optLifetime": {
+    "message": "Lifetime (USD 5 one-time)"
+  },
+  "buyBtn": {
+    "message": "Subscribe / Buy"
+  },
+  "viewPlans": {
+    "message": "View Plans ↗"
+  },
+  "activateBtn": {
+    "message": "Activate"
+  },
+  "deactivateBtn": {
+    "message": "Deactivate this browser"
+  },
+  "profilesTitle": {
+    "message": "Workspace Profiles"
+  },
+  "profilesHint": {
+    "message": "Switch isolated term & rule sets across clients, projects, or personal chats."
+  },
+  "addProfileBtn": {
+    "message": "+ Add"
+  },
+  "packsTitle": {
+    "message": "Rule Packs & Log Scrubber"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "One-click rule packs and instant local scrubbing for pasted logs, JSON, or SQL dumps."
+  },
+  "packCloud": {
+    "message": "Cloud & DevOps Pack"
+  },
+  "packFintech": {
+    "message": "FinTech & Billing Pack"
+  },
+  "packAgency": {
+    "message": "Agency & Client Pack"
+  },
+  "applyPackBtn": {
+    "message": "Apply Pack"
+  },
+  "scrubTitle": {
+    "message": "Scrub Log / Dump Before Pasting"
+  },
+  "scrubCopyBtn": {
+    "message": "Scrub & Copy"
+  },
+  "themeToggleLabel": {
+    "message": "Toggle dark or light theme"
+  },
+  "languageLabel": {
+    "message": "Language"
+  },
+  "planToBuyLabel": {
+    "message": "Plan to buy"
+  },
+  "licenseKeyLabel": {
+    "message": "Subscription license key"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Paste your license key"
+  },
+  "profileSelectLabel": {
+    "message": "Active workspace profile"
+  },
+  "newProfilePlaceholder": {
+    "message": "New profile name"
+  },
+  "rulePackLabel": {
+    "message": "Rule pack"
+  },
+  "logInputPlaceholder": {
+    "message": "Paste logs, stack traces, or env/SQL lines..."
+  },
+  "scrubOutputLabel": {
+    "message": "Scrubbed output"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "Scrubbed output appears here..."
+  },
+  "scanFileLabel": {
+    "message": "Text file to scan"
+  },
+  "scanOutputLabel": {
+    "message": "Masked file text"
+  },
+  "themeToLight": {
+    "message": "Switch to light mode"
+  },
+  "themeToDark": {
+    "message": "Switch to dark mode"
+  },
+  "planSummaryFree": {
+    "message": "Free: up to $1 custom terms and $2 rules. Upgrade for workspaces, rule packs, and log scrubbing."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): up to $3 terms, $4 rules, and $5 workspace profiles."
+  },
+  "defaultWorkspace": {
+    "message": "Default Workspace"
+  },
+  "buyPlanLabel": {
+    "message": "Buy $1"
+  },
+  "openingCheckout": {
+    "message": "Opening checkout for $1..."
+  },
+  "checkingKey": {
+    "message": "Checking key…"
+  },
+  "activatedPlan": {
+    "message": "Activated $1!"
+  },
+  "activationFailed": {
+    "message": "Activation failed. Try again."
+  },
+  "noLicenseActive": {
+    "message": "No license is active in this browser."
+  },
+  "deactivatedOk": {
+    "message": "Deactivated this browser. Free plan restored."
+  },
+  "deactivateFailed": {
+    "message": "Could not deactivate. Try again."
+  },
+  "profileLimit": {
+    "message": "Upgrade for more than $1 profile(s)."
+  },
+  "enterProfileName": {
+    "message": "Enter a profile name."
+  },
+  "profileCreated": {
+    "message": "Created \"$1\""
+  },
+  "profileSwitched": {
+    "message": "Switched to \"$1\""
+  },
+  "packNeedsPro": {
+    "message": "Rule packs are a Pro feature. Upgrade to apply them."
+  },
+  "packApplied": {
+    "message": "Applied $1"
+  },
+  "scrubNeedsPro": {
+    "message": "Log Scrubber is a Pro subscription feature."
+  },
+  "pasteLogFirst": {
+    "message": "Paste log text first."
+  },
+  "scrubbedCount": {
+    "message": "Scrubbed $1 item(s)"
+  },
+  "noRepeatedNames": {
+    "message": "No repeated names found."
+  },
+  "alreadyInTerms": {
+    "message": "Already in your terms."
+  },
+  "termLimit": {
+    "message": "Term limit reached ($1 on this plan)."
+  },
+  "termAdded": {
+    "message": "Added \"$1\""
+  },
+  "batchNeedsPro": {
+    "message": "Scanning several files at once is a Pro feature."
+  },
+  "batchMax": {
+    "message": "Scan up to $1 files at a time."
+  },
+  "scanComplete": {
+    "message": "Scan complete"
+  },
+  "noSensitiveFound": {
+    "message": "No sensitive items found in $1."
+  },
+  "scanSummary": {
+    "message": "Masked $1 item(s) in $2 file(s). $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "File is larger than 1 MB. Split it and scan the parts."
+  },
+  "scanErrEmpty": {
+    "message": "The file is empty."
+  },
+  "scanErrBinary": {
+    "message": "This does not look like a text file. Scan text formats only."
+  },
+  "scanErrTooLong": {
+    "message": "The file has more than 200,000 characters. Split it and scan the parts."
+  },
+  "ruleErrName": {
+    "message": "Name must be 1–40 characters."
+  },
+  "ruleErrPattern": {
+    "message": "Pattern must be 1–$1 characters."
+  },
+  "ruleErrNested": {
+    "message": "Pattern has a nested repeat that can be very slow. Simplify it."
+  },
+  "ruleErrInvalid": {
+    "message": "Invalid pattern: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "Pattern must not match empty text."
+  },
+  "ruleErrNameChars": {
+    "message": "Name must contain letters or numbers."
+  },
+  "stDetect": {
+    "message": "Detects canary API key and email"
+  },
+  "stMaskBoth": {
+    "message": "Masks both canaries"
+  },
+  "stPromptFound": {
+    "message": "Prompt box found"
+  },
+  "stSelector": {
+    "message": "selector: $1"
+  },
+  "stSendFound": {
+    "message": "Send button found"
+  },
+  "stBoxEmpty": {
+    "message": "Prompt box is empty"
+  },
+  "stClearFirst": {
+    "message": "Clear the prompt box, then run the self-test again."
+  },
+  "stCanaryReached": {
+    "message": "Canary text reached the prompt box"
+  },
+  "stGateFlags": {
+    "message": "Gate flags canary in the prompt box"
+  },
+  "stWritten": {
+    "message": "Masked text written back to the prompt box"
+  },
+  "stRawRemains": {
+    "message": "Raw key still present after masking."
+  },
+  "stWriteOk": {
+    "message": "Prompt box write succeeded"
+  },
+  "stCleared": {
+    "message": "Prompt box cleared after test"
+  },
+  "stClearManual": {
+    "message": "Clear the prompt box manually."
+  },
+  "stCrashed": {
+    "message": "Self-test crashed"
+  },
+  "licErrBadFormat": {
+    "message": "Enter the license key from your purchase email."
+  },
+  "licErrNotConfigured": {
+    "message": "Licensing is not configured in this build."
+  },
+  "licErrNetwork": {
+    "message": "Could not reach the licensing server. Check your connection and try again."
+  },
+  "licErrInvalid": {
+    "message": "This key is not active. It may be revoked, expired, or mistyped."
+  },
+  "licErrServer": {
+    "message": "Licensing server error ($1). Try again later."
+  },
+  "licErrRejected": {
+    "message": "The licensing server rejected the request ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "This key is not for a HushPrompt plan."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Local AI Privacy Firewall: masking is NOT active on this tab. Reload the page."
+  },
+  "welcomeTitle": {
+    "message": "Welcome to HushPrompt — Local AI Privacy Firewall"
+  },
+  "welcomeHeading": {
+    "message": "Welcome 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "Your prompts are checked on your computer before they reach an AI chat."
+  },
+  "step1Title": {
+    "message": "1. Secrets are masked before sending"
+  },
+  "step1Body": {
+    "message": "API keys, tokens, connection strings, emails, IP addresses, and phone numbers are detected"
+  },
+  "step2Title": {
+    "message": "2. Replies are restored on your screen"
+  },
+  "step3Title": {
+    "message": "3. Add your client and project names"
+  },
+  "step4Title": {
+    "message": "4. Check it works"
+  },
+  "step1Desc": {
+    "message": "API keys, tokens, connection strings, emails, IP addresses, and phone numbers are detected locally. Before a prompt is sent, you see a review panel and choose what to mask."
+  },
+  "step2Desc": {
+    "message": "Placeholders such as $1 are swapped back to the real values in the assistant's reply, so your workflow looks normal."
+  },
+  "step3Desc": {
+    "message": "Names are not detected automatically. Open the extension popup and add them under $1, or import a list."
+  },
+  "step4Desc": {
+    "message": "Open a supported chat, then use $1 in the popup. It uses test values only and never sends anything."
+  },
+  "welcomeNote": {
+    "message": "Prompts are never sent to any server. Paid plans make one license check with Polar.sh. Pause masking at any time with the popup toggle or the $1 shortcut (Command+Shift+Y on Mac)."
   }
 }

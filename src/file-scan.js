@@ -22,16 +22,16 @@ const COMMON_WORDS = new Set([
 
 export function validateScanInput(text, byteLength) {
   if (byteLength > MAX_SCAN_BYTES) {
-    return { ok: false, error: 'File is larger than 1 MB. Split it and scan the parts.' };
+    return { ok: false, error: 'scanErrTooLarge' };
   }
   if (!text || !text.trim()) {
-    return { ok: false, error: 'The file is empty.' };
+    return { ok: false, error: 'scanErrEmpty' };
   }
   if (text.includes('\u0000')) {
-    return { ok: false, error: 'This does not look like a text file. Scan text formats only.' };
+    return { ok: false, error: 'scanErrBinary' };
   }
   if (text.length > MAX_SCAN_CHARS) {
-    return { ok: false, error: 'The file has more than 200,000 characters. Split it and scan the parts.' };
+    return { ok: false, error: 'scanErrTooLong' };
   }
   return { ok: true };
 }

@@ -16,29 +16,30 @@
   </style>
 </head>
 <body>
-  <h1>Welcome 🛡️</h1>
-  <p class="lead">Your prompts are checked on your computer before they reach an AI chat.</p>
+  <h1 data-i18n="welcomeHeading">Welcome 🛡️</h1>
+  <p class="lead" data-i18n="welcomeIntro">Your prompts are checked on your computer before they reach an AI chat.</p>
 
   <div class="step">
-    <h2>1. Secrets are masked before sending</h2>
-    <p>API keys, tokens, connection strings, emails, IP addresses, and phone numbers are detected locally. Before a prompt is sent, you see a review panel and choose what to mask.</p>
+    <h2 data-i18n="step1Title">1. Secrets are masked before sending</h2>
+    <p data-i18n="step1Desc">API keys, tokens, connection strings, emails, IP addresses, and phone numbers are detected locally. Before a prompt is sent, you see a review panel and choose what to mask.</p>
   </div>
 
   <div class="step">
-    <h2>2. Replies are restored on your screen</h2>
-    <p>Placeholders such as <code>[[MASK_EMAIL_1]]</code> are swapped back to the real values in the assistant's reply, so your workflow looks normal.</p>
+    <h2 data-i18n="step2Title">2. Replies are restored on your screen</h2>
+    <p data-i18n="step2Desc" data-i18n-literal="[[MASK_EMAIL_1]]">Placeholders such as [[MASK_EMAIL_1]] are swapped back to the real values in the assistant's reply, so your workflow looks normal.</p>
   </div>
 
   <div class="step">
-    <h2>3. Add your client and project names</h2>
-    <p>Names are not detected automatically. Open the extension popup and add them under <strong>Custom Names &amp; Project Codes</strong>, or import a list.</p>
+    <h2 data-i18n="step3Title">3. Add your client and project names</h2>
+    <p data-i18n="step3Desc" data-i18n-arg="termsTitle">Names are not detected automatically. Open the extension popup and add them under Custom Names &amp; Project Codes, or import a list.</p>
   </div>
 
   <div class="step">
-    <h2>4. Check it works</h2>
-    <p>Open a supported chat, then use <strong>Run Self-Test</strong> in the popup. It uses test values only and never sends anything.</p>
+    <h2 data-i18n="step4Title">4. Check it works</h2>
+    <p data-i18n="step4Desc" data-i18n-arg="runSelfTest">Open a supported chat, then use Run Self-Test in the popup. It uses test values only and never sends anything.</p>
   </div>
 
-  <p class="note">Nothing is sent to any server by this extension. Pause masking at any time with the popup toggle or the <strong>Ctrl+Shift+Y</strong> shortcut (Command+Shift+Y on Mac).</p>
+  <p class="note" data-i18n="welcomeNote" data-i18n-literal="Ctrl+Shift+Y">Prompts are never sent to any server. Paid plans make one license check with Polar.sh. Pause masking at any time with the popup toggle or the Ctrl+Shift+Y shortcut (Command+Shift+Y on Mac).</p>
+  <script type="module" src="welcome.js"></script>
 </body>
 </html>

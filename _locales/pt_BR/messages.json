@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Nomes com inicial maiúscula que se repetem no arquivo"
+  },
+  "brandTag": {
+    "message": "Privacidade local de IA"
+  },
+  "checkingTab": {
+    "message": "Verificando a aba…"
+  },
+  "planFree": {
+    "message": "Gratuito"
+  },
+  "planFreeHint": {
+    "message": "Termos e regras personalizados limitados. Faça upgrade para espaços de trabalho, pacotes de regras e limpeza de logs."
+  },
+  "optLifetime": {
+    "message": "Vitalício (USD 5, pagamento único)"
+  },
+  "buyBtn": {
+    "message": "Assinar / Comprar"
+  },
+  "viewPlans": {
+    "message": "Ver planos ↗"
+  },
+  "activateBtn": {
+    "message": "Ativar"
+  },
+  "deactivateBtn": {
+    "message": "Desativar este navegador"
+  },
+  "profilesTitle": {
+    "message": "Perfis de espaço de trabalho"
+  },
+  "profilesHint": {
+    "message": "Alterne entre conjuntos isolados de termos e regras para clientes, projetos ou conversas pessoais."
+  },
+  "addProfileBtn": {
+    "message": "+ Adicionar"
+  },
+  "packsTitle": {
+    "message": "Pacotes de regras e limpeza de logs"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "Pacotes de regras com um clique e limpeza local instantânea de logs, JSON ou dumps SQL colados."
+  },
+  "packCloud": {
+    "message": "Pacote de Cloud e DevOps"
+  },
+  "packFintech": {
+    "message": "Pacote de FinTech e cobrança"
+  },
+  "packAgency": {
+    "message": "Pacote de agência e clientes"
+  },
+  "applyPackBtn": {
+    "message": "Aplicar pacote"
+  },
+  "scrubTitle": {
+    "message": "Limpar log ou dump antes de colar"
+  },
+  "scrubCopyBtn": {
+    "message": "Limpar e copiar"
+  },
+  "themeToggleLabel": {
+    "message": "Alternar tema claro ou escuro"
+  },
+  "languageLabel": {
+    "message": "Idioma"
+  },
+  "planToBuyLabel": {
+    "message": "Plano para comprar"
+  },
+  "licenseKeyLabel": {
+    "message": "Chave de licença da assinatura"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Cole sua chave de licença"
+  },
+  "profileSelectLabel": {
+    "message": "Perfil de espaço de trabalho ativo"
+  },
+  "newProfilePlaceholder": {
+    "message": "Nome do novo perfil"
+  },
+  "rulePackLabel": {
+    "message": "Pacote de regras"
+  },
+  "logInputPlaceholder": {
+    "message": "Cole logs, rastros de pilha ou linhas de env/SQL..."
+  },
+  "scrubOutputLabel": {
+    "message": "Saída limpa"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "A saída limpa aparece aqui..."
+  },
+  "scanFileLabel": {
+    "message": "Arquivo de texto para verificar"
+  },
+  "scanOutputLabel": {
+    "message": "Texto do arquivo mascarado"
+  },
+  "themeToLight": {
+    "message": "Mudar para modo claro"
+  },
+  "themeToDark": {
+    "message": "Mudar para modo escuro"
+  },
+  "planSummaryFree": {
+    "message": "Gratuito: até $1 termos personalizados e $2 regras. Faça upgrade para espaços de trabalho, pacotes de regras e limpeza de logs."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2): até $3 termos, $4 regras e $5 perfis de espaço de trabalho."
+  },
+  "defaultWorkspace": {
+    "message": "Espaço de trabalho padrão"
+  },
+  "buyPlanLabel": {
+    "message": "Comprar $1"
+  },
+  "openingCheckout": {
+    "message": "Abrindo o checkout de $1..."
+  },
+  "checkingKey": {
+    "message": "Verificando a chave…"
+  },
+  "activatedPlan": {
+    "message": "$1 ativado!"
+  },
+  "activationFailed": {
+    "message": "Falha na ativação. Tente novamente."
+  },
+  "noLicenseActive": {
+    "message": "Nenhuma licença está ativa neste navegador."
+  },
+  "deactivatedOk": {
+    "message": "Este navegador foi desativado. Plano gratuito restaurado."
+  },
+  "deactivateFailed": {
+    "message": "Não foi possível desativar. Tente novamente."
+  },
+  "profileLimit": {
+    "message": "Faça upgrade para mais de $1 perfil(is)."
+  },
+  "enterProfileName": {
+    "message": "Digite um nome do perfil."
+  },
+  "profileCreated": {
+    "message": "\"$1\" criado"
+  },
+  "profileSwitched": {
+    "message": "Alternado para \"$1\""
+  },
+  "packNeedsPro": {
+    "message": "Pacotes de regras são um recurso Pro. Faça upgrade para aplicá-los."
+  },
+  "packApplied": {
+    "message": "$1 aplicado"
+  },
+  "scrubNeedsPro": {
+    "message": "O limpador de logs é um recurso de assinatura Pro."
+  },
+  "pasteLogFirst": {
+    "message": "Cole primeiro o texto do log."
+  },
+  "scrubbedCount": {
+    "message": "$1 item(ns) limpo(s)"
+  },
+  "noRepeatedNames": {
+    "message": "Nenhum nome repetido encontrado."
+  },
+  "alreadyInTerms": {
+    "message": "Já está nos seus termos."
+  },
+  "termLimit": {
+    "message": "Limite de termos atingido ($1 neste plano)."
+  },
+  "termAdded": {
+    "message": "\"$1\" adicionado"
+  },
+  "batchNeedsPro": {
+    "message": "Analisar vários arquivos de uma vez é um recurso Pro."
+  },
+  "batchMax": {
+    "message": "Analise até $1 arquivos de cada vez."
+  },
+  "scanComplete": {
+    "message": "Análise concluída"
+  },
+  "noSensitiveFound": {
+    "message": "Nenhum item sensível encontrado em $1."
+  },
+  "scanSummary": {
+    "message": "$1 item(ns) mascarado(s) em $2 arquivo(s). $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "O arquivo tem mais de 1 MB. Divida-o e analise as partes."
+  },
+  "scanErrEmpty": {
+    "message": "O arquivo está vazio."
+  },
+  "scanErrBinary": {
+    "message": "Isto não parece um arquivo de texto. Analise apenas formatos de texto."
+  },
+  "scanErrTooLong": {
+    "message": "O arquivo tem mais de 200.000 caracteres. Divida-o e analise as partes."
+  },
+  "ruleErrName": {
+    "message": "O nome deve ter de 1 a 40 caracteres."
+  },
+  "ruleErrPattern": {
+    "message": "O padrão deve ter de 1 a $1 caracteres."
+  },
+  "ruleErrNested": {
+    "message": "O padrão tem uma repetição aninhada que pode ser muito lenta. Simplifique-o."
+  },
+  "ruleErrInvalid": {
+    "message": "Padrão inválido: $1"
+  },
+  "ruleErrEmpty": {
+    "message": "O padrão não pode corresponder a texto vazio."
+  },
+  "ruleErrNameChars": {
+    "message": "O nome deve conter letras ou números."
+  },
+  "stDetect": {
+    "message": "Detecta a chave de API e o e-mail de teste (canário)"
+  },
+  "stMaskBoth": {
+    "message": "Mascara os dois valores de teste"
+  },
+  "stPromptFound": {
+    "message": "Campo de prompt encontrado"
+  },
+  "stSelector": {
+    "message": "seletor: $1"
+  },
+  "stSendFound": {
+    "message": "Botão de enviar encontrado"
+  },
+  "stBoxEmpty": {
+    "message": "O campo de prompt está vazio"
+  },
+  "stClearFirst": {
+    "message": "Limpe o campo de prompt e execute o teste novamente."
+  },
+  "stCanaryReached": {
+    "message": "O texto de teste chegou ao campo de prompt"
+  },
+  "stGateFlags": {
+    "message": "O bloqueio sinaliza o teste no campo de prompt"
+  },
+  "stWritten": {
+    "message": "O texto mascarado foi gravado de volta no campo de prompt"
+  },
+  "stRawRemains": {
+    "message": "A chave original ainda está presente após o mascaramento."
+  },
+  "stWriteOk": {
+    "message": "Gravação no campo de prompt concluída"
+  },
+  "stCleared": {
+    "message": "Campo de prompt limpo após o teste"
+  },
+  "stClearManual": {
+    "message": "Limpe o campo de prompt manualmente."
+  },
+  "stCrashed": {
+    "message": "O autoteste falhou"
+  },
+  "licErrBadFormat": {
+    "message": "Digite a chave de licença do e-mail de compra."
+  },
+  "licErrNotConfigured": {
+    "message": "O licenciamento não está configurado nesta versão."
+  },
+  "licErrNetwork": {
+    "message": "Não foi possível acessar o servidor de licenças. Verifique sua conexão e tente novamente."
+  },
+  "licErrInvalid": {
+    "message": "Esta chave não está ativa. Ela pode ter sido revogada, expirada ou digitada incorretamente."
+  },
+  "licErrServer": {
+    "message": "Erro no servidor de licenças ($1). Tente novamente mais tarde."
+  },
+  "licErrRejected": {
+    "message": "O servidor de licenças rejeitou a solicitação ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "Esta chave não é de um plano do HushPrompt."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Firewall local de privacidade para IA: o mascaramento NÃO está ativo nesta aba. Recarregue a página."
+  },
+  "welcomeTitle": {
+    "message": "Bem-vindo ao HushPrompt — Firewall local de privacidade para IA"
+  },
+  "welcomeHeading": {
+    "message": "Bem-vindo 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "Seus prompts são verificados no seu computador antes de chegar a um chat de IA."
+  },
+  "step1Title": {
+    "message": "1. Segredos são mascarados antes do envio"
+  },
+  "step1Body": {
+    "message": "Chaves de API, tokens, strings de conexão, e-mails, endereços IP e números de telefone são detectados"
+  },
+  "step2Title": {
+    "message": "2. As respostas são restauradas na sua tela"
+  },
+  "step3Title": {
+    "message": "3. Adicione os nomes dos seus clientes e projetos"
+  },
+  "step4Title": {
+    "message": "4. Verifique se funciona"
+  },
+  "step1Desc": {
+    "message": "Chaves de API, tokens, strings de conexão, e-mails, endereços IP e números de telefone são detectados localmente. Antes de um prompt ser enviado, você vê um painel de revisão e escolhe o que mascarar."
+  },
+  "step2Desc": {
+    "message": "Marcadores como $1 são trocados de volta pelos valores reais na resposta do assistente, então seu fluxo de trabalho parece normal."
+  },
+  "step3Desc": {
+    "message": "Nomes não são detectados automaticamente. Abra o popup da extensão e adicione-os em $1, ou importe uma lista."
+  },
+  "step4Desc": {
+    "message": "Abra um chat compatível e use $1 no popup. Ele usa apenas valores de teste e nunca envia nada."
+  },
+  "welcomeNote": {
+    "message": "Os prompts nunca são enviados a nenhum servidor. Planos pagos fazem uma verificação de licença com a Polar.sh. Você pode pausar o mascaramento a qualquer momento pelo botão do popup ou pelo atalho $1 (Command+Shift+Y no Mac)."
   }
 }

@@ -289,5 +289,341 @@
   },
   "scanSuggestHint": {
     "message": "Noms commençant par une majuscule qui se répètent dans le fichier"
+  },
+  "brandTag": {
+    "message": "Confidentialité IA locale"
+  },
+  "checkingTab": {
+    "message": "Vérification de l'onglet…"
+  },
+  "planFree": {
+    "message": "Gratuit"
+  },
+  "planFreeHint": {
+    "message": "Termes et règles personnalisés limités. Passez à une offre payante pour les espaces de travail, les packs de règles et le nettoyage des journaux."
+  },
+  "optLifetime": {
+    "message": "À vie (USD 5, paiement unique)"
+  },
+  "buyBtn": {
+    "message": "S'abonner / Acheter"
+  },
+  "viewPlans": {
+    "message": "Voir les offres ↗"
+  },
+  "activateBtn": {
+    "message": "Activer"
+  },
+  "deactivateBtn": {
+    "message": "Désactiver ce navigateur"
+  },
+  "profilesTitle": {
+    "message": "Profils d'espace de travail"
+  },
+  "profilesHint": {
+    "message": "Basculez entre des ensembles de termes et de règles isolés par client, projet ou conversation personnelle."
+  },
+  "addProfileBtn": {
+    "message": "+ Ajouter"
+  },
+  "packsTitle": {
+    "message": "Packs de règles et nettoyage des journaux"
+  },
+  "proBadge": {
+    "message": "PRO"
+  },
+  "packsHint": {
+    "message": "Packs de règles en un clic et nettoyage local instantané des journaux, JSON ou exports SQL collés."
+  },
+  "packCloud": {
+    "message": "Pack Cloud & DevOps"
+  },
+  "packFintech": {
+    "message": "Pack FinTech & facturation"
+  },
+  "packAgency": {
+    "message": "Pack Agence & clients"
+  },
+  "applyPackBtn": {
+    "message": "Appliquer le pack"
+  },
+  "scrubTitle": {
+    "message": "Nettoyer le journal ou l'export avant de coller"
+  },
+  "scrubCopyBtn": {
+    "message": "Nettoyer et copier"
+  },
+  "themeToggleLabel": {
+    "message": "Basculer entre thème clair et sombre"
+  },
+  "languageLabel": {
+    "message": "Langue"
+  },
+  "planToBuyLabel": {
+    "message": "Offre à acheter"
+  },
+  "licenseKeyLabel": {
+    "message": "Clé de licence d'abonnement"
+  },
+  "licenseKeyPlaceholder": {
+    "message": "Collez votre clé de licence"
+  },
+  "profileSelectLabel": {
+    "message": "Profil d'espace de travail actif"
+  },
+  "newProfilePlaceholder": {
+    "message": "Nom du nouveau profil"
+  },
+  "rulePackLabel": {
+    "message": "Pack de règles"
+  },
+  "logInputPlaceholder": {
+    "message": "Collez des journaux, traces d'appels ou lignes env/SQL..."
+  },
+  "scrubOutputLabel": {
+    "message": "Sortie nettoyée"
+  },
+  "scrubOutputPlaceholder": {
+    "message": "La sortie nettoyée apparaît ici..."
+  },
+  "scanFileLabel": {
+    "message": "Fichier texte à analyser"
+  },
+  "scanOutputLabel": {
+    "message": "Texte du fichier masqué"
+  },
+  "themeToLight": {
+    "message": "Passer en mode clair"
+  },
+  "themeToDark": {
+    "message": "Passer en mode sombre"
+  },
+  "planSummaryFree": {
+    "message": "Gratuit : jusqu'à $1 termes personnalisés et $2 règles. Passez à une offre payante pour les espaces de travail, les packs de règles et le nettoyage des journaux."
+  },
+  "planSummaryPaid": {
+    "message": "$1 ($2) : jusqu'à $3 termes, $4 règles et $5 profils d'espace de travail."
+  },
+  "defaultWorkspace": {
+    "message": "Espace de travail par défaut"
+  },
+  "buyPlanLabel": {
+    "message": "Acheter $1"
+  },
+  "openingCheckout": {
+    "message": "Ouverture du paiement pour $1..."
+  },
+  "checkingKey": {
+    "message": "Vérification de la clé…"
+  },
+  "activatedPlan": {
+    "message": "$1 activé !"
+  },
+  "activationFailed": {
+    "message": "Échec de l'activation. Réessayez."
+  },
+  "noLicenseActive": {
+    "message": "Aucune licence n'est active dans ce navigateur."
+  },
+  "deactivatedOk": {
+    "message": "Ce navigateur a été désactivé. Offre gratuite rétablie."
+  },
+  "deactivateFailed": {
+    "message": "Impossible de désactiver. Réessayez."
+  },
+  "profileLimit": {
+    "message": "Passez à une offre supérieure pour plus de $1 profil(s)."
+  },
+  "enterProfileName": {
+    "message": "Saisissez un nom de profil."
+  },
+  "profileCreated": {
+    "message": "« $1 » créé"
+  },
+  "profileSwitched": {
+    "message": "Passé à « $1 »"
+  },
+  "packNeedsPro": {
+    "message": "Les packs de règles sont une fonction Pro. Passez à une offre supérieure pour les appliquer."
+  },
+  "packApplied": {
+    "message": "$1 appliqué"
+  },
+  "scrubNeedsPro": {
+    "message": "Le nettoyeur de journaux est une fonction d'abonnement Pro."
+  },
+  "pasteLogFirst": {
+    "message": "Collez d'abord le texte du journal."
+  },
+  "scrubbedCount": {
+    "message": "$1 élément(s) nettoyé(s)"
+  },
+  "noRepeatedNames": {
+    "message": "Aucun nom répété trouvé."
+  },
+  "alreadyInTerms": {
+    "message": "Déjà présent dans vos termes."
+  },
+  "termLimit": {
+    "message": "Limite de termes atteinte ($1 dans cette offre)."
+  },
+  "termAdded": {
+    "message": "« $1 » ajouté"
+  },
+  "batchNeedsPro": {
+    "message": "L'analyse de plusieurs fichiers à la fois est une fonction Pro."
+  },
+  "batchMax": {
+    "message": "Analysez jusqu'à $1 fichiers à la fois."
+  },
+  "scanComplete": {
+    "message": "Analyse terminée"
+  },
+  "noSensitiveFound": {
+    "message": "Aucun élément sensible trouvé dans $1."
+  },
+  "scanSummary": {
+    "message": "$1 élément(s) masqué(s) dans $2 fichier(s). $3"
+  },
+  "scanFileError": {
+    "message": "$1: $2"
+  },
+  "scanErrTooLarge": {
+    "message": "Le fichier dépasse 1 Mo. Divisez-le et analysez les parties."
+  },
+  "scanErrEmpty": {
+    "message": "Le fichier est vide."
+  },
+  "scanErrBinary": {
+    "message": "Ceci ne ressemble pas à un fichier texte. Analysez uniquement des formats texte."
+  },
+  "scanErrTooLong": {
+    "message": "Le fichier compte plus de 200 000 caractères. Divisez-le et analysez les parties."
+  },
+  "ruleErrName": {
+    "message": "Le nom doit comporter entre 1 et 40 caractères."
+  },
+  "ruleErrPattern": {
+    "message": "Le motif doit comporter entre 1 et $1 caractères."
+  },
+  "ruleErrNested": {
+    "message": "Le motif contient une répétition imbriquée qui peut être très lente. Simplifiez-le."
+  },
+  "ruleErrInvalid": {
+    "message": "Motif non valide : $1"
+  },
+  "ruleErrEmpty": {
+    "message": "Le motif ne doit pas correspondre à un texte vide."
+  },
+  "ruleErrNameChars": {
+    "message": "Le nom doit contenir des lettres ou des chiffres."
+  },
+  "stDetect": {
+    "message": "Détecte la clé API et l'e-mail de test (canari)"
+  },
+  "stMaskBoth": {
+    "message": "Masque les deux valeurs de test"
+  },
+  "stPromptFound": {
+    "message": "Zone de saisie trouvée"
+  },
+  "stSelector": {
+    "message": "sélecteur : $1"
+  },
+  "stSendFound": {
+    "message": "Bouton d'envoi trouvé"
+  },
+  "stBoxEmpty": {
+    "message": "La zone de saisie est vide"
+  },
+  "stClearFirst": {
+    "message": "Videz la zone de saisie, puis relancez le test."
+  },
+  "stCanaryReached": {
+    "message": "Le texte de test a atteint la zone de saisie"
+  },
+  "stGateFlags": {
+    "message": "Le filtre signale le test dans la zone de saisie"
+  },
+  "stWritten": {
+    "message": "Le texte masqué a été réécrit dans la zone de saisie"
+  },
+  "stRawRemains": {
+    "message": "La clé brute est toujours présente après le masquage."
+  },
+  "stWriteOk": {
+    "message": "Écriture dans la zone de saisie réussie"
+  },
+  "stCleared": {
+    "message": "Zone de saisie vidée après le test"
+  },
+  "stClearManual": {
+    "message": "Videz la zone de saisie manuellement."
+  },
+  "stCrashed": {
+    "message": "Le test automatique a échoué"
+  },
+  "licErrBadFormat": {
+    "message": "Saisissez la clé de licence reçue par e-mail après l'achat."
+  },
+  "licErrNotConfigured": {
+    "message": "La gestion des licences n'est pas configurée dans cette version."
+  },
+  "licErrNetwork": {
+    "message": "Impossible de joindre le serveur de licences. Vérifiez votre connexion et réessayez."
+  },
+  "licErrInvalid": {
+    "message": "Cette clé n'est pas active. Elle est peut-être révoquée, expirée ou mal saisie."
+  },
+  "licErrServer": {
+    "message": "Erreur du serveur de licences ($1). Réessayez plus tard."
+  },
+  "licErrRejected": {
+    "message": "Le serveur de licences a rejeté la demande ($1)."
+  },
+  "licErrWrongProduct": {
+    "message": "Cette clé ne correspond pas à une offre HushPrompt."
+  },
+  "titleUnprotected": {
+    "message": "HushPrompt — Pare-feu de confidentialité IA local : le masquage N'EST PAS actif sur cet onglet. Rechargez la page."
+  },
+  "welcomeTitle": {
+    "message": "Bienvenue dans HushPrompt — Pare-feu de confidentialité IA local"
+  },
+  "welcomeHeading": {
+    "message": "Bienvenue 🛡️"
+  },
+  "welcomeIntro": {
+    "message": "Vos requêtes sont vérifiées sur votre ordinateur avant d'atteindre un chat IA."
+  },
+  "step1Title": {
+    "message": "1. Les secrets sont masqués avant l'envoi"
+  },
+  "step1Body": {
+    "message": "Les clés API, jetons, chaînes de connexion, e-mails, adresses IP et numéros de téléphone sont détectés"
+  },
+  "step2Title": {
+    "message": "2. Les réponses sont rétablies à l'écran"
+  },
+  "step3Title": {
+    "message": "3. Ajoutez les noms de vos clients et projets"
+  },
+  "step4Title": {
+    "message": "4. Vérifiez que cela fonctionne"
+  },
+  "step1Desc": {
+    "message": "Les clés API, jetons, chaînes de connexion, e-mails, adresses IP et numéros de téléphone sont détectés localement. Avant l'envoi d'une requête, un panneau de vérification s'affiche et vous choisissez ce qu'il faut masquer."
+  },
+  "step2Desc": {
+    "message": "Les marqueurs comme $1 sont remplacés par les valeurs réelles dans la réponse de l'assistant, pour que votre flux de travail reste normal."
+  },
+  "step3Desc": {
+    "message": "Les noms ne sont pas détectés automatiquement. Ouvrez la fenêtre de l'extension et ajoutez-les sous $1, ou importez une liste."
+  },
+  "step4Desc": {
+    "message": "Ouvrez un chat pris en charge, puis utilisez $1 dans la fenêtre. Il n'utilise que des valeurs de test et n'envoie jamais rien."
+  },
+  "welcomeNote": {
+    "message": "Les requêtes ne sont jamais envoyées à un serveur. Les offres payantes effectuent une seule vérification de licence auprès de Polar.sh. Vous pouvez suspendre le masquage à tout moment avec le bouton de la fenêtre ou le raccourci $1 (Command+Shift+Y sur Mac)."
   }
 }

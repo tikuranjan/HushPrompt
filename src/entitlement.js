@@ -10,8 +10,9 @@ export const OFFLINE_GRACE_MS = 14 * 24 * 60 * 60 * 1000;    // keep a paid plan
 const TEMPORARY_ERRORS = new Set(['network', 'server', 'rejected']);
 
 export class LicenseError extends Error {
-  constructor(code, message) {
+  constructor(code, message, status) {
     super(message);
+    this.status = status;
     this.name = 'LicenseError';
     this.code = code;
   }
@@ -60,10 +61,10 @@ export function createLicenseApi(options = {}) {
       throw new LicenseError('invalid', 'This key is not active. It may be revoked, expired, or mistyped.');
     }
     if (resp.status >= 500) {
-      throw new LicenseError('server', `Licensing server error (${resp.status}). Try again later.`);
+      throw new LicenseError('server', `Licensing server error (${resp.status}). Try again later.`, resp.status);
     }
     if (!resp.ok) {
-      throw new LicenseError('rejected', `The licensing server rejected the request (${resp.status}).`);
+      throw new LicenseError('rejected', `The licensing server rejected the request (${resp.status}).`, resp.status);
     }
     return resp.json();
   }

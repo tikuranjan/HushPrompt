@@ -64,7 +64,7 @@ async function refreshBadge(tabId, unprotected) {
     await chrome.action.setBadgeText({ tabId, text: '!' });
     await chrome.action.setTitle({
       tabId,
-      title: 'HushPrompt — Local AI Privacy Firewall: masking is NOT active on this tab. Reload the page.',
+      title: chrome.i18n.getMessage('titleUnprotected'),
     });
     return;
   }
@@ -72,7 +72,7 @@ async function refreshBadge(tabId, unprotected) {
   const count = tabCounts[tabId] || 0;
   await chrome.action.setBadgeBackgroundColor({ tabId, color: '#059669' });
   await chrome.action.setBadgeText({ tabId, text: count > 0 ? badgeText(count) : '' });
-  await chrome.action.setTitle({ tabId, title: 'HushPrompt — Local AI Privacy Firewall' });
+  await chrome.action.setTitle({ tabId, title: chrome.i18n.getMessage('extName') });
 }
 
 function verifyContentScript(tabId) {

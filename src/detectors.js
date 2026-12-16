@@ -82,30 +82,30 @@ const NESTED_QUANTIFIER = /\((?:[^()\\]|\\.)*[+*](?:[^()\\]|\\.)*\)(?:[+*]|\{\d*
 /**
  * Validate a user-defined detector rule before it is stored or used.
  * @param {{name: string, pattern: string}} rule
- * @returns {{ok: true, type: string, pattern: string} | {ok: false, error: string}}
+ * @returns {{ok: true, type: string, pattern: string} | {ok: false, error: string, detail?: string}} — error is a message key
  */
 export function validateRule(rule) {
   const name = String(rule && rule.name !== undefined ? rule.name : '').trim();
   const pattern = String(rule && rule.pattern !== undefined ? rule.pattern : '');
 
-  if (name.length < 1 || name.length > 40) return { ok: false, error: 'Name must be 1–40 characters.' };
+  if (name.length < 1 || name.length > 40) return { ok: false, error: 'ruleErrName' };
   if (pattern.length < 1 || pattern.length > RULE_MAX_PATTERN) {
-    return { ok: false, error: `Pattern must be 1–${RULE_MAX_PATTERN} characters.` };
+    return { ok: false, error: 'ruleErrPattern', detail: String(RULE_MAX_PATTERN) };
   }
   if (NESTED_QUANTIFIER.test(pattern)) {
-    return { ok: false, error: 'Pattern has a nested repeat that can be very slow. Simplify it.' };
+    return { ok: false, error: 'ruleErrNested' };
   }
 
   let compiled;
   try {
     compiled = new RegExp(pattern, 'g');
   } catch (err) {
-    return { ok: false, error: `Invalid pattern: ${err.message}` };
+    return { ok: false, error: 'ruleErrInvalid', detail: String(err.message) };
   }
-  if (compiled.test('')) return { ok: false, error: 'Pattern must not match empty text.' };
+  if (compiled.test('')) return { ok: false, error: 'ruleErrEmpty' };
 
   const type = 'CUSTOM_RULE_' + name.toUpperCase().replace(/[^A-Z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 24);
-  if (type === 'CUSTOM_RULE_') return { ok: false, error: 'Name must contain letters or numbers.' };
+  if (type === 'CUSTOM_RULE_') return { ok: false, error: 'ruleErrNameChars' };
 
   return { ok: true, type, pattern };
 }
