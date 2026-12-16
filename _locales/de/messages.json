@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "Maskiert API-Schlüssel, Passwörter, E-Mail-Adressen und mehr in Ihren KI-Chat-Eingaben auf Ihrem Computer, bevor Sie sie senden."
+  },
+  "popupSubtitle": {
+    "message": "Beim Senden maskieren · Bei Antwort demaskieren"
+  },
+  "statsMasked": {
+    "message": "Maskierte Geheimnisse"
+  },
+  "statsUnique": {
+    "message": "Eindeutig im Speicher"
+  },
+  "statusActive": {
+    "message": "Aktiv"
+  },
+  "statusPaused": {
+    "message": "Pausiert"
+  },
+  "statusNotChat": {
+    "message": "Keine Chat-Seite"
+  },
+  "noChatTab": {
+    "message": "Kein Chat-Tab geöffnet"
+  },
+  "termsTitle": {
+    "message": "Eigene Namen & Projektcodes"
+  },
+  "termsHint": {
+    "message": "Durch Kommas oder Zeilenumbrüche trennen. Nicht aufgeführte Personen- oder Firmennamen werden nicht automatisch maskiert."
+  },
+  "saveTerms": {
+    "message": "Begriffe speichern"
+  },
+  "savedCount": {
+    "message": "Gespeichert: $1"
+  },
+  "activityTitle": {
+    "message": "Letzte Aktivität"
+  },
+  "activityHint": {
+    "message": "Nur Typen und Zeitpunkte maskierter Werte. Werte werden nie gespeichert. Wird beim Schließen des Browsers gelöscht."
+  },
+  "activityEmpty": {
+    "message": "In dieser Sitzung noch nichts maskiert."
+  },
+  "minutesAgo": {
+    "message": "vor $1 Min."
+  },
+  "justNow": {
+    "message": "gerade eben"
+  },
+  "shareTitle": {
+    "message": "Eigene Begriffe teilen"
+  },
+  "exportBtn": {
+    "message": "Exportieren"
+  },
+  "importBtn": {
+    "message": "Importieren"
+  },
+  "exportedCount": {
+    "message": "Exportiert: $1"
+  },
+  "fileTooLarge": {
+    "message": "Datei zu groß (max. 100 KB)"
+  },
+  "importedCount": {
+    "message": "$1 neu importiert, $2 insgesamt"
+  },
+  "rulesTitle": {
+    "message": "Eigene Erkennungsregeln"
+  },
+  "rulesHint": {
+    "message": "Erweitert: ein regulärer Ausdruck, der passenden Text maskiert. Jedes Muster wird vor dem Speichern auf Sicherheit geprüft."
+  },
+  "ruleName": {
+    "message": "Name"
+  },
+  "rulePattern": {
+    "message": "Muster"
+  },
+  "addRule": {
+    "message": "Regel hinzufügen"
+  },
+  "ruleAdded": {
+    "message": "Regel hinzugefügt"
+  },
+  "ruleLimit": {
+    "message": "Das Limit beträgt $1 Regeln."
+  },
+  "ruleDuplicate": {
+    "message": "Es gibt bereits eine Regel mit diesem Namen."
+  },
+  "removeRule": {
+    "message": "Entfernen"
+  },
+  "testTitle": {
+    "message": "Mit Beispieltext testen"
+  },
+  "noMatches": {
+    "message": "Keine Treffer in diesem Beispiel."
+  },
+  "wouldMask": {
+    "message": "Würde $1 maskieren: $2"
+  },
+  "selfTestTitle": {
+    "message": "Selbsttest"
+  },
+  "selfTestHint": {
+    "message": "Läuft im geöffneten Chat-Tab mit Testwerten. Es wird nichts gesendet. Das Eingabefeld muss leer sein."
+  },
+  "runSelfTest": {
+    "message": "Selbsttest starten"
+  },
+  "selfTestRecover": {
+    "message": "Öffnen Sie einen unterstützten Chat (Claude, ChatGPT oder Gemini), laden Sie den Tab neu und versuchen Sie es erneut."
+  },
+  "running": {
+    "message": "Läuft…"
+  },
+  "noActiveTab": {
+    "message": "Kein aktiver Tab."
+  },
+  "localTitle": {
+    "message": "Was lokal bleibt"
+  },
+  "localBrowser": {
+    "message": "100 % im Browser: Erkennung und Token-Ersetzung erfolgen lokal, bevor etwas gesendet wird."
+  },
+  "localSession": {
+    "message": "Nur Sitzungszuordnungen: Geheime Werte bleiben im Speicher des Tabs und werden beim Schließen gelöscht. Nur Ihre eigenen Begriffe werden im lokalen Speicher der Erweiterung gesichert."
+  },
+  "localFailClosed": {
+    "message": "Sicheres Senden: Kann nicht geprüft werden, ob die Eingabe maskiert ist, wird das Senden blockiert und Sie sehen eine Warnung."
+  },
+  "localVerifiable": {
+    "message": "Überprüfbar: Öffnen Sie DevTools → Netzwerk, um zu bestätigen, dass nur [[MASK_...]]-Token Ihren Browser verlassen."
+  },
+  "policyPauseOff": {
+    "message": "Das Pausieren ist von Ihrer Organisation deaktiviert."
+  },
+  "policyCounts": {
+    "message": "Ihre Organisation maskiert immer $1 Begriff(e) und $2 Regel(n)."
+  },
+  "pauseSwitchLabel": {
+    "message": "Sensible Daten in diesem Browser maskieren"
+  },
+  "reviewTitle": {
+    "message": "Vor dem Senden prüfen"
+  },
+  "reviewCount": {
+    "message": "Gefundene Einträge: $1. Werte werden nie vollständig angezeigt."
+  },
+  "willMask": {
+    "message": "wird maskiert"
+  },
+  "sentAsIs": {
+    "message": "unverändert gesendet"
+  },
+  "ignore": {
+    "message": "Ignorieren"
+  },
+  "maskBtn": {
+    "message": "Maskieren"
+  },
+  "allowInTab": {
+    "message": "In diesem Tab erlauben"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "sendMasked": {
+    "message": "Mit $1 maskiert senden"
+  },
+  "sendAsShown": {
+    "message": "So wie angezeigt senden"
+  },
+  "escHint": {
+    "message": "Esc bricht ab. Nichts wird gesendet, bis Sie Senden wählen."
+  },
+  "willBeSentAs": {
+    "message": "Wird gesendet als"
+  },
+  "typeEmail": {
+    "message": "E-Mail"
+  },
+  "typeApiToken": {
+    "message": "API-Token"
+  },
+  "typeAwsKey": {
+    "message": "AWS-Schlüssel"
+  },
+  "typePrivateKey": {
+    "message": "Privater Schlüssel"
+  },
+  "typeConnString": {
+    "message": "Verbindungszeichenfolge"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Bearer-Token"
+  },
+  "typeSecret": {
+    "message": "Geheimer Wert"
+  },
+  "typeIp": {
+    "message": "IP-Adresse"
+  },
+  "typePhone": {
+    "message": "Telefonnummer"
+  },
+  "typeCustom": {
+    "message": "Eigener Begriff"
+  },
+  "warnNoBox": {
+    "message": "Senden blockiert: Eingabefeld nicht gefunden."
+  },
+  "warnNotRecognised": {
+    "message": "Senden blockiert: Eingabefeld nicht erkannt. Seite neu laden."
+  },
+  "warnUnverified": {
+    "message": "Senden blockiert: Maskierung konnte nicht geprüft werden. Editor prüfen."
+  },
+  "warnTooLong": {
+    "message": "Senden blockiert: Eingabe ist zu lang zum Prüfen. In kleinere Teile aufteilen."
+  },
+  "pillProtected": {
+    "message": "$1 · Geschützt"
+  },
+  "pillPaused": {
+    "message": "$1 · Pausiert"
+  },
+  "pauseAll": {
+    "message": "Maskierung pausieren (alle Chat-Tabs)"
+  },
+  "resumeAll": {
+    "message": "Maskierung fortsetzen (alle Chat-Tabs)"
+  },
+  "nothingMasked": {
+    "message": "In diesem Tab noch nichts maskiert."
+  },
+  "ruleInvalid": {
+    "message": "Regel nicht gespeichert. Name und Muster prüfen."
+  },
+  "selfTestPassed": {
+    "message": "Alle Prüfungen auf $1 bestanden."
+  },
+  "selfTestFailed": {
+    "message": "Einige Prüfungen auf $1 fehlgeschlagen. Verlassen Sie sich dort nicht auf die Maskierung, bis es behoben ist."
+  },
+  "pillMasked": {
+    "message": "$1 · $2 maskiert"
+  },
+  "detailsTitle": {
+    "message": "$1-Schutz"
+  },
+  "detailsStatus": {
+    "message": "Status: $1 · $2 in dieser Sitzung maskiert ($3 eindeutig)"
+  },
+  "pauseNote": {
+    "message": "Die Pause gilt für alle Chat-Tabs. Esc schließt diese Karte."
+  },
+  "sendCancelled": {
+    "message": "Senden abgebrochen. Nichts wurde gesendet."
+  },
+  "subTitle": {
+    "message": "Abonnement & Tarif"
+  },
+  "scanTitle": {
+    "message": "Datei prüfen"
+  },
+  "scanLocalBadge": {
+    "message": "Lokal"
+  },
+  "scanHint": {
+    "message": "Wählen Sie eine Textdatei, die Sie vor dem Einfügen in einen Chat prüfen möchten. Die Datei wird nur in diesem Browser gelesen und nie hochgeladen oder gespeichert."
+  },
+  "scanPlaceholder": {
+    "message": "Der maskierte Dateitext erscheint hier..."
+  },
+  "scanSuggestHeading": {
+    "message": "Vorgeschlagene Namen"
+  },
+  "scanSuggestHint": {
+    "message": "Großgeschriebene Namen, die in der Datei wiederholt vorkommen"
+  }
+}

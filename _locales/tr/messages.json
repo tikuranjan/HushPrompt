@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "Yapay zekâ istemlerindeki API anahtarlarını, parolaları ve e-postaları göndermeden önce bilgisayarınızda maskeler."
+  },
+  "popupSubtitle": {
+    "message": "Gönderirken maskele · Yanıtta geri al"
+  },
+  "statsMasked": {
+    "message": "Maskelenen gizli bilgiler"
+  },
+  "statsUnique": {
+    "message": "Bellekteki benzersiz değerler"
+  },
+  "statusActive": {
+    "message": "Etkin"
+  },
+  "statusPaused": {
+    "message": "Duraklatıldı"
+  },
+  "statusNotChat": {
+    "message": "Desteklenen bir sohbet sitesinde değilsiniz"
+  },
+  "noChatTab": {
+    "message": "Açık sohbet sekmesi yok"
+  },
+  "termsTitle": {
+    "message": "Özel adlar ve proje kodları"
+  },
+  "termsHint": {
+    "message": "Virgül veya yeni satırla ayırın. Listede olmayan kişi ya da şirket adları otomatik maskelenmez."
+  },
+  "saveTerms": {
+    "message": "Terimleri kaydet"
+  },
+  "savedCount": {
+    "message": "Kaydedildi: $1"
+  },
+  "activityTitle": {
+    "message": "Son etkinlik"
+  },
+  "activityHint": {
+    "message": "Yalnızca maskeleme türleri ve saatleri gösterilir. Değerler asla kaydedilmez. Tarayıcı kapatılınca silinir."
+  },
+  "activityEmpty": {
+    "message": "Bu oturumda henüz maskelenen bir şey yok."
+  },
+  "minutesAgo": {
+    "message": "$1 dk önce"
+  },
+  "justNow": {
+    "message": "az önce"
+  },
+  "shareTitle": {
+    "message": "Özel terimleri paylaş"
+  },
+  "exportBtn": {
+    "message": "Dışa aktar"
+  },
+  "importBtn": {
+    "message": "İçe aktar"
+  },
+  "exportedCount": {
+    "message": "Dışa aktarıldı: $1"
+  },
+  "fileTooLarge": {
+    "message": "Dosya çok büyük (en fazla 100 KB)"
+  },
+  "importedCount": {
+    "message": "$1 yeni içe aktarıldı, toplam $2"
+  },
+  "rulesTitle": {
+    "message": "Özel algılama kuralları"
+  },
+  "rulesHint": {
+    "message": "Gelişmiş: eşleşen metni maskeleyen bir düzenli ifade. Her desen kaydedilmeden önce güvenlik açısından denetlenir."
+  },
+  "ruleName": {
+    "message": "Ad"
+  },
+  "rulePattern": {
+    "message": "Desen"
+  },
+  "addRule": {
+    "message": "Kural ekle"
+  },
+  "ruleAdded": {
+    "message": "Kural eklendi"
+  },
+  "ruleLimit": {
+    "message": "En fazla $1 kural eklenebilir."
+  },
+  "ruleDuplicate": {
+    "message": "Bu adla zaten bir kural var."
+  },
+  "removeRule": {
+    "message": "Kaldır"
+  },
+  "testTitle": {
+    "message": "Örnek metinle dene"
+  },
+  "noMatches": {
+    "message": "Bu örnekte eşleşme yok."
+  },
+  "wouldMask": {
+    "message": "$1 maskelenecek: $2"
+  },
+  "selfTestTitle": {
+    "message": "Kendi kendini test et"
+  },
+  "selfTestHint": {
+    "message": "Açık sohbet sekmesinde test değerleriyle çalışır. Hiçbir şey gönderilmez. Giriş kutusunun boş olması gerekir."
+  },
+  "runSelfTest": {
+    "message": "Testi çalıştır"
+  },
+  "selfTestRecover": {
+    "message": "Desteklenen bir sohbet açın (Claude, ChatGPT veya Gemini), sekmeyi yenileyin ve tekrar deneyin."
+  },
+  "running": {
+    "message": "Çalışıyor…"
+  },
+  "noActiveTab": {
+    "message": "Etkin sekme yok."
+  },
+  "localTitle": {
+    "message": "Yerelde kalanlar"
+  },
+  "localBrowser": {
+    "message": "%100 tarayıcı içinde: algılama ve belirteç değiştirme, ağa gönderilmeden önce yerel olarak yapılır."
+  },
+  "localSession": {
+    "message": "Yalnızca oturuma özel eşlemeler: gerçek gizli değerler sekmenin belleğinde tutulur ve sekme kapanınca silinir. Yalnızca özel terimleriniz, eklentinin yerel depolamasında kaydedilir."
+  },
+  "localFailClosed": {
+    "message": "Güvenli gönderim: istemin maskelendiği doğrulanamazsa gönderim engellenir ve bir uyarı görürsünüz."
+  },
+  "localVerifiable": {
+    "message": "Doğrulanabilir: Geliştirici Araçları → Ağ bölümünü açıp tarayıcınızdan yalnızca [[MASK_...]] belirteçlerinin çıktığını doğrulayabilirsiniz."
+  },
+  "policyPauseOff": {
+    "message": "Duraklatma, kuruluşunuz tarafından kapatılmıştır."
+  },
+  "policyCounts": {
+    "message": "Kuruluşunuz her zaman $1 terimi ve $2 kuralı maskeler."
+  },
+  "pauseSwitchLabel": {
+    "message": "Bu tarayıcıda hassas verileri maskele"
+  },
+  "reviewTitle": {
+    "message": "Göndermeden önce gözden geçir"
+  },
+  "reviewCount": {
+    "message": "Bulunan öğe: $1. Değerler hiçbir zaman tam olarak gösterilmez."
+  },
+  "willMask": {
+    "message": "maskelenecek"
+  },
+  "sentAsIs": {
+    "message": "olduğu gibi gönderilecek"
+  },
+  "ignore": {
+    "message": "Yoksay"
+  },
+  "maskBtn": {
+    "message": "Maskele"
+  },
+  "allowInTab": {
+    "message": "Bu sekmede izin ver"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "sendMasked": {
+    "message": "$1 maskeleyerek gönder"
+  },
+  "sendAsShown": {
+    "message": "Gösterildiği gibi gönder"
+  },
+  "escHint": {
+    "message": "Esc iptal eder. Gönder seçene kadar hiçbir şey gönderilmez."
+  },
+  "willBeSentAs": {
+    "message": "Şu şekilde gönderilecek"
+  },
+  "typeEmail": {
+    "message": "E-posta"
+  },
+  "typeApiToken": {
+    "message": "API belirteci"
+  },
+  "typeAwsKey": {
+    "message": "AWS anahtarı"
+  },
+  "typePrivateKey": {
+    "message": "Özel anahtar"
+  },
+  "typeConnString": {
+    "message": "Bağlantı dizesi"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Bearer belirteci"
+  },
+  "typeSecret": {
+    "message": "Gizli değer"
+  },
+  "typeIp": {
+    "message": "IP adresi"
+  },
+  "typePhone": {
+    "message": "Telefon numarası"
+  },
+  "typeCustom": {
+    "message": "Özel terim"
+  },
+  "warnNoBox": {
+    "message": "Gönderim engellendi: giriş kutusu bulunamadı."
+  },
+  "warnNotRecognised": {
+    "message": "Gönderim engellendi: giriş kutusu tanınmadı. Sayfayı yenileyin."
+  },
+  "warnUnverified": {
+    "message": "Gönderim engellendi: maskeleme doğrulanamadı. Düzenleyiciyi kontrol edin."
+  },
+  "warnTooLong": {
+    "message": "Gönderim engellendi: istem doğrulamak için çok uzun. Daha küçük parçalara bölün."
+  },
+  "pillProtected": {
+    "message": "$1 · Korunuyor"
+  },
+  "pillPaused": {
+    "message": "$1 · Duraklatıldı"
+  },
+  "pauseAll": {
+    "message": "Maskelemeyi duraklat (tüm sohbet sekmeleri)"
+  },
+  "resumeAll": {
+    "message": "Maskelemeyi sürdür (tüm sohbet sekmeleri)"
+  },
+  "nothingMasked": {
+    "message": "Bu sekmede henüz maskelenen bir şey yok."
+  },
+  "ruleInvalid": {
+    "message": "Kural kaydedilmedi. Adı ve deseni kontrol edin."
+  },
+  "selfTestPassed": {
+    "message": "$1 üzerinde tüm denetimler başarılı."
+  },
+  "selfTestFailed": {
+    "message": "$1 üzerinde bazı denetimler başarısız. Düzeltilene kadar orada maskelemeye güvenmeyin."
+  },
+  "pillMasked": {
+    "message": "$1 · $2 maskelendi"
+  },
+  "detailsTitle": {
+    "message": "$1 koruması"
+  },
+  "detailsStatus": {
+    "message": "Durum: $1 · bu oturumda $2 maskelendi ($3 benzersiz)"
+  },
+  "pauseNote": {
+    "message": "Duraklatma tüm sohbet sekmelerine uygulanır. Bu kartı kapatmak için Esc tuşuna basın."
+  },
+  "sendCancelled": {
+    "message": "Gönderim iptal edildi. Hiçbir şey gönderilmedi."
+  },
+  "subTitle": {
+    "message": "Abonelik ve Plan"
+  },
+  "scanTitle": {
+    "message": "Dosya tara"
+  },
+  "scanLocalBadge": {
+    "message": "Yerel"
+  },
+  "scanHint": {
+    "message": "Bir sohbete yapıştırmadan önce kontrol etmek için bir metin dosyası seçin. Dosya yalnızca bu tarayıcıda okunur, hiçbir zaman yüklenmez ya da kaydedilmez."
+  },
+  "scanPlaceholder": {
+    "message": "Maskelenmiş dosya metni burada görünür..."
+  },
+  "scanSuggestHeading": {
+    "message": "Önerilen adlar"
+  },
+  "scanSuggestHint": {
+    "message": "Dosyada tekrar eden, büyük harfle başlayan adlar"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "يُخفي مفاتيح API وكلمات المرور والبريد الإلكتروني وبيانات حساسة في رسائل الذكاء الاصطناعي على جهازك قبل إرسالها."
+  },
+  "popupSubtitle": {
+    "message": "إخفاء عند الإرسال · إظهار عند الرد"
+  },
+  "statsMasked": {
+    "message": "أسرار مُخفاة"
+  },
+  "statsUnique": {
+    "message": "قيم فريدة في الذاكرة"
+  },
+  "statusActive": {
+    "message": "نشط"
+  },
+  "statusPaused": {
+    "message": "متوقف مؤقتًا"
+  },
+  "statusNotChat": {
+    "message": "ليس على موقع دردشة مدعوم"
+  },
+  "noChatTab": {
+    "message": "لا توجد علامة تبويب دردشة مفتوحة"
+  },
+  "termsTitle": {
+    "message": "أسماء مخصصة ورموز المشاريع"
+  },
+  "termsHint": {
+    "message": "افصل بينها بفواصل أو أسطر جديدة. لا تُخفى الأسماء الشخصية أو أسماء الشركات غير المدرجة تلقائيًا."
+  },
+  "saveTerms": {
+    "message": "حفظ المصطلحات"
+  },
+  "savedCount": {
+    "message": "تم الحفظ: $1"
+  },
+  "activityTitle": {
+    "message": "النشاط الأخير"
+  },
+  "activityHint": {
+    "message": "يعرض أنواع الإخفاء وأوقاته فقط. لا تُسجَّل القيم أبدًا. يُمسح عند إغلاق المتصفح."
+  },
+  "activityEmpty": {
+    "message": "لم يُخفَ أي شيء في هذه الجلسة بعد."
+  },
+  "minutesAgo": {
+    "message": "منذ $1 دقيقة"
+  },
+  "justNow": {
+    "message": "الآن"
+  },
+  "shareTitle": {
+    "message": "مشاركة المصطلحات المخصصة"
+  },
+  "exportBtn": {
+    "message": "تصدير"
+  },
+  "importBtn": {
+    "message": "استيراد"
+  },
+  "exportedCount": {
+    "message": "تم التصدير: $1"
+  },
+  "fileTooLarge": {
+    "message": "الملف كبير جدًا (الحد الأقصى 100 كيلوبايت)"
+  },
+  "importedCount": {
+    "message": "تم استيراد $1 جديد، المجموع $2"
+  },
+  "rulesTitle": {
+    "message": "قواعد الكشف المخصصة"
+  },
+  "rulesHint": {
+    "message": "متقدم: تعبير منتظم يُخفي النص المطابق. يُفحص كل نمط من ناحية الأمان قبل الحفظ."
+  },
+  "ruleName": {
+    "message": "الاسم"
+  },
+  "rulePattern": {
+    "message": "النمط"
+  },
+  "addRule": {
+    "message": "إضافة قاعدة"
+  },
+  "ruleAdded": {
+    "message": "تمت إضافة القاعدة"
+  },
+  "ruleLimit": {
+    "message": "الحد الأقصى $1 قواعد."
+  },
+  "ruleDuplicate": {
+    "message": "توجد قاعدة بهذا الاسم بالفعل."
+  },
+  "removeRule": {
+    "message": "إزالة"
+  },
+  "testTitle": {
+    "message": "اختبار على نص تجريبي"
+  },
+  "noMatches": {
+    "message": "لا توجد تطابقات في هذا النص."
+  },
+  "wouldMask": {
+    "message": "سيُخفي $1: $2"
+  },
+  "selfTestTitle": {
+    "message": "الفحص الذاتي"
+  },
+  "selfTestHint": {
+    "message": "يعمل في علامة تبويب الدردشة المفتوحة باستخدام قيم تجريبية. لا يُرسل شيء. يجب أن يكون حقل الإدخال فارغًا."
+  },
+  "runSelfTest": {
+    "message": "تشغيل الفحص الذاتي"
+  },
+  "selfTestRecover": {
+    "message": "افتح دردشة مدعومة (Claude أو ChatGPT أو Gemini)، ثم أعد تحميل علامة التبويب وحاول مرة أخرى."
+  },
+  "running": {
+    "message": "جارٍ التشغيل…"
+  },
+  "noActiveTab": {
+    "message": "لا توجد علامة تبويب نشطة."
+  },
+  "localTitle": {
+    "message": "ما يبقى على جهازك"
+  },
+  "localBrowser": {
+    "message": "100% داخل المتصفح: يتم الكشف واستبدال الرموز محليًا قبل أي إرسال."
+  },
+  "localSession": {
+    "message": "تعيينات للجلسة فقط: تُحفظ القيم الحساسة في ذاكرة علامة التبويب وتُحذف عند إغلاقها. تُحفظ مصطلحاتك المخصصة فقط في التخزين المحلي للإضافة."
+  },
+  "localFailClosed": {
+    "message": "إرسال آمن: إذا تعذّر التحقق من الإخفاء، يُمنع الإرسال وتظهر لك رسالة تحذير."
+  },
+  "localVerifiable": {
+    "message": "قابل للتحقق: افتح أدوات المطور ← الشبكة لتتأكد من أن رموز [[MASK_...]] فقط تغادر متصفحك."
+  },
+  "policyPauseOff": {
+    "message": "أوقفت مؤسستك خيار الإيقاف المؤقت."
+  },
+  "policyCounts": {
+    "message": "تُخفي مؤسستك دائمًا $1 مصطلح/مصطلحات و$2 قاعدة/قواعد."
+  },
+  "pauseSwitchLabel": {
+    "message": "إخفاء البيانات الحساسة في هذا المتصفح"
+  },
+  "reviewTitle": {
+    "message": "مراجعة قبل الإرسال"
+  },
+  "reviewCount": {
+    "message": "العناصر المكتشفة: $1. لا تُعرض القيم كاملة أبدًا."
+  },
+  "willMask": {
+    "message": "سيتم إخفاؤه"
+  },
+  "sentAsIs": {
+    "message": "يُرسل كما هو"
+  },
+  "ignore": {
+    "message": "تجاهل"
+  },
+  "maskBtn": {
+    "message": "إخفاء"
+  },
+  "allowInTab": {
+    "message": "السماح في هذه العلامة"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "sendMasked": {
+    "message": "إرسال مع إخفاء $1"
+  },
+  "sendAsShown": {
+    "message": "إرسال كما هو معروض"
+  },
+  "escHint": {
+    "message": "اضغط Esc للإلغاء. لا يُرسل شيء حتى تختار إرسال."
+  },
+  "willBeSentAs": {
+    "message": "سيُرسل بالشكل التالي"
+  },
+  "typeEmail": {
+    "message": "بريد إلكتروني"
+  },
+  "typeApiToken": {
+    "message": "رمز API"
+  },
+  "typeAwsKey": {
+    "message": "مفتاح AWS"
+  },
+  "typePrivateKey": {
+    "message": "مفتاح خاص"
+  },
+  "typeConnString": {
+    "message": "سلسلة اتصال"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "رمز Bearer"
+  },
+  "typeSecret": {
+    "message": "قيمة سرية"
+  },
+  "typeIp": {
+    "message": "عنوان IP"
+  },
+  "typePhone": {
+    "message": "رقم هاتف"
+  },
+  "typeCustom": {
+    "message": "مصطلح مخصص"
+  },
+  "warnNoBox": {
+    "message": "تم منع الإرسال: تعذّر العثور على حقل الإدخال."
+  },
+  "warnNotRecognised": {
+    "message": "تم منع الإرسال: حقل الإدخال غير معروف. أعد تحميل الصفحة."
+  },
+  "warnUnverified": {
+    "message": "تم منع الإرسال: تعذّر التحقق من الإخفاء. تحقق من المحرر."
+  },
+  "warnTooLong": {
+    "message": "تم منع الإرسال: الرسالة طويلة جدًا للتحقق. قسّمها إلى أجزاء أصغر."
+  },
+  "pillProtected": {
+    "message": "$1 · محمي"
+  },
+  "pillPaused": {
+    "message": "$1 · متوقف مؤقتًا"
+  },
+  "pauseAll": {
+    "message": "إيقاف الإخفاء مؤقتًا (جميع علامات تبويب الدردشة)"
+  },
+  "resumeAll": {
+    "message": "استئناف الإخفاء (جميع علامات تبويب الدردشة)"
+  },
+  "nothingMasked": {
+    "message": "لم يُخفَ أي شيء في هذه العلامة بعد."
+  },
+  "ruleInvalid": {
+    "message": "لم تُحفظ القاعدة. تحقّق من الاسم والنمط."
+  },
+  "selfTestPassed": {
+    "message": "نجحت جميع الفحوصات على $1."
+  },
+  "selfTestFailed": {
+    "message": "فشلت بعض الفحوصات على $1. لا تعتمد على الإخفاء هناك حتى يُصلح الأمر."
+  },
+  "pillMasked": {
+    "message": "$1 · مُخفى: $2"
+  },
+  "detailsTitle": {
+    "message": "حماية $1"
+  },
+  "detailsStatus": {
+    "message": "الحالة: $1 · مُخفى في هذه الجلسة: $2 (فريد: $3)"
+  },
+  "pauseNote": {
+    "message": "ينطبق الإيقاف المؤقت على جميع علامات تبويب الدردشة. اضغط Esc لإغلاق هذه البطاقة."
+  },
+  "sendCancelled": {
+    "message": "أُلغي الإرسال. لم يُرسل شيء."
+  },
+  "subTitle": {
+    "message": "الاشتراك والباقة"
+  },
+  "scanTitle": {
+    "message": "فحص ملف"
+  },
+  "scanLocalBadge": {
+    "message": "محلي"
+  },
+  "scanHint": {
+    "message": "اختر ملف نصي للتحقق منه قبل لصقه في محادثة. يُقرأ الملف في هذا المتصفح فقط ولا يُرفع أو يُحفظ أبدًا."
+  },
+  "scanPlaceholder": {
+    "message": "يظهر نص الملف بعد إخفاء البيانات هنا..."
+  },
+  "scanSuggestHeading": {
+    "message": "أسماء مقترحة"
+  },
+  "scanSuggestHint": {
+    "message": "أسماء تبدأ بحرف كبير وتتكرر في الملف"
+  }
+}

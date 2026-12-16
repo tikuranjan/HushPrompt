@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "Masks API keys, passwords, emails and more in your AI chat prompts on your computer before you send them."
+  },
+  "popupSubtitle": {
+    "message": "Mask on send · Unmask on reply"
+  },
+  "statsMasked": {
+    "message": "Secrets Masked"
+  },
+  "statsUnique": {
+    "message": "Unique in Memory"
+  },
+  "statusActive": {
+    "message": "Active"
+  },
+  "statusPaused": {
+    "message": "Paused"
+  },
+  "statusNotChat": {
+    "message": "Not on a chat site"
+  },
+  "noChatTab": {
+    "message": "No chat tab open"
+  },
+  "termsTitle": {
+    "message": "Custom Names & Project Codes"
+  },
+  "termsHint": {
+    "message": "Comma or newline separated. Unlisted personal or company names are not masked automatically."
+  },
+  "saveTerms": {
+    "message": "Save Terms"
+  },
+  "savedCount": {
+    "message": "Saved: $1"
+  },
+  "activityTitle": {
+    "message": "Recent Activity"
+  },
+  "activityHint": {
+    "message": "Mask types and times only. Values are never recorded. Cleared when the browser closes."
+  },
+  "activityEmpty": {
+    "message": "Nothing masked yet this session."
+  },
+  "minutesAgo": {
+    "message": "$1 min ago"
+  },
+  "justNow": {
+    "message": "just now"
+  },
+  "shareTitle": {
+    "message": "Share Custom Terms"
+  },
+  "exportBtn": {
+    "message": "Export"
+  },
+  "importBtn": {
+    "message": "Import"
+  },
+  "exportedCount": {
+    "message": "Exported $1"
+  },
+  "fileTooLarge": {
+    "message": "File too large (max 100 KB)"
+  },
+  "importedCount": {
+    "message": "Imported $1 new, $2 total"
+  },
+  "rulesTitle": {
+    "message": "Custom Detector Rules"
+  },
+  "rulesHint": {
+    "message": "Advanced: a regular expression that masks matching text. Each pattern is safety-checked before it is saved."
+  },
+  "ruleName": {
+    "message": "Name"
+  },
+  "rulePattern": {
+    "message": "Pattern"
+  },
+  "addRule": {
+    "message": "Add Rule"
+  },
+  "ruleAdded": {
+    "message": "Rule added"
+  },
+  "ruleLimit": {
+    "message": "Limit is $1 rules."
+  },
+  "ruleDuplicate": {
+    "message": "A rule with that name already exists."
+  },
+  "removeRule": {
+    "message": "Remove"
+  },
+  "testTitle": {
+    "message": "Test on sample text"
+  },
+  "noMatches": {
+    "message": "No matches in this sample."
+  },
+  "wouldMask": {
+    "message": "Would mask $1: $2"
+  },
+  "selfTestTitle": {
+    "message": "Self-Test"
+  },
+  "selfTestHint": {
+    "message": "Runs on the open chat tab using test values only. Nothing is sent. Requires an empty prompt box."
+  },
+  "runSelfTest": {
+    "message": "Run Self-Test"
+  },
+  "selfTestRecover": {
+    "message": "Open a supported chat (Claude, ChatGPT, or Gemini) and reload the tab, then try again."
+  },
+  "running": {
+    "message": "Running…"
+  },
+  "noActiveTab": {
+    "message": "No active tab."
+  },
+  "localTitle": {
+    "message": "What Stays Local"
+  },
+  "localBrowser": {
+    "message": "100% In-Browser: Detection and token swapping happen locally before network dispatch."
+  },
+  "localSession": {
+    "message": "Session-Only Mappings: Raw secret values are held in tab memory and cleared when the tab closes. Only your custom terms are saved, in local extension storage."
+  },
+  "localFailClosed": {
+    "message": "Fail-Closed Sending: If a prompt can't be verified as masked, Send is blocked and you see a warning."
+  },
+  "localVerifiable": {
+    "message": "Verifiable: Open DevTools → Network to confirm only [[MASK_...]] tokens leave your browser."
+  },
+  "policyPauseOff": {
+    "message": "Pausing is turned off by your organisation."
+  },
+  "policyCounts": {
+    "message": "Your organisation always masks $1 term(s) and $2 rule(s)."
+  },
+  "pauseSwitchLabel": {
+    "message": "Mask sensitive data on this browser"
+  },
+  "reviewTitle": {
+    "message": "Review before sending"
+  },
+  "reviewCount": {
+    "message": "Items found: $1. Values are never shown in full."
+  },
+  "willMask": {
+    "message": "will be masked"
+  },
+  "sentAsIs": {
+    "message": "sent as-is"
+  },
+  "ignore": {
+    "message": "Ignore"
+  },
+  "maskBtn": {
+    "message": "Mask"
+  },
+  "allowInTab": {
+    "message": "Allow in this tab"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "sendMasked": {
+    "message": "Send with $1 masked"
+  },
+  "sendAsShown": {
+    "message": "Send as shown"
+  },
+  "escHint": {
+    "message": "Esc cancels. Nothing is sent until you choose Send."
+  },
+  "willBeSentAs": {
+    "message": "Will be sent as"
+  },
+  "typeEmail": {
+    "message": "Email"
+  },
+  "typeApiToken": {
+    "message": "API token"
+  },
+  "typeAwsKey": {
+    "message": "AWS key"
+  },
+  "typePrivateKey": {
+    "message": "Private key"
+  },
+  "typeConnString": {
+    "message": "Connection string"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Bearer token"
+  },
+  "typeSecret": {
+    "message": "Secret value"
+  },
+  "typeIp": {
+    "message": "IP address"
+  },
+  "typePhone": {
+    "message": "Phone number"
+  },
+  "typeCustom": {
+    "message": "Custom term"
+  },
+  "warnNoBox": {
+    "message": "Send blocked: could not find the prompt box."
+  },
+  "warnNotRecognised": {
+    "message": "Send blocked: prompt box not recognised. Reload the page."
+  },
+  "warnUnverified": {
+    "message": "Send blocked: masking could not be verified. Check the editor."
+  },
+  "warnTooLong": {
+    "message": "Send blocked: prompt is too long to verify. Split it into smaller parts."
+  },
+  "pillProtected": {
+    "message": "$1 · Protected"
+  },
+  "pillPaused": {
+    "message": "$1 · Paused"
+  },
+  "pauseAll": {
+    "message": "Pause masking (all chat tabs)"
+  },
+  "resumeAll": {
+    "message": "Resume masking (all chat tabs)"
+  },
+  "nothingMasked": {
+    "message": "Nothing masked yet on this tab."
+  },
+  "ruleInvalid": {
+    "message": "Rule not saved. Check the name and pattern."
+  },
+  "selfTestPassed": {
+    "message": "All checks passed on $1."
+  },
+  "selfTestFailed": {
+    "message": "Some checks failed on $1. Do not rely on masking there until fixed."
+  },
+  "pillMasked": {
+    "message": "$1 · $2 masked"
+  },
+  "detailsTitle": {
+    "message": "$1 protection"
+  },
+  "detailsStatus": {
+    "message": "Status: $1 · $2 masked this session ($3 unique)"
+  },
+  "pauseNote": {
+    "message": "Pausing applies to all chat tabs. Esc closes this card."
+  },
+  "sendCancelled": {
+    "message": "Send cancelled. Nothing was sent."
+  },
+  "subTitle": {
+    "message": "Subscription & Plan"
+  },
+  "scanTitle": {
+    "message": "Scan a File"
+  },
+  "scanLocalBadge": {
+    "message": "Local"
+  },
+  "scanHint": {
+    "message": "Choose a text file to check before you paste it into a chat. The file is read in this browser only and is never uploaded or stored."
+  },
+  "scanPlaceholder": {
+    "message": "Masked file text appears here..."
+  },
+  "scanSuggestHeading": {
+    "message": "Suggested names"
+  },
+  "scanSuggestHint": {
+    "message": "Repeated capitalised names found in the file"
+  }
+}

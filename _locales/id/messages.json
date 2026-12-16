@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "Menyamarkan kunci API, kata sandi, email, dan data sensitif lain dalam prompt chat AI Anda di komputer, sebelum dikirim."
+  },
+  "popupSubtitle": {
+    "message": "Samarkan saat kirim · Tampilkan kembali di balasan"
+  },
+  "statsMasked": {
+    "message": "Rahasia yang disamarkan"
+  },
+  "statsUnique": {
+    "message": "Unik di memori"
+  },
+  "statusActive": {
+    "message": "Aktif"
+  },
+  "statusPaused": {
+    "message": "Dijeda"
+  },
+  "statusNotChat": {
+    "message": "Tidak di situs chat yang didukung"
+  },
+  "noChatTab": {
+    "message": "Tidak ada tab chat yang terbuka"
+  },
+  "termsTitle": {
+    "message": "Nama kustom & kode proyek"
+  },
+  "termsHint": {
+    "message": "Pisahkan dengan koma atau baris baru. Nama orang atau perusahaan yang tidak tercantum tidak disamarkan otomatis."
+  },
+  "saveTerms": {
+    "message": "Simpan istilah"
+  },
+  "savedCount": {
+    "message": "Tersimpan: $1"
+  },
+  "activityTitle": {
+    "message": "Aktivitas terbaru"
+  },
+  "activityHint": {
+    "message": "Hanya jenis dan waktu penyamaran. Nilai tidak pernah dicatat. Dihapus saat browser ditutup."
+  },
+  "activityEmpty": {
+    "message": "Belum ada yang disamarkan di sesi ini."
+  },
+  "minutesAgo": {
+    "message": "$1 menit lalu"
+  },
+  "justNow": {
+    "message": "baru saja"
+  },
+  "shareTitle": {
+    "message": "Bagikan istilah kustom"
+  },
+  "exportBtn": {
+    "message": "Ekspor"
+  },
+  "importBtn": {
+    "message": "Impor"
+  },
+  "exportedCount": {
+    "message": "Diekspor: $1"
+  },
+  "fileTooLarge": {
+    "message": "File terlalu besar (maks. 100 KB)"
+  },
+  "importedCount": {
+    "message": "$1 baru diimpor, total $2"
+  },
+  "rulesTitle": {
+    "message": "Aturan deteksi kustom"
+  },
+  "rulesHint": {
+    "message": "Lanjutan: ekspresi reguler yang menyamarkan teks yang cocok. Setiap pola diperiksa keamanannya sebelum disimpan."
+  },
+  "ruleName": {
+    "message": "Nama"
+  },
+  "rulePattern": {
+    "message": "Pola"
+  },
+  "addRule": {
+    "message": "Tambah aturan"
+  },
+  "ruleAdded": {
+    "message": "Aturan ditambahkan"
+  },
+  "ruleLimit": {
+    "message": "Batas $1 aturan."
+  },
+  "ruleDuplicate": {
+    "message": "Sudah ada aturan dengan nama itu."
+  },
+  "removeRule": {
+    "message": "Hapus"
+  },
+  "testTitle": {
+    "message": "Uji dengan teks contoh"
+  },
+  "noMatches": {
+    "message": "Tidak ada kecocokan dalam contoh ini."
+  },
+  "wouldMask": {
+    "message": "Akan menyamarkan $1: $2"
+  },
+  "selfTestTitle": {
+    "message": "Uji mandiri"
+  },
+  "selfTestHint": {
+    "message": "Berjalan di tab chat yang terbuka dengan nilai uji. Tidak ada yang dikirim. Kotak prompt harus kosong."
+  },
+  "runSelfTest": {
+    "message": "Jalankan uji mandiri"
+  },
+  "selfTestRecover": {
+    "message": "Buka chat yang didukung (Claude, ChatGPT, atau Gemini), muat ulang tab, lalu coba lagi."
+  },
+  "running": {
+    "message": "Berjalan…"
+  },
+  "noActiveTab": {
+    "message": "Tidak ada tab aktif."
+  },
+  "localTitle": {
+    "message": "Yang tetap di perangkat Anda"
+  },
+  "localBrowser": {
+    "message": "100% di browser: deteksi dan penggantian token dilakukan secara lokal sebelum dikirim."
+  },
+  "localSession": {
+    "message": "Pemetaan khusus sesi: nilai rahasia asli disimpan di memori tab dan dihapus saat tab ditutup. Hanya istilah kustom Anda yang disimpan, di penyimpanan lokal ekstensi."
+  },
+  "localFailClosed": {
+    "message": "Pengiriman aman: jika penyamaran tidak dapat diverifikasi, pengiriman diblokir dan Anda melihat peringatan."
+  },
+  "localVerifiable": {
+    "message": "Dapat diverifikasi: buka DevTools → Network untuk memastikan hanya token [[MASK_...]] yang keluar dari browser Anda."
+  },
+  "policyPauseOff": {
+    "message": "Penjedaan dinonaktifkan oleh organisasi Anda."
+  },
+  "policyCounts": {
+    "message": "Organisasi Anda selalu menyamarkan $1 istilah dan $2 aturan."
+  },
+  "pauseSwitchLabel": {
+    "message": "Samarkan data sensitif di browser ini"
+  },
+  "reviewTitle": {
+    "message": "Tinjau sebelum mengirim"
+  },
+  "reviewCount": {
+    "message": "Item ditemukan: $1. Nilai tidak pernah ditampilkan lengkap."
+  },
+  "willMask": {
+    "message": "akan disamarkan"
+  },
+  "sentAsIs": {
+    "message": "dikirim apa adanya"
+  },
+  "ignore": {
+    "message": "Abaikan"
+  },
+  "maskBtn": {
+    "message": "Samarkan"
+  },
+  "allowInTab": {
+    "message": "Izinkan di tab ini"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "sendMasked": {
+    "message": "Kirim dengan $1 disamarkan"
+  },
+  "sendAsShown": {
+    "message": "Kirim sesuai tampilan"
+  },
+  "escHint": {
+    "message": "Esc untuk batal. Tidak ada yang dikirim sampai Anda memilih Kirim."
+  },
+  "willBeSentAs": {
+    "message": "Akan dikirim sebagai"
+  },
+  "typeEmail": {
+    "message": "Email"
+  },
+  "typeApiToken": {
+    "message": "Token API"
+  },
+  "typeAwsKey": {
+    "message": "Kunci AWS"
+  },
+  "typePrivateKey": {
+    "message": "Kunci privat"
+  },
+  "typeConnString": {
+    "message": "String koneksi"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Token Bearer"
+  },
+  "typeSecret": {
+    "message": "Nilai rahasia"
+  },
+  "typeIp": {
+    "message": "Alamat IP"
+  },
+  "typePhone": {
+    "message": "Nomor telepon"
+  },
+  "typeCustom": {
+    "message": "Istilah kustom"
+  },
+  "warnNoBox": {
+    "message": "Pengiriman diblokir: kotak prompt tidak ditemukan."
+  },
+  "warnNotRecognised": {
+    "message": "Pengiriman diblokir: kotak prompt tidak dikenali. Muat ulang halaman."
+  },
+  "warnUnverified": {
+    "message": "Pengiriman diblokir: penyamaran tidak dapat diverifikasi. Periksa editor."
+  },
+  "warnTooLong": {
+    "message": "Pengiriman diblokir: prompt terlalu panjang untuk diverifikasi. Bagi menjadi bagian yang lebih kecil."
+  },
+  "pillProtected": {
+    "message": "$1 · Terlindungi"
+  },
+  "pillPaused": {
+    "message": "$1 · Dijeda"
+  },
+  "pauseAll": {
+    "message": "Jeda penyamaran (semua tab chat)"
+  },
+  "resumeAll": {
+    "message": "Lanjutkan penyamaran (semua tab chat)"
+  },
+  "nothingMasked": {
+    "message": "Belum ada yang disamarkan di tab ini."
+  },
+  "ruleInvalid": {
+    "message": "Aturan tidak disimpan. Periksa nama dan pola."
+  },
+  "selfTestPassed": {
+    "message": "Semua pemeriksaan lolos di $1."
+  },
+  "selfTestFailed": {
+    "message": "Beberapa pemeriksaan gagal di $1. Jangan mengandalkan penyamaran di sana sampai diperbaiki."
+  },
+  "pillMasked": {
+    "message": "$1 · $2 disamarkan"
+  },
+  "detailsTitle": {
+    "message": "Perlindungan $1"
+  },
+  "detailsStatus": {
+    "message": "Status: $1 · $2 disamarkan di sesi ini ($3 unik)"
+  },
+  "pauseNote": {
+    "message": "Penjedaan berlaku untuk semua tab chat. Esc menutup kartu ini."
+  },
+  "sendCancelled": {
+    "message": "Pengiriman dibatalkan. Tidak ada yang dikirim."
+  },
+  "subTitle": {
+    "message": "Langganan & Paket"
+  },
+  "scanTitle": {
+    "message": "Pindai File"
+  },
+  "scanLocalBadge": {
+    "message": "Lokal"
+  },
+  "scanHint": {
+    "message": "Pilih file teks untuk diperiksa sebelum Anda menempelkannya ke chat. File hanya dibaca di browser ini dan tidak pernah diunggah atau disimpan."
+  },
+  "scanPlaceholder": {
+    "message": "Teks file yang disamarkan akan muncul di sini..."
+  },
+  "scanSuggestHeading": {
+    "message": "Nama yang disarankan"
+  },
+  "scanSuggestHint": {
+    "message": "Nama berhuruf kapital yang berulang dalam file"
+  }
+}

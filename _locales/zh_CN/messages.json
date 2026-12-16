@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "在您发送 AI 聊天提示之前，在您的电脑上屏蔽其中的 API 密钥、密码、邮箱等敏感信息。"
+  },
+  "popupSubtitle": {
+    "message": "发送时屏蔽 · 回复时还原"
+  },
+  "statsMasked": {
+    "message": "已屏蔽的敏感信息"
+  },
+  "statsUnique": {
+    "message": "内存中的唯一值"
+  },
+  "statusActive": {
+    "message": "已启用"
+  },
+  "statusPaused": {
+    "message": "已暂停"
+  },
+  "statusNotChat": {
+    "message": "当前不是支持的聊天网站"
+  },
+  "noChatTab": {
+    "message": "未打开聊天标签页"
+  },
+  "termsTitle": {
+    "message": "自定义名称和项目代号"
+  },
+  "termsHint": {
+    "message": "用逗号或换行分隔。未列出的个人或公司名称不会被自动屏蔽。"
+  },
+  "saveTerms": {
+    "message": "保存词条"
+  },
+  "savedCount": {
+    "message": "已保存：$1 个"
+  },
+  "activityTitle": {
+    "message": "最近活动"
+  },
+  "activityHint": {
+    "message": "仅显示屏蔽类型和时间，从不记录具体内容。关闭浏览器后清空。"
+  },
+  "activityEmpty": {
+    "message": "本次会话尚未屏蔽任何内容。"
+  },
+  "minutesAgo": {
+    "message": "$1 分钟前"
+  },
+  "justNow": {
+    "message": "刚刚"
+  },
+  "shareTitle": {
+    "message": "共享自定义词条"
+  },
+  "exportBtn": {
+    "message": "导出"
+  },
+  "importBtn": {
+    "message": "导入"
+  },
+  "exportedCount": {
+    "message": "已导出：$1 个"
+  },
+  "fileTooLarge": {
+    "message": "文件过大（最大 100 KB）"
+  },
+  "importedCount": {
+    "message": "新增导入 $1 个，共 $2 个"
+  },
+  "rulesTitle": {
+    "message": "自定义检测规则"
+  },
+  "rulesHint": {
+    "message": "高级功能：使用正则表达式屏蔽匹配的文本。每个模式在保存前都会进行安全检查。"
+  },
+  "ruleName": {
+    "message": "名称"
+  },
+  "rulePattern": {
+    "message": "模式"
+  },
+  "addRule": {
+    "message": "添加规则"
+  },
+  "ruleAdded": {
+    "message": "规则已添加"
+  },
+  "ruleLimit": {
+    "message": "最多可添加 $1 条规则。"
+  },
+  "ruleDuplicate": {
+    "message": "已存在同名规则。"
+  },
+  "removeRule": {
+    "message": "删除"
+  },
+  "testTitle": {
+    "message": "用示例文本测试"
+  },
+  "noMatches": {
+    "message": "此示例中没有匹配项。"
+  },
+  "wouldMask": {
+    "message": "将屏蔽 $1 项：$2"
+  },
+  "selfTestTitle": {
+    "message": "自检"
+  },
+  "selfTestHint": {
+    "message": "使用测试值在已打开的聊天标签页上运行。不会发送任何内容。要求输入框为空。"
+  },
+  "runSelfTest": {
+    "message": "运行自检"
+  },
+  "selfTestRecover": {
+    "message": "请打开支持的聊天网站（Claude、ChatGPT 或 Gemini），刷新标签页后重试。"
+  },
+  "running": {
+    "message": "运行中…"
+  },
+  "noActiveTab": {
+    "message": "没有活动标签页。"
+  },
+  "localTitle": {
+    "message": "保留在本地的内容"
+  },
+  "localBrowser": {
+    "message": "完全在浏览器中运行：检测和令牌替换在发送前于本地完成。"
+  },
+  "localSession": {
+    "message": "仅限会话的映射：真实敏感值只保存在标签页内存中，关闭标签页即清除。只有您的自定义词条会保存在扩展的本地存储中。"
+  },
+  "localFailClosed": {
+    "message": "安全发送：如果无法确认提示已被屏蔽，发送会被阻止，并显示警告。"
+  },
+  "localVerifiable": {
+    "message": "可验证：打开开发者工具 → 网络，即可确认离开浏览器的只有 [[MASK_...]] 令牌。"
+  },
+  "policyPauseOff": {
+    "message": "您所在的组织已关闭暂停功能。"
+  },
+  "policyCounts": {
+    "message": "您所在的组织始终会屏蔽 $1 个词条和 $2 条规则。"
+  },
+  "pauseSwitchLabel": {
+    "message": "在此浏览器中屏蔽敏感数据"
+  },
+  "reviewTitle": {
+    "message": "发送前检查"
+  },
+  "reviewCount": {
+    "message": "发现的项目：$1 个。内容不会完整显示。"
+  },
+  "willMask": {
+    "message": "将被屏蔽"
+  },
+  "sentAsIs": {
+    "message": "原样发送"
+  },
+  "ignore": {
+    "message": "忽略"
+  },
+  "maskBtn": {
+    "message": "屏蔽"
+  },
+  "allowInTab": {
+    "message": "在此标签页中允许"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "sendMasked": {
+    "message": "屏蔽 $1 项后发送"
+  },
+  "sendAsShown": {
+    "message": "按显示内容发送"
+  },
+  "escHint": {
+    "message": "按 Esc 取消。选择“发送”前不会发出任何内容。"
+  },
+  "willBeSentAs": {
+    "message": "将以如下形式发送"
+  },
+  "typeEmail": {
+    "message": "邮箱"
+  },
+  "typeApiToken": {
+    "message": "API 令牌"
+  },
+  "typeAwsKey": {
+    "message": "AWS 密钥"
+  },
+  "typePrivateKey": {
+    "message": "私钥"
+  },
+  "typeConnString": {
+    "message": "连接字符串"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Bearer 令牌"
+  },
+  "typeSecret": {
+    "message": "敏感值"
+  },
+  "typeIp": {
+    "message": "IP 地址"
+  },
+  "typePhone": {
+    "message": "电话号码"
+  },
+  "typeCustom": {
+    "message": "自定义词条"
+  },
+  "warnNoBox": {
+    "message": "已阻止发送：找不到输入框。"
+  },
+  "warnNotRecognised": {
+    "message": "已阻止发送：无法识别输入框。请刷新页面。"
+  },
+  "warnUnverified": {
+    "message": "已阻止发送：无法确认屏蔽结果。请检查编辑器。"
+  },
+  "warnTooLong": {
+    "message": "已阻止发送：提示过长，无法验证。请拆分成较短的部分。"
+  },
+  "pillProtected": {
+    "message": "$1 · 受保护"
+  },
+  "pillPaused": {
+    "message": "$1 · 已暂停"
+  },
+  "pauseAll": {
+    "message": "暂停屏蔽（所有聊天标签页）"
+  },
+  "resumeAll": {
+    "message": "恢复屏蔽（所有聊天标签页）"
+  },
+  "nothingMasked": {
+    "message": "此标签页尚未屏蔽任何内容。"
+  },
+  "ruleInvalid": {
+    "message": "规则未保存，请检查名称和模式。"
+  },
+  "selfTestPassed": {
+    "message": "$1 上所有检查均已通过。"
+  },
+  "selfTestFailed": {
+    "message": "$1 上有检查未通过。修复前请勿依赖该网站的屏蔽功能。"
+  },
+  "pillMasked": {
+    "message": "$1 · 已屏蔽 $2"
+  },
+  "detailsTitle": {
+    "message": "$1 保护"
+  },
+  "detailsStatus": {
+    "message": "状态：$1 · 本次会话已屏蔽 $2 项（唯一 $3 项）"
+  },
+  "pauseNote": {
+    "message": "暂停对所有聊天标签页生效。按 Esc 关闭此卡片。"
+  },
+  "sendCancelled": {
+    "message": "已取消发送，未发出任何内容。"
+  },
+  "subTitle": {
+    "message": "订阅与套餐"
+  },
+  "scanTitle": {
+    "message": "扫描文件"
+  },
+  "scanLocalBadge": {
+    "message": "本地"
+  },
+  "scanHint": {
+    "message": "选择一个文本文件，在粘贴到聊天之前进行检查。文件仅在此浏览器中读取，不会上传或保存。"
+  },
+  "scanPlaceholder": {
+    "message": "脱敏后的文件内容会显示在这里..."
+  },
+  "scanSuggestHeading": {
+    "message": "建议的名称"
+  },
+  "scanSuggestHint": {
+    "message": "文件中重复出现的首字母大写名称"
+  }
+}

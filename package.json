@@ -1,0 +1,10 @@
+{
+  "name": "local-ai-privacy-firewall",
+  "version": "0.10.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-tests.mjs && node tests/check-package.mjs",
+    "package": "zip -r release.zip manifest.json background.js managed_schema.json src popup onboarding icons _locales -x '*.DS_Store'"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "Mascara chaves de API, senhas, e-mails e mais nos seus prompts de chat de IA, no seu computador, antes de enviar."
+  },
+  "popupSubtitle": {
+    "message": "Mascara ao enviar · Desmascara na resposta"
+  },
+  "statsMasked": {
+    "message": "Segredos mascarados"
+  },
+  "statsUnique": {
+    "message": "Únicos na memória"
+  },
+  "statusActive": {
+    "message": "Ativo"
+  },
+  "statusPaused": {
+    "message": "Pausado"
+  },
+  "statusNotChat": {
+    "message": "Não está em um site de chat"
+  },
+  "noChatTab": {
+    "message": "Nenhuma aba de chat aberta"
+  },
+  "termsTitle": {
+    "message": "Nomes personalizados e códigos de projeto"
+  },
+  "termsHint": {
+    "message": "Separados por vírgula ou quebra de linha. Nomes de pessoas ou empresas não listados não são mascarados automaticamente."
+  },
+  "saveTerms": {
+    "message": "Salvar termos"
+  },
+  "savedCount": {
+    "message": "Salvos: $1"
+  },
+  "activityTitle": {
+    "message": "Atividade recente"
+  },
+  "activityHint": {
+    "message": "Apenas tipos e horários de mascaramento. Os valores nunca são registrados. Limpo ao fechar o navegador."
+  },
+  "activityEmpty": {
+    "message": "Nada mascarado nesta sessão ainda."
+  },
+  "minutesAgo": {
+    "message": "há $1 min"
+  },
+  "justNow": {
+    "message": "agora mesmo"
+  },
+  "shareTitle": {
+    "message": "Compartilhar termos personalizados"
+  },
+  "exportBtn": {
+    "message": "Exportar"
+  },
+  "importBtn": {
+    "message": "Importar"
+  },
+  "exportedCount": {
+    "message": "Exportados: $1"
+  },
+  "fileTooLarge": {
+    "message": "Arquivo muito grande (máx. 100 KB)"
+  },
+  "importedCount": {
+    "message": "$1 novos importados, $2 no total"
+  },
+  "rulesTitle": {
+    "message": "Regras de detecção personalizadas"
+  },
+  "rulesHint": {
+    "message": "Avançado: uma expressão regular que mascara o texto correspondente. Cada padrão é verificado por segurança antes de ser salvo."
+  },
+  "ruleName": {
+    "message": "Nome"
+  },
+  "rulePattern": {
+    "message": "Padrão"
+  },
+  "addRule": {
+    "message": "Adicionar regra"
+  },
+  "ruleAdded": {
+    "message": "Regra adicionada"
+  },
+  "ruleLimit": {
+    "message": "O limite é de $1 regras."
+  },
+  "ruleDuplicate": {
+    "message": "Já existe uma regra com esse nome."
+  },
+  "removeRule": {
+    "message": "Remover"
+  },
+  "testTitle": {
+    "message": "Testar com texto de exemplo"
+  },
+  "noMatches": {
+    "message": "Nenhuma correspondência neste exemplo."
+  },
+  "wouldMask": {
+    "message": "Mascararia $1: $2"
+  },
+  "selfTestTitle": {
+    "message": "Autoteste"
+  },
+  "selfTestHint": {
+    "message": "Roda na aba de chat aberta usando valores de teste. Nada é enviado. Exige que a caixa de mensagem esteja vazia."
+  },
+  "runSelfTest": {
+    "message": "Executar autoteste"
+  },
+  "selfTestRecover": {
+    "message": "Abra um chat compatível (Claude, ChatGPT ou Gemini), recarregue a aba e tente novamente."
+  },
+  "running": {
+    "message": "Executando…"
+  },
+  "noActiveTab": {
+    "message": "Nenhuma aba ativa."
+  },
+  "localTitle": {
+    "message": "O que fica no seu computador"
+  },
+  "localBrowser": {
+    "message": "100% no navegador: a detecção e a troca de tokens acontecem localmente antes de qualquer envio."
+  },
+  "localSession": {
+    "message": "Mapeamentos só da sessão: valores secretos ficam na memória da aba e são apagados ao fechá-la. Apenas seus termos personalizados são salvos, no armazenamento local da extensão."
+  },
+  "localFailClosed": {
+    "message": "Envio à prova de falhas: se não for possível verificar que o prompt está mascarado, o envio é bloqueado e você vê um aviso."
+  },
+  "localVerifiable": {
+    "message": "Verificável: abra DevTools → Rede para confirmar que apenas tokens [[MASK_...]] saem do seu navegador."
+  },
+  "policyPauseOff": {
+    "message": "Pausar está desativado pela sua organização."
+  },
+  "policyCounts": {
+    "message": "Sua organização sempre mascara $1 termo(s) e $2 regra(s)."
+  },
+  "pauseSwitchLabel": {
+    "message": "Mascarar dados sensíveis neste navegador"
+  },
+  "reviewTitle": {
+    "message": "Revisar antes de enviar"
+  },
+  "reviewCount": {
+    "message": "Itens encontrados: $1. Os valores nunca são mostrados por completo."
+  },
+  "willMask": {
+    "message": "será mascarado"
+  },
+  "sentAsIs": {
+    "message": "enviado como está"
+  },
+  "ignore": {
+    "message": "Ignorar"
+  },
+  "maskBtn": {
+    "message": "Mascarar"
+  },
+  "allowInTab": {
+    "message": "Permitir nesta aba"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "sendMasked": {
+    "message": "Enviar com $1 mascarados"
+  },
+  "sendAsShown": {
+    "message": "Enviar como mostrado"
+  },
+  "escHint": {
+    "message": "Esc cancela. Nada é enviado até você escolher Enviar."
+  },
+  "willBeSentAs": {
+    "message": "Será enviado como"
+  },
+  "typeEmail": {
+    "message": "E-mail"
+  },
+  "typeApiToken": {
+    "message": "Token de API"
+  },
+  "typeAwsKey": {
+    "message": "Chave AWS"
+  },
+  "typePrivateKey": {
+    "message": "Chave privada"
+  },
+  "typeConnString": {
+    "message": "String de conexão"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Token Bearer"
+  },
+  "typeSecret": {
+    "message": "Valor secreto"
+  },
+  "typeIp": {
+    "message": "Endereço IP"
+  },
+  "typePhone": {
+    "message": "Número de telefone"
+  },
+  "typeCustom": {
+    "message": "Termo personalizado"
+  },
+  "warnNoBox": {
+    "message": "Envio bloqueado: caixa de mensagem não encontrada."
+  },
+  "warnNotRecognised": {
+    "message": "Envio bloqueado: caixa de mensagem não reconhecida. Recarregue a página."
+  },
+  "warnUnverified": {
+    "message": "Envio bloqueado: não foi possível verificar o mascaramento. Confira o editor."
+  },
+  "warnTooLong": {
+    "message": "Envio bloqueado: o prompt é longo demais para verificar. Divida em partes menores."
+  },
+  "pillProtected": {
+    "message": "$1 · Protegido"
+  },
+  "pillPaused": {
+    "message": "$1 · Pausado"
+  },
+  "pauseAll": {
+    "message": "Pausar mascaramento (todas as abas de chat)"
+  },
+  "resumeAll": {
+    "message": "Retomar mascaramento (todas as abas de chat)"
+  },
+  "nothingMasked": {
+    "message": "Nada mascarado nesta aba ainda."
+  },
+  "ruleInvalid": {
+    "message": "Regra não salva. Verifique o nome e o padrão."
+  },
+  "selfTestPassed": {
+    "message": "Todas as verificações passaram em $1."
+  },
+  "selfTestFailed": {
+    "message": "Algumas verificações falharam em $1. Não confie no mascaramento ali até corrigir."
+  },
+  "pillMasked": {
+    "message": "$1 · $2 mascarados"
+  },
+  "detailsTitle": {
+    "message": "Proteção $1"
+  },
+  "detailsStatus": {
+    "message": "Status: $1 · $2 mascarados nesta sessão ($3 únicos)"
+  },
+  "pauseNote": {
+    "message": "A pausa vale para todas as abas de chat. Esc fecha este cartão."
+  },
+  "sendCancelled": {
+    "message": "Envio cancelado. Nada foi enviado."
+  },
+  "subTitle": {
+    "message": "Assinatura e plano"
+  },
+  "scanTitle": {
+    "message": "Verificar um arquivo"
+  },
+  "scanLocalBadge": {
+    "message": "Local"
+  },
+  "scanHint": {
+    "message": "Escolha um arquivo de texto para verificar antes de colar em um chat. O arquivo é lido somente neste navegador e nunca é enviado nem armazenado."
+  },
+  "scanPlaceholder": {
+    "message": "O texto mascarado do arquivo aparece aqui..."
+  },
+  "scanSuggestHeading": {
+    "message": "Nomes sugeridos"
+  },
+  "scanSuggestHint": {
+    "message": "Nomes com inicial maiúscula que se repetem no arquivo"
+  }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to HushPrompt — Local AI Privacy Firewall</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; line-height: 1.55; }
+    h1 { font-size: 26px; margin-bottom: 4px; }
+    .lead { color: #64748b; margin-top: 0; }
+    .step { border: 1px solid #cbd5e1; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+    .step h2 { font-size: 16px; margin: 0 0 6px; }
+    code { background: rgba(148, 163, 184, 0.2); padding: 1px 5px; border-radius: 4px; }
+    .note { font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <h1>Welcome 🛡️</h1>
+  <p class="lead">Your prompts are checked on your computer before they reach an AI chat.</p>
+
+  <div class="step">
+    <h2>1. Secrets are masked before sending</h2>
+    <p>API keys, tokens, connection strings, emails, IP addresses, and phone numbers are detected locally. Before a prompt is sent, you see a review panel and choose what to mask.</p>
+  </div>
+
+  <div class="step">
+    <h2>2. Replies are restored on your screen</h2>
+    <p>Placeholders such as <code>[[MASK_EMAIL_1]]</code> are swapped back to the real values in the assistant's reply, so your workflow looks normal.</p>
+  </div>
+
+  <div class="step">
+    <h2>3. Add your client and project names</h2>
+    <p>Names are not detected automatically. Open the extension popup and add them under <strong>Custom Names &amp; Project Codes</strong>, or import a list.</p>
+  </div>
+
+  <div class="step">
+    <h2>4. Check it works</h2>
+    <p>Open a supported chat, then use <strong>Run Self-Test</strong> in the popup. It uses test values only and never sends anything.</p>
+  </div>
+
+  <p class="note">Nothing is sent to any server by this extension. Pause masking at any time with the popup toggle or the <strong>Ctrl+Shift+Y</strong> shortcut (Command+Shift+Y on Mac).</p>
+</body>
+</html>

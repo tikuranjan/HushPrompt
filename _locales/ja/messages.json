@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "AIチャットに送信する前に、APIキー、パスワード、メールアドレスなどを手元のコンピューター上でマスクします。"
+  },
+  "popupSubtitle": {
+    "message": "送信時にマスク · 返信で復元"
+  },
+  "statsMasked": {
+    "message": "マスクした機密情報"
+  },
+  "statsUnique": {
+    "message": "メモリ内の一意な値"
+  },
+  "statusActive": {
+    "message": "有効"
+  },
+  "statusPaused": {
+    "message": "一時停止中"
+  },
+  "statusNotChat": {
+    "message": "対応するチャットサイトではありません"
+  },
+  "noChatTab": {
+    "message": "チャットタブが開かれていません"
+  },
+  "termsTitle": {
+    "message": "カスタム名とプロジェクトコード"
+  },
+  "termsHint": {
+    "message": "カンマまたは改行で区切ります。ここに登録されていない個人名や会社名は自動ではマスクされません。"
+  },
+  "saveTerms": {
+    "message": "用語を保存"
+  },
+  "savedCount": {
+    "message": "保存: $1 件"
+  },
+  "activityTitle": {
+    "message": "最近のアクティビティ"
+  },
+  "activityHint": {
+    "message": "マスクの種類と時刻のみ表示します。値は記録しません。ブラウザを閉じると消去されます。"
+  },
+  "activityEmpty": {
+    "message": "このセッションではまだマスクされていません。"
+  },
+  "minutesAgo": {
+    "message": "$1 分前"
+  },
+  "justNow": {
+    "message": "たった今"
+  },
+  "shareTitle": {
+    "message": "カスタム用語を共有"
+  },
+  "exportBtn": {
+    "message": "書き出し"
+  },
+  "importBtn": {
+    "message": "読み込み"
+  },
+  "exportedCount": {
+    "message": "書き出し: $1 件"
+  },
+  "fileTooLarge": {
+    "message": "ファイルが大きすぎます（最大 100 KB）"
+  },
+  "importedCount": {
+    "message": "新規 $1 件を読み込み、合計 $2 件"
+  },
+  "rulesTitle": {
+    "message": "カスタム検出ルール"
+  },
+  "rulesHint": {
+    "message": "上級者向け: 一致するテキストをマスクする正規表現です。各パターンは保存前に安全性を確認します。"
+  },
+  "ruleName": {
+    "message": "名前"
+  },
+  "rulePattern": {
+    "message": "パターン"
+  },
+  "addRule": {
+    "message": "ルールを追加"
+  },
+  "ruleAdded": {
+    "message": "ルールを追加しました"
+  },
+  "ruleLimit": {
+    "message": "ルールは最大 $1 件です。"
+  },
+  "ruleDuplicate": {
+    "message": "同じ名前のルールが既にあります。"
+  },
+  "removeRule": {
+    "message": "削除"
+  },
+  "testTitle": {
+    "message": "サンプルテキストで試す"
+  },
+  "noMatches": {
+    "message": "このサンプルに一致はありません。"
+  },
+  "wouldMask": {
+    "message": "$1 をマスクします: $2"
+  },
+  "selfTestTitle": {
+    "message": "セルフテスト"
+  },
+  "selfTestHint": {
+    "message": "開いているチャットタブでテスト用の値を使って実行します。何も送信されません。入力欄が空である必要があります。"
+  },
+  "runSelfTest": {
+    "message": "セルフテストを実行"
+  },
+  "selfTestRecover": {
+    "message": "対応するチャット（Claude、ChatGPT、Gemini）を開き、タブを再読み込みしてから再度お試しください。"
+  },
+  "running": {
+    "message": "実行中…"
+  },
+  "noActiveTab": {
+    "message": "アクティブなタブがありません。"
+  },
+  "localTitle": {
+    "message": "ローカルに留まる情報"
+  },
+  "localBrowser": {
+    "message": "100% ブラウザ内: 検出とトークン置換は、送信前にローカルで行われます。"
+  },
+  "localSession": {
+    "message": "セッション限りの対応: 機密値はタブのメモリに保持され、タブを閉じると消去されます。保存されるのはカスタム用語のみで、拡張機能のローカルストレージに置かれます。"
+  },
+  "localFailClosed": {
+    "message": "安全側での送信: マスク済みかどうか確認できない場合は送信をブロックし、警告を表示します。"
+  },
+  "localVerifiable": {
+    "message": "検証可能: 開発者ツール → ネットワーク で、ブラウザから出ていくのが [[MASK_...]] トークンだけであることを確認できます。"
+  },
+  "policyPauseOff": {
+    "message": "一時停止は組織によって無効化されています。"
+  },
+  "policyCounts": {
+    "message": "組織により、常に $1 件の用語と $2 件のルールでマスクされます。"
+  },
+  "pauseSwitchLabel": {
+    "message": "このブラウザで機密データをマスク"
+  },
+  "reviewTitle": {
+    "message": "送信前に確認"
+  },
+  "reviewCount": {
+    "message": "見つかった項目: $1 件。値は全文を表示しません。"
+  },
+  "willMask": {
+    "message": "マスクされます"
+  },
+  "sentAsIs": {
+    "message": "そのまま送信"
+  },
+  "ignore": {
+    "message": "無視"
+  },
+  "maskBtn": {
+    "message": "マスク"
+  },
+  "allowInTab": {
+    "message": "このタブで許可"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "sendMasked": {
+    "message": "$1 件マスクして送信"
+  },
+  "sendAsShown": {
+    "message": "表示どおりに送信"
+  },
+  "escHint": {
+    "message": "Esc でキャンセル。送信を選ぶまで何も送られません。"
+  },
+  "willBeSentAs": {
+    "message": "送信される内容"
+  },
+  "typeEmail": {
+    "message": "メール"
+  },
+  "typeApiToken": {
+    "message": "APIトークン"
+  },
+  "typeAwsKey": {
+    "message": "AWSキー"
+  },
+  "typePrivateKey": {
+    "message": "秘密鍵"
+  },
+  "typeConnString": {
+    "message": "接続文字列"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Bearerトークン"
+  },
+  "typeSecret": {
+    "message": "機密の値"
+  },
+  "typeIp": {
+    "message": "IPアドレス"
+  },
+  "typePhone": {
+    "message": "電話番号"
+  },
+  "typeCustom": {
+    "message": "カスタム用語"
+  },
+  "warnNoBox": {
+    "message": "送信をブロック: 入力欄が見つかりません。"
+  },
+  "warnNotRecognised": {
+    "message": "送信をブロック: 入力欄を認識できません。ページを再読み込みしてください。"
+  },
+  "warnUnverified": {
+    "message": "送信をブロック: マスクを確認できません。エディターを確認してください。"
+  },
+  "warnTooLong": {
+    "message": "送信をブロック: 確認するには長すぎます。小分けにしてください。"
+  },
+  "pillProtected": {
+    "message": "$1 · 保護中"
+  },
+  "pillPaused": {
+    "message": "$1 · 一時停止中"
+  },
+  "pauseAll": {
+    "message": "マスクを一時停止（すべてのチャットタブ）"
+  },
+  "resumeAll": {
+    "message": "マスクを再開（すべてのチャットタブ）"
+  },
+  "nothingMasked": {
+    "message": "このタブではまだマスクされていません。"
+  },
+  "ruleInvalid": {
+    "message": "ルールは保存されませんでした。名前とパターンを確認してください。"
+  },
+  "selfTestPassed": {
+    "message": "$1 ですべてのチェックに合格しました。"
+  },
+  "selfTestFailed": {
+    "message": "$1 で一部のチェックに失敗しました。修正されるまでそのサイトでのマスクには頼らないでください。"
+  },
+  "pillMasked": {
+    "message": "$1 · $2 件マスク"
+  },
+  "detailsTitle": {
+    "message": "$1 の保護"
+  },
+  "detailsStatus": {
+    "message": "状態: $1 · このセッションで $2 件マスク（一意 $3 件）"
+  },
+  "pauseNote": {
+    "message": "一時停止はすべてのチャットタブに適用されます。Esc でこのカードを閉じます。"
+  },
+  "sendCancelled": {
+    "message": "送信をキャンセルしました。何も送信されていません。"
+  },
+  "subTitle": {
+    "message": "サブスクリプションとプラン"
+  },
+  "scanTitle": {
+    "message": "ファイルをスキャン"
+  },
+  "scanLocalBadge": {
+    "message": "ローカル"
+  },
+  "scanHint": {
+    "message": "チャットに貼り付ける前に確認したいテキストファイルを選択します。ファイルはこのブラウザ内でのみ読み込まれ、アップロードも保存もされません。"
+  },
+  "scanPlaceholder": {
+    "message": "マスク済みのファイル内容がここに表示されます..."
+  },
+  "scanSuggestHeading": {
+    "message": "候補の名前"
+  },
+  "scanSuggestHint": {
+    "message": "ファイル内で繰り返し出現する大文字で始まる名前"
+  }
+}

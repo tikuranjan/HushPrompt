@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "Che khóa API, mật khẩu, email và dữ liệu nhạy cảm trong lời nhắc AI trên máy tính, trước khi gửi."
+  },
+  "popupSubtitle": {
+    "message": "Che khi gửi · Hiện lại khi có phản hồi"
+  },
+  "statsMasked": {
+    "message": "Thông tin nhạy cảm đã che"
+  },
+  "statsUnique": {
+    "message": "Giá trị duy nhất trong bộ nhớ"
+  },
+  "statusActive": {
+    "message": "Đang bật"
+  },
+  "statusPaused": {
+    "message": "Đã tạm dừng"
+  },
+  "statusNotChat": {
+    "message": "Không phải trang trò chuyện được hỗ trợ"
+  },
+  "noChatTab": {
+    "message": "Chưa mở thẻ trò chuyện nào"
+  },
+  "termsTitle": {
+    "message": "Tên tùy chỉnh và mã dự án"
+  },
+  "termsHint": {
+    "message": "Ngăn cách bằng dấu phẩy hoặc xuống dòng. Tên người hoặc công ty không có trong danh sách sẽ không được che tự động."
+  },
+  "saveTerms": {
+    "message": "Lưu thuật ngữ"
+  },
+  "savedCount": {
+    "message": "Đã lưu: $1"
+  },
+  "activityTitle": {
+    "message": "Hoạt động gần đây"
+  },
+  "activityHint": {
+    "message": "Chỉ hiển thị loại và thời gian che. Giá trị không bao giờ được ghi lại. Xóa khi đóng trình duyệt."
+  },
+  "activityEmpty": {
+    "message": "Chưa che nội dung nào trong phiên này."
+  },
+  "minutesAgo": {
+    "message": "$1 phút trước"
+  },
+  "justNow": {
+    "message": "vừa xong"
+  },
+  "shareTitle": {
+    "message": "Chia sẻ thuật ngữ tùy chỉnh"
+  },
+  "exportBtn": {
+    "message": "Xuất"
+  },
+  "importBtn": {
+    "message": "Nhập"
+  },
+  "exportedCount": {
+    "message": "Đã xuất: $1"
+  },
+  "fileTooLarge": {
+    "message": "Tệp quá lớn (tối đa 100 KB)"
+  },
+  "importedCount": {
+    "message": "Đã nhập $1 mục mới, tổng $2"
+  },
+  "rulesTitle": {
+    "message": "Quy tắc phát hiện tùy chỉnh"
+  },
+  "rulesHint": {
+    "message": "Nâng cao: biểu thức chính quy che văn bản khớp. Mỗi mẫu được kiểm tra an toàn trước khi lưu."
+  },
+  "ruleName": {
+    "message": "Tên"
+  },
+  "rulePattern": {
+    "message": "Mẫu"
+  },
+  "addRule": {
+    "message": "Thêm quy tắc"
+  },
+  "ruleAdded": {
+    "message": "Đã thêm quy tắc"
+  },
+  "ruleLimit": {
+    "message": "Tối đa $1 quy tắc."
+  },
+  "ruleDuplicate": {
+    "message": "Đã có quy tắc cùng tên."
+  },
+  "removeRule": {
+    "message": "Xóa"
+  },
+  "testTitle": {
+    "message": "Kiểm tra bằng văn bản mẫu"
+  },
+  "noMatches": {
+    "message": "Không có kết quả khớp trong mẫu này."
+  },
+  "wouldMask": {
+    "message": "Sẽ che $1: $2"
+  },
+  "selfTestTitle": {
+    "message": "Tự kiểm tra"
+  },
+  "selfTestHint": {
+    "message": "Chạy trên thẻ trò chuyện đang mở với giá trị thử nghiệm. Không gửi gì cả. Ô nhập phải trống."
+  },
+  "runSelfTest": {
+    "message": "Chạy tự kiểm tra"
+  },
+  "selfTestRecover": {
+    "message": "Mở một trang trò chuyện được hỗ trợ (Claude, ChatGPT hoặc Gemini), tải lại thẻ rồi thử lại."
+  },
+  "running": {
+    "message": "Đang chạy…"
+  },
+  "noActiveTab": {
+    "message": "Không có thẻ đang hoạt động."
+  },
+  "localTitle": {
+    "message": "Những gì ở lại trên máy bạn"
+  },
+  "localBrowser": {
+    "message": "100% trong trình duyệt: phát hiện và thay thế token được thực hiện cục bộ trước khi gửi."
+  },
+  "localSession": {
+    "message": "Ánh xạ chỉ trong phiên: giá trị nhạy cảm thật chỉ nằm trong bộ nhớ của thẻ và bị xóa khi đóng thẻ. Chỉ các thuật ngữ tùy chỉnh của bạn được lưu, trong bộ nhớ cục bộ của tiện ích."
+  },
+  "localFailClosed": {
+    "message": "Gửi an toàn: nếu không thể xác minh nội dung đã được che, việc gửi sẽ bị chặn và bạn sẽ thấy cảnh báo."
+  },
+  "localVerifiable": {
+    "message": "Có thể kiểm chứng: mở DevTools → Network để xác nhận chỉ các token [[MASK_...]] rời khỏi trình duyệt."
+  },
+  "policyPauseOff": {
+    "message": "Tổ chức của bạn đã tắt tính năng tạm dừng."
+  },
+  "policyCounts": {
+    "message": "Tổ chức của bạn luôn che $1 thuật ngữ và $2 quy tắc."
+  },
+  "pauseSwitchLabel": {
+    "message": "Che dữ liệu nhạy cảm trên trình duyệt này"
+  },
+  "reviewTitle": {
+    "message": "Xem lại trước khi gửi"
+  },
+  "reviewCount": {
+    "message": "Số mục tìm thấy: $1. Giá trị không bao giờ được hiển thị đầy đủ."
+  },
+  "willMask": {
+    "message": "sẽ được che"
+  },
+  "sentAsIs": {
+    "message": "gửi nguyên văn"
+  },
+  "ignore": {
+    "message": "Bỏ qua"
+  },
+  "maskBtn": {
+    "message": "Che"
+  },
+  "allowInTab": {
+    "message": "Cho phép trong thẻ này"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "sendMasked": {
+    "message": "Gửi với $1 mục đã che"
+  },
+  "sendAsShown": {
+    "message": "Gửi như đã hiển thị"
+  },
+  "escHint": {
+    "message": "Esc để hủy. Chưa có gì được gửi cho đến khi bạn chọn Gửi."
+  },
+  "willBeSentAs": {
+    "message": "Sẽ được gửi dưới dạng"
+  },
+  "typeEmail": {
+    "message": "Email"
+  },
+  "typeApiToken": {
+    "message": "Token API"
+  },
+  "typeAwsKey": {
+    "message": "Khóa AWS"
+  },
+  "typePrivateKey": {
+    "message": "Khóa riêng tư"
+  },
+  "typeConnString": {
+    "message": "Chuỗi kết nối"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Token Bearer"
+  },
+  "typeSecret": {
+    "message": "Giá trị bí mật"
+  },
+  "typeIp": {
+    "message": "Địa chỉ IP"
+  },
+  "typePhone": {
+    "message": "Số điện thoại"
+  },
+  "typeCustom": {
+    "message": "Thuật ngữ tùy chỉnh"
+  },
+  "warnNoBox": {
+    "message": "Đã chặn gửi: không tìm thấy ô nhập."
+  },
+  "warnNotRecognised": {
+    "message": "Đã chặn gửi: không nhận diện được ô nhập. Hãy tải lại trang."
+  },
+  "warnUnverified": {
+    "message": "Đã chặn gửi: không thể xác minh việc che. Hãy kiểm tra trình soạn thảo."
+  },
+  "warnTooLong": {
+    "message": "Đã chặn gửi: lời nhắc quá dài để xác minh. Hãy chia nhỏ."
+  },
+  "pillProtected": {
+    "message": "$1 · Đã bảo vệ"
+  },
+  "pillPaused": {
+    "message": "$1 · Đã tạm dừng"
+  },
+  "pauseAll": {
+    "message": "Tạm dừng che (tất cả thẻ trò chuyện)"
+  },
+  "resumeAll": {
+    "message": "Tiếp tục che (tất cả thẻ trò chuyện)"
+  },
+  "nothingMasked": {
+    "message": "Chưa che nội dung nào trong thẻ này."
+  },
+  "ruleInvalid": {
+    "message": "Chưa lưu quy tắc. Hãy kiểm tra tên và mẫu."
+  },
+  "selfTestPassed": {
+    "message": "Tất cả kiểm tra đã đạt trên $1."
+  },
+  "selfTestFailed": {
+    "message": "Một số kiểm tra thất bại trên $1. Đừng tin vào việc che ở đó cho đến khi được sửa."
+  },
+  "pillMasked": {
+    "message": "$1 · đã che $2"
+  },
+  "detailsTitle": {
+    "message": "Bảo vệ $1"
+  },
+  "detailsStatus": {
+    "message": "Trạng thái: $1 · đã che $2 trong phiên này ($3 duy nhất)"
+  },
+  "pauseNote": {
+    "message": "Tạm dừng áp dụng cho tất cả thẻ trò chuyện. Esc để đóng thẻ này."
+  },
+  "sendCancelled": {
+    "message": "Đã hủy gửi. Chưa gửi nội dung nào."
+  },
+  "subTitle": {
+    "message": "Gói đăng ký & kế hoạch"
+  },
+  "scanTitle": {
+    "message": "Quét tệp"
+  },
+  "scanLocalBadge": {
+    "message": "Cục bộ"
+  },
+  "scanHint": {
+    "message": "Chọn một tệp văn bản để kiểm tra trước khi dán vào cuộc trò chuyện. Tệp chỉ được đọc trong trình duyệt này và không bao giờ được tải lên hoặc lưu lại."
+  },
+  "scanPlaceholder": {
+    "message": "Nội dung tệp đã che dữ liệu sẽ hiển thị ở đây..."
+  },
+  "scanSuggestHeading": {
+    "message": "Tên được gợi ý"
+  },
+  "scanSuggestHint": {
+    "message": "Tên viết hoa lặp lại trong tệp"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "extName": {
+    "message": "HushPrompt — Local AI Privacy Firewall"
+  },
+  "extDesc": {
+    "message": "在您傳送 AI 聊天提示前，於您的電腦上遮蔽其中的 API 金鑰、密碼、電子郵件等敏感資訊。"
+  },
+  "popupSubtitle": {
+    "message": "傳送時遮蔽 · 回覆時還原"
+  },
+  "statsMasked": {
+    "message": "已遮蔽的敏感資訊"
+  },
+  "statsUnique": {
+    "message": "記憶體中的唯一值"
+  },
+  "statusActive": {
+    "message": "已啟用"
+  },
+  "statusPaused": {
+    "message": "已暫停"
+  },
+  "statusNotChat": {
+    "message": "目前不是支援的聊天網站"
+  },
+  "noChatTab": {
+    "message": "未開啟聊天分頁"
+  },
+  "termsTitle": {
+    "message": "自訂名稱與專案代號"
+  },
+  "termsHint": {
+    "message": "以逗號或換行分隔。未列出的個人或公司名稱不會自動遮蔽。"
+  },
+  "saveTerms": {
+    "message": "儲存詞條"
+  },
+  "savedCount": {
+    "message": "已儲存：$1 個"
+  },
+  "activityTitle": {
+    "message": "最近活動"
+  },
+  "activityHint": {
+    "message": "僅顯示遮蔽類型與時間，從不記錄實際內容。關閉瀏覽器後清除。"
+  },
+  "activityEmpty": {
+    "message": "本次工作階段尚未遮蔽任何內容。"
+  },
+  "minutesAgo": {
+    "message": "$1 分鐘前"
+  },
+  "justNow": {
+    "message": "剛剛"
+  },
+  "shareTitle": {
+    "message": "分享自訂詞條"
+  },
+  "exportBtn": {
+    "message": "匯出"
+  },
+  "importBtn": {
+    "message": "匯入"
+  },
+  "exportedCount": {
+    "message": "已匯出：$1 個"
+  },
+  "fileTooLarge": {
+    "message": "檔案過大（上限 100 KB）"
+  },
+  "importedCount": {
+    "message": "新匯入 $1 個，共 $2 個"
+  },
+  "rulesTitle": {
+    "message": "自訂偵測規則"
+  },
+  "rulesHint": {
+    "message": "進階功能：使用正規表示式遮蔽符合的文字。每個模式在儲存前都會進行安全檢查。"
+  },
+  "ruleName": {
+    "message": "名稱"
+  },
+  "rulePattern": {
+    "message": "模式"
+  },
+  "addRule": {
+    "message": "新增規則"
+  },
+  "ruleAdded": {
+    "message": "已新增規則"
+  },
+  "ruleLimit": {
+    "message": "最多可新增 $1 條規則。"
+  },
+  "ruleDuplicate": {
+    "message": "已有同名的規則。"
+  },
+  "removeRule": {
+    "message": "刪除"
+  },
+  "testTitle": {
+    "message": "以範例文字測試"
+  },
+  "noMatches": {
+    "message": "此範例中沒有符合項目。"
+  },
+  "wouldMask": {
+    "message": "將遮蔽 $1 項：$2"
+  },
+  "selfTestTitle": {
+    "message": "自我檢測"
+  },
+  "selfTestHint": {
+    "message": "使用測試值在已開啟的聊天分頁上執行。不會傳送任何內容。需要輸入框為空。"
+  },
+  "runSelfTest": {
+    "message": "執行自我檢測"
+  },
+  "selfTestRecover": {
+    "message": "請開啟支援的聊天網站（Claude、ChatGPT 或 Gemini），重新整理分頁後再試一次。"
+  },
+  "running": {
+    "message": "執行中…"
+  },
+  "noActiveTab": {
+    "message": "沒有使用中的分頁。"
+  },
+  "localTitle": {
+    "message": "保留在本機的內容"
+  },
+  "localBrowser": {
+    "message": "完全在瀏覽器中執行：偵測與權杖替換會在傳送前於本機完成。"
+  },
+  "localSession": {
+    "message": "僅限工作階段的對應：真實敏感值只保存在分頁記憶體中，關閉分頁即清除。只有您的自訂詞條會儲存在擴充功能的本機儲存空間中。"
+  },
+  "localFailClosed": {
+    "message": "安全傳送：若無法確認提示已遮蔽，傳送會被阻擋並顯示警告。"
+  },
+  "localVerifiable": {
+    "message": "可驗證：開啟開發人員工具 → 網路，即可確認離開瀏覽器的只有 [[MASK_...]] 權杖。"
+  },
+  "policyPauseOff": {
+    "message": "您所屬的組織已停用暫停功能。"
+  },
+  "policyCounts": {
+    "message": "您所屬的組織一律會遮蔽 $1 個詞條與 $2 條規則。"
+  },
+  "pauseSwitchLabel": {
+    "message": "在此瀏覽器中遮蔽敏感資料"
+  },
+  "reviewTitle": {
+    "message": "傳送前檢查"
+  },
+  "reviewCount": {
+    "message": "找到的項目：$1 個。內容不會完整顯示。"
+  },
+  "willMask": {
+    "message": "將被遮蔽"
+  },
+  "sentAsIs": {
+    "message": "原樣傳送"
+  },
+  "ignore": {
+    "message": "忽略"
+  },
+  "maskBtn": {
+    "message": "遮蔽"
+  },
+  "allowInTab": {
+    "message": "在此分頁中允許"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "sendMasked": {
+    "message": "遮蔽 $1 項後傳送"
+  },
+  "sendAsShown": {
+    "message": "依顯示內容傳送"
+  },
+  "escHint": {
+    "message": "按 Esc 取消。選擇「傳送」前不會送出任何內容。"
+  },
+  "willBeSentAs": {
+    "message": "將以如下形式傳送"
+  },
+  "typeEmail": {
+    "message": "電子郵件"
+  },
+  "typeApiToken": {
+    "message": "API 權杖"
+  },
+  "typeAwsKey": {
+    "message": "AWS 金鑰"
+  },
+  "typePrivateKey": {
+    "message": "私密金鑰"
+  },
+  "typeConnString": {
+    "message": "連線字串"
+  },
+  "typeJwt": {
+    "message": "JWT"
+  },
+  "typeBearer": {
+    "message": "Bearer 權杖"
+  },
+  "typeSecret": {
+    "message": "敏感值"
+  },
+  "typeIp": {
+    "message": "IP 位址"
+  },
+  "typePhone": {
+    "message": "電話號碼"
+  },
+  "typeCustom": {
+    "message": "自訂詞條"
+  },
+  "warnNoBox": {
+    "message": "已阻擋傳送：找不到輸入框。"
+  },
+  "warnNotRecognised": {
+    "message": "已阻擋傳送：無法辨識輸入框。請重新整理頁面。"
+  },
+  "warnUnverified": {
+    "message": "已阻擋傳送：無法確認遮蔽結果。請檢查編輯器。"
+  },
+  "warnTooLong": {
+    "message": "已阻擋傳送：提示過長，無法驗證。請拆分成較短的部分。"
+  },
+  "pillProtected": {
+    "message": "$1 · 受保護"
+  },
+  "pillPaused": {
+    "message": "$1 · 已暫停"
+  },
+  "pauseAll": {
+    "message": "暫停遮蔽（所有聊天分頁）"
+  },
+  "resumeAll": {
+    "message": "恢復遮蔽（所有聊天分頁）"
+  },
+  "nothingMasked": {
+    "message": "此分頁尚未遮蔽任何內容。"
+  },
+  "ruleInvalid": {
+    "message": "規則未儲存，請檢查名稱和模式。"
+  },
+  "selfTestPassed": {
+    "message": "$1 上所有檢查均已通過。"
+  },
+  "selfTestFailed": {
+    "message": "$1 上有檢查未通過。修復前請勿依賴該網站的遮蔽功能。"
+  },
+  "pillMasked": {
+    "message": "$1 · 已遮蔽 $2"
+  },
+  "detailsTitle": {
+    "message": "$1 保護"
+  },
+  "detailsStatus": {
+    "message": "狀態：$1 · 本次工作階段已遮蔽 $2 項（唯一 $3 項）"
+  },
+  "pauseNote": {
+    "message": "暫停對所有聊天分頁生效。按 Esc 關閉此卡片。"
+  },
+  "sendCancelled": {
+    "message": "已取消傳送，未送出任何內容。"
+  },
+  "subTitle": {
+    "message": "訂閱與方案"
+  },
+  "scanTitle": {
+    "message": "掃描檔案"
+  },
+  "scanLocalBadge": {
+    "message": "本機"
+  },
+  "scanHint": {
+    "message": "選擇一個文字檔案，在貼到聊天之前進行檢查。檔案只會在此瀏覽器中讀取，不會上傳或儲存。"
+  },
+  "scanPlaceholder": {
+    "message": "遮蔽後的檔案內容會顯示在這裡..."
+  },
+  "scanSuggestHeading": {
+    "message": "建議的名稱"
+  },
+  "scanSuggestHint": {
+    "message": "檔案中重複出現的首字母大寫名稱"
+  }
+}

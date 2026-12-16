@@ -1,4 +1,4 @@
-# PromptShield — Local AI Privacy Firewall
+# HushPrompt — Local AI Privacy Firewall
 
 A zero-backend Chrome Manifest V3 extension that masks API keys, credentials, emails, IPs, and custom project names locally before your prompt leaves the browser—and unmasks them live in the AI's streaming reply.
 
@@ -132,7 +132,7 @@ Locked entries are shown in the popup as a notice. Users cannot remove them. Loc
 
 ## Popup Corrections (v0.9.1)
 
-- The popup heading matches the product name, "PromptShield — Local AI Privacy Firewall."
+- The popup heading matches the product name, "HushPrompt — Local AI Privacy Firewall."
 - When the popup is opened on a tab that is not a supported chat, it now shows "Not on a chat site" and "No chat tab open," instead of "Active."
 
 ## Full Test Run (v0.9.2)
@@ -155,4 +155,3 @@ The popup, review panel, status pill, details card, and warning messages are tra
 - `tests/e2e/run_locale_e2e.py` loads the popup in all 15 locales and checks for raw message keys and right-to-left layout.
 
 Not yet localized: the self-test check names, the onboarding page, and the trust-card wording in the review panel's own help text. These remain in English.
-# PromptShield

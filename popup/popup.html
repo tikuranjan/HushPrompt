@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HushPrompt — Local AI Privacy Firewall</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-top">
+        <div class="brand">
+          <img src="../icons/icon48.png" alt="" class="logo" />
+          <div class="brand-text">
+            <h1 class="brand-title">HushPrompt</h1>
+            <p class="subtitle" data-i18n="popupSubtitle">Mask on send · Unmask on reply</p>
+          </div>
+        </div>
+        <label class="switch" title="Enable or pause masking">
+          <input type="checkbox" id="toggle-enabled" checked data-i18n-aria="pauseSwitchLabel" aria-label="Mask sensitive data on this browser" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="header-bar">
+        <span class="brand-full-tag">Local AI Privacy</span>
+        <div class="picker-group">
+          <button id="theme-toggle" type="button" class="theme-btn" aria-label="Toggle dark or light theme" title="Toggle dark or light theme">🌙</button>
+          <select id="language-select" class="lang-select" aria-label="Language"></select>
+        </div>
+      </div>
+    </header>
+
+    <p id="policy-note" class="hint policy-note" hidden></p>
+
+    <section class="card stats-card">
+      <div class="card-header">
+        <span class="badge" id="site-badge">Checking tab…</span>
+        <span class="status-dot" id="status-text" data-i18n="statusActive">Active</span>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-value" id="total-masked">0</span>
+          <span class="metric-label" data-i18n="statsMasked">Secrets Masked</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value" id="unique-secrets">0</span>
+          <span class="metric-label" data-i18n="statsUnique">Unique in Memory</span>
+        </div>
+      </div>
+      <div class="breakdown" id="type-breakdown"></div>
+    </section>
+
+    <section class="card sub-card">
+      <div class="card-header">
+        <h2 data-i18n="subTitle">Subscription &amp; Plan</h2>
+        <span class="badge plan-badge" id="plan-badge">Free</span>
+      </div>
+      <p class="hint" id="plan-summary">Up to 25 custom terms and 5 rules. Upgrade for workspaces, rule packs, and log scrubbing.</p>
+      <div class="plan-row">
+        <select id="plan-select" class="plan-select" aria-label="Plan to buy">
+          <option value="lifetime" selected>Lifetime ($5 one-time)</option>
+        </select>
+        <button id="buy-plan-btn" type="button" class="btn-primary compact-btn">Subscribe / Buy</button>
+      </div>
+      <div class="plan-sub-actions">
+        <a id="pricing-link" href="https://hushprompt.in/pricing" target="_blank" rel="noopener noreferrer" class="link-btn">View Plans ↗</a>
+      </div>
+      <div class="license-row">
+        <input id="license-key" type="text" maxlength="200" placeholder="Paste your license key" aria-label="Subscription license key" />
+        <button id="activate-license" type="button" class="btn-secondary compact-btn">Activate</button>
+        <button id="deactivate-license" type="button" class="link-btn">Deactivate this browser</button>
+      </div>
+      <span id="sub-feedback" class="feedback"></span>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Workspace Profiles</h2>
+        <span class="badge" id="profile-count-badge">1 / 1</span>
+      </div>
+      <p class="hint">Switch isolated term &amp; rule sets across clients, projects, or personal chats.</p>
+      <div class="profile-row">
+        <select id="profile-select" class="profile-select" aria-label="Active workspace profile"></select>
+      </div>
+      <div class="profile-create-row">
+        <input id="new-profile-name" type="text" maxlength="40" placeholder="New profile name" aria-label="New profile name" />
+        <button id="add-profile" type="button" class="btn-primary compact-btn">+ Add</button>
+      </div>
+      <span id="profile-feedback" class="feedback"></span>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Rule Packs &amp; Log Scrubber</h2>
+        <span class="badge pro-pill">PRO</span>
+      </div>
+      <p class="hint">One-click rule packs and instant local scrubbing for pasted logs, JSON, or SQL dumps.</p>
+      <div class="pack-row">
+        <select id="rule-pack-select" class="profile-select" aria-label="Rule pack">
+          <option value="cloud-devops">Cloud &amp; DevOps Pack</option>
+          <option value="fintech-payments">FinTech &amp; Billing Pack</option>
+          <option value="client-agency">Agency &amp; Client Pack</option>
+        </select>
+        <button id="apply-rule-pack" type="button" class="btn-secondary compact-btn">Apply Pack</button>
+      </div>
+      <label for="log-scrub-input" class="field-label">Scrub Log / Dump Before Pasting</label>
+      <textarea id="log-scrub-input" rows="2" placeholder="Paste logs, stack traces, or env/SQL lines..."></textarea>
+      <div class="actions">
+        <button id="scrub-log-btn" type="button" class="btn-primary compact-btn">Scrub &amp; Copy</button>
+        <span id="scrub-feedback" class="feedback"></span>
+      </div>
+      <textarea id="log-scrub-output" rows="2" readonly placeholder="Scrubbed output appears here..." aria-label="Scrubbed output"></textarea>
+    </section>
+
+
+    <section class="card">
+      <label for="custom-terms" class="section-title" data-i18n="termsTitle">Custom Names &amp; Project Codes</label>
+      <p class="hint" data-i18n="termsHint">Comma or newline separated. Unlisted personal or company names are not masked automatically.</p>
+      <textarea id="custom-terms" rows="3"></textarea>
+      <div class="actions">
+        <button id="save-terms" class="btn-primary" data-i18n="saveTerms">Save Terms</button>
+        <span id="save-feedback" class="feedback"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="activityTitle">Recent Activity</h2>
+      <p class="hint" data-i18n="activityHint">Mask types and times only. Values are never recorded. Cleared when the browser closes.</p>
+      <ul id="activity-list" class="activity-list"></ul>
+      <p id="activity-empty" class="hint" data-i18n="activityEmpty">Nothing masked yet this session.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="shareTitle">Share Custom Terms</h2>
+      <div class="actions">
+        <button id="export-terms" class="btn-primary" data-i18n="exportBtn">Export</button>
+        <label class="btn-secondary" for="import-terms" data-i18n="importBtn">Import</label>
+        <input id="import-terms" type="file" accept=".txt,text/plain" hidden />
+        <span id="terms-feedback" class="feedback"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="rulesTitle">Custom Detector Rules</h2>
+      <p class="hint" data-i18n="rulesHint">Advanced: a regular expression that masks matching text. Each pattern is safety-checked before it is saved.</p>
+      <label for="rule-name" class="field-label" data-i18n="ruleName">Name</label>
+      <input id="rule-name" type="text" maxlength="40" />
+      <label for="rule-pattern" class="field-label" data-i18n="rulePattern">Pattern</label>
+      <input id="rule-pattern" type="text" maxlength="200" />
+      <div class="actions">
+        <button id="add-rule" class="btn-primary" data-i18n="addRule">Add Rule</button>
+        <span id="rule-feedback" class="feedback"></span>
+      </div>
+      <ul id="rule-list" class="activity-list"></ul>
+      <label for="rule-test" class="field-label" data-i18n="testTitle">Test on sample text</label>
+      <textarea id="rule-test" rows="2"></textarea>
+      <p id="rule-test-result" class="hint"></p>
+    </section>
+
+    <section class="card scan-card">
+      <div class="card-header">
+        <h2 data-i18n="scanTitle">Scan a File</h2>
+        <span class="badge" data-i18n="scanLocalBadge">Local</span>
+      </div>
+      <p class="hint" data-i18n="scanHint">Choose a text file to check before you paste it into a chat. The file is read in this browser only and is never uploaded or stored.</p>
+      <input id="scan-file" type="file" multiple accept=".txt,.csv,.tsv,.log,.md,.json,.yaml,.yml,.xml,.html,.sql,.env,.ini,.conf,.js,.ts,.py" aria-label="Text file to scan" />
+      <span id="scan-feedback" class="feedback"></span>
+      <p id="scan-summary" class="hint"></p>
+      <textarea id="scan-output" rows="4" readonly data-i18n-placeholder="scanPlaceholder" placeholder="Masked file text appears here..." aria-label="Masked file text"></textarea>
+      <p class="hint"><strong data-i18n="scanSuggestHeading">Suggested names</strong> (<span data-i18n="scanSuggestHint">Repeated capitalised names found in the file</span>)</p>
+      <ul id="scan-suggestions" class="activity-list"></ul>
+    </section>
+
+        <section class="card selftest-card">
+      <h2 data-i18n="selfTestTitle">Self-Test</h2>
+      <p class="hint" data-i18n="selfTestHint">Runs on the open chat tab using test values only. Nothing is sent. Requires an empty prompt box.</p>
+      <div class="actions">
+        <button id="run-selftest" class="btn-primary" data-i18n="runSelfTest">Run Self-Test</button>
+      </div>
+      <ul id="selftest-results" class="selftest-results"></ul>
+      <p id="selftest-summary" class="feedback"></p>
+    </section>
+
+    <section class="card trust-card">
+      <h2 data-i18n="localTitle">What Stays Local</h2>
+      <ul>
+        <li data-i18n="localBrowser">100% In-Browser: Detection and token swapping happen locally before network dispatch.</li>
+        <li data-i18n="localSession">Session-Only Mappings: Raw secret values are held in tab memory and cleared when the tab closes. Only your custom terms are saved, in local extension storage.</li>
+        <li data-i18n="localFailClosed">Fail-Closed Sending: If a prompt can't be verified as masked, Send is blocked and you see a warning.</li>
+        <li data-i18n="localVerifiable">Verifiable: Open DevTools → Network to confirm only [[MASK_...]] tokens leave your browser.</li>
+      </ul>
+    </section>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
